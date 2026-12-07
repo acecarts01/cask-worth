@@ -677,5 +677,1401 @@
     13
    ]
   ]
+ },
+ "elijah-craig": {
+  "primary": [
+   "bourbon elijah craig",
+   "NC",
+   260,
+   21
+  ],
+  "secondary": [
+   [
+    "elijah craig small batch bourbon",
+    "C",
+    2400,
+    4
+   ],
+   [
+    "elijah craig 18 year single barrel",
+    "IC",
+    390,
+    11
+   ],
+   [
+    "elijah craig toasted barrel bourbon",
+    "C",
+    320,
+    21
+   ],
+   [
+    "elijah craig small batch",
+    "C",
+    8100,
+    24
+   ],
+   [
+    "elijah craig 18 year",
+    "C",
+    2400,
+    6
+   ],
+   [
+    "elijah craig bourbon whiskey",
+    "IT",
+    1600,
+    17
+   ],
+   [
+    "elijah craig cost",
+    "IC",
+    260,
+    16
+   ],
+   [
+    "elijah craig bourbon price",
+    "T",
+    260,
+    12
+   ]
+  ],
+  "mention": 3
+ },
+ "angels-envy": {
+  "primary": [
+   "angels envy whiskey",
+   "NC",
+   720,
+   23
+  ],
+  "secondary": [
+   [
+    "angel's envy bourbon whiskey",
+    "T",
+    22200,
+    6
+   ],
+   [
+    "angel's envy rye whiskey",
+    "IC",
+    720,
+    23
+   ],
+   [
+    "angel's envy cask strength",
+    "IC",
+    1600,
+    25
+   ],
+   [
+    "angel's envy bourbon price",
+    "T",
+    720,
+    7
+   ],
+   [
+    "angel's envy price",
+    "T",
+    590,
+    12
+   ],
+   [
+    "angel's envy cost",
+    "C",
+    480,
+    7
+   ],
+   [
+    "angel's envy finished rye",
+    "C",
+    720,
+    6
+   ],
+   [
+    "angel's envy bottle",
+    "NC",
+    170,
+    7
+   ]
+  ],
+  "mention": 3
+ },
+ "makers-mark": {
+  "primary": [
+   "makers mark price",
+   "T",
+   880,
+   9
+  ],
+  "secondary": [
+   [
+    "makers mark whiskey price",
+    "T",
+    320,
+    8
+   ],
+   [
+    "whiskey makers mark",
+    "IC",
+    1300,
+    10
+   ],
+   [
+    "makers mark gifts",
+    "C",
+    320,
+    8
+   ],
+   [
+    "makers mark 101",
+    "C",
+    720,
+    10
+   ],
+   [
+    "makers mark pricing",
+    "T",
+    210,
+    7
+   ],
+   [
+    "makers mark private select",
+    "C",
+    210,
+    18
+   ],
+   [
+    "makers mark french oak",
+    "C",
+    210,
+    16
+   ]
+  ],
+  "mention": 0
+ },
+ "jack-daniels": {
+  "primary": [
+   "jack daniels liquor",
+   "N",
+   720,
+   24
+  ],
+  "secondary": [
+   [
+    "jack daniels honey whiskey",
+    "IC",
+    4400,
+    8
+   ],
+   [
+    "gentleman jack daniels",
+    "C",
+    2400,
+    2
+   ],
+   [
+    "jack daniels sinatra",
+    "C",
+    4400,
+    9
+   ],
+   [
+    "jack daniels old number 7 brand",
+    "IC",
+    2900,
+    15
+   ],
+   [
+    "jack daniels bottle",
+    "T",
+    3600,
+    11
+   ],
+   [
+    "jack daniels price",
+    "T",
+    2900,
+    16
+   ],
+   [
+    "jack daniels whiskey price",
+    "T",
+    1900,
+    17
+   ]
+  ],
+  "mention": 3
+ },
+ "old-fitzgerald-evan-williams": {
+  "primary": [
+   "bourbon evan williams",
+   "N",
+   110,
+   21
+  ],
+  "secondary": [
+   [
+    "evan williams black bourbon",
+    "C",
+    170,
+    4
+   ],
+   [
+    "evan williams kentucky bourbon whiskey",
+    "IC",
+    170,
+    21
+   ],
+   [
+    "evan williams bourbon cost",
+    "IC",
+    110,
+    5
+   ],
+   [
+    "evan williams liquor",
+    "IC",
+    170,
+    22
+   ],
+   [
+    "bottle of evan williams",
+    "IC",
+    90,
+    20
+   ]
+  ],
+  "mention": 1
+ },
+ "whistlepig": {
+  "primary": [
+   "whistlepig whiskey",
+   "N",
+   8100,
+   16
+  ],
+  "secondary": [
+   [
+    "whistlepig 10 year rye",
+    "IC",
+    880,
+    18
+   ],
+   [
+    "whistlepig boss hog",
+    "IT",
+    2900,
+    16
+   ],
+   [
+    "whistlepig 18 year",
+    "IC",
+    590,
+    5
+   ],
+   [
+    "whistlepig the boss hog",
+    "IC",
+    480,
+    17
+   ],
+   [
+    "whistlepig 15",
+    "C",
+    320,
+    12
+   ],
+   [
+    "whistlepig 10 year rye whiskey",
+    "C",
+    390,
+    16
+   ],
+   [
+    "whistlepig 12 year",
+    "IC",
+    1600,
+    17
+   ]
+  ],
+  "mention": 3
+ },
+ "hennessy": {
+  "primary": [
+   "bottle of hennessy",
+   "IC",
+   1900,
+   15
+  ],
+  "secondary": [
+   [
+    "hennessy vsop",
+    "T",
+    18100,
+    25
+   ],
+   [
+    "hennessy xo",
+    "T",
+    12100,
+    21
+   ],
+   [
+    "hennessy pure white",
+    "C",
+    4400,
+    16
+   ],
+   [
+    "hennessy black",
+    "T",
+    2900,
+    19
+   ],
+   [
+    "hennessy vs",
+    "C",
+    6600,
+    26
+   ],
+   [
+    "hennessy vsop cognac",
+    "IC",
+    2400,
+    13
+   ],
+   [
+    "hennessy white",
+    "T",
+    8100,
+    6
+   ]
+  ],
+  "mention": 3
+ },
+ "remy-martin": {
+  "primary": [
+   "remy martin cognac",
+   "N",
+   6600,
+   20
+  ],
+  "secondary": [
+   [
+    "remy martin xo",
+    "C",
+    3600,
+    22
+   ],
+   [
+    "remy martin louis xiii",
+    "IC",
+    3600,
+    26
+   ],
+   [
+    "remy martin tercet",
+    "IC",
+    1000,
+    12
+   ],
+   [
+    "remy martin price",
+    "T",
+    720,
+    8
+   ],
+   [
+    "remy martin louis xiii price",
+    "T",
+    590,
+    21
+   ],
+   [
+    "vsop remy martin",
+    "C",
+    880,
+    19
+   ],
+   [
+    "remy martin xo cost",
+    "IC",
+    320,
+    8
+   ],
+   [
+    "remy martin bottle",
+    "NC",
+    590,
+    23
+   ]
+  ],
+  "mention": 3
+ },
+ "martell": {
+  "primary": [
+   "cognac martell",
+   "NC",
+   480,
+   17
+  ],
+  "secondary": [
+   [
+    "martell vs",
+    "IC",
+    720,
+    18
+   ],
+   [
+    "cognac xo martell",
+    "IC",
+    390,
+    3
+   ],
+   [
+    "martell cordon bleu extra sale",
+    "T",
+    390,
+    6
+   ],
+   [
+    "cost of martell cognac",
+    "IT",
+    260,
+    6
+   ],
+   [
+    "martell blue swift price",
+    "T",
+    880,
+    4
+   ]
+  ],
+  "mention": 1
+ },
+ "courvoisier": {
+  "primary": [
+   "courvoisier cognac",
+   "N",
+   5400,
+   22
+  ],
+  "secondary": [
+   [
+    "courvoisier vsop",
+    "T",
+    2400,
+    20
+   ],
+   [
+    "courvoisier xo",
+    "IC",
+    1000,
+    16
+   ],
+   [
+    "courvoisier vs",
+    "C",
+    880,
+    11
+   ],
+   [
+    "courvoisier price",
+    "T",
+    320,
+    7
+   ],
+   [
+    "courvoisier brandy",
+    "T",
+    260,
+    16
+   ],
+   [
+    "price of cognac courvoisier",
+    "T",
+    390,
+    6
+   ],
+   [
+    "courvoisier liquor price",
+    "T",
+    260,
+    6
+   ]
+  ],
+  "mention": 3
+ },
+ "dusse": {
+  "primary": [
+   "alcohol dusse",
+   "NC",
+   480,
+   14
+  ],
+  "secondary": [
+   [
+    "dusse xo",
+    "IC",
+    880,
+    14
+   ],
+   [
+    "bottle of dusse",
+    "IC",
+    1600,
+    16
+   ],
+   [
+    "dusse price",
+    "T",
+    480,
+    13
+   ],
+   [
+    "dusse xo price",
+    "T",
+    260,
+    12
+   ],
+   [
+    "cognac dusse",
+    "T",
+    390,
+    25
+   ],
+   [
+    "liquor dusse",
+    "C",
+    390,
+    14
+   ],
+   [
+    "dusse bottle price",
+    "T",
+    110,
+    8
+   ]
+  ],
+  "mention": 1
+ },
+ "hine": {
+  "primary": [
+   "hine cognac vsop",
+   "N",
+   170,
+   13
+  ],
+  "secondary": [
+   [
+    "hine rare cognac",
+    "C",
+    320,
+    2
+   ],
+   [
+    "h by hine cognac",
+    "C",
+    90,
+    10
+   ],
+   [
+    "hine cognac",
+    "T",
+    1300,
+    10
+   ],
+   [
+    "hine xo cognac",
+    "C",
+    110,
+    12
+   ],
+   [
+    "hine cognac price",
+    "T",
+    90,
+    6
+   ],
+   [
+    "hine rare vsop cognac",
+    "C",
+    170,
+    5
+   ],
+   [
+    "thomas hine cognac",
+    "C",
+    210,
+    22
+   ],
+   [
+    "hine cognac for sale",
+    "T",
+    20,
+    8
+   ]
+  ],
+  "mention": 2
+ },
+ "crown-royal": {
+  "primary": [
+   "crown royal canadian whisky",
+   "N",
+   2900,
+   28
+  ],
+  "secondary": [
+   [
+    "crown royal xo whiskey",
+    "IC",
+    720,
+    19
+   ],
+   [
+    "crown royal 18 year",
+    "IC",
+    590,
+    15
+   ],
+   [
+    "crown royal fine de luxe whisky",
+    "IC",
+    720,
+    15
+   ],
+   [
+    "crown royal whisky price",
+    "T",
+    720,
+    22
+   ],
+   [
+    "crown royal gift set",
+    "IT",
+    1300,
+    8
+   ],
+   [
+    "crown royal 750ml",
+    "IC",
+    880,
+    15
+   ],
+   [
+    "crown royal xr red",
+    "C",
+    720,
+    14
+   ],
+   [
+    "liquor crown royal price",
+    "T",
+    2900,
+    21
+   ]
+  ],
+  "mention": 3
+ },
+ "canadian-club": {
+  "primary": [
+   "whiskey canadian club",
+   "NC",
+   590,
+   14
+  ],
+  "secondary": [
+   [
+    "canadian club canadian whisky",
+    "C",
+    1300,
+    15
+   ],
+   [
+    "100 rye canadian club",
+    "C",
+    90,
+    12
+   ],
+   [
+    "canadian club 12 year canadian whisky",
+    "C",
+    90,
+    2
+   ],
+   [
+    "canadian club price",
+    "T",
+    50,
+    5
+   ],
+   [
+    "canadian club whiskey prices",
+    "T",
+    40,
+    2
+   ],
+   [
+    "rye canadian club",
+    "IC",
+    90,
+    15
+   ],
+   [
+    "canadian club 12 years",
+    "IC",
+    90,
+    7
+   ]
+  ],
+  "mention": 3
+ },
+ "alberta-premium": {
+  "primary": [
+   "alberta premium whiskey",
+   "C",
+   110,
+   12
+  ],
+  "secondary": [
+   [
+    "alberta premium cask strength rye",
+    "IC",
+    390,
+    11
+   ],
+   [
+    "alberta premium canadian rye whisky",
+    "C",
+    90,
+    11
+   ],
+   [
+    "alberta premium cask strength",
+    "C",
+    170,
+    7
+   ],
+   [
+    "alberta premium canadian whiskey",
+    "IT",
+    70,
+    12
+   ],
+   [
+    "alberta premium cask strength rye whiskey",
+    "IC",
+    40,
+    9
+   ]
+  ],
+  "mention": 2
+ },
+ "forty-creek": {
+  "primary": [
+   "forty creek whiskey",
+   "NC",
+   720,
+   12
+  ],
+  "secondary": [
+   [
+    "forty creek canadian whisky",
+    "IC",
+    320,
+    15
+   ],
+   [
+    "forty creek niagara whiskey",
+    "C",
+    70,
+    12
+   ],
+   [
+    "forty creek barrel select whiskey",
+    "C",
+    720,
+    6
+   ],
+   [
+    "forty creek barrel select whisky",
+    "IC",
+    260,
+    10
+   ],
+   [
+    "forty creek canadian whiskey",
+    "IC",
+    170,
+    27
+   ],
+   [
+    "forty creek select",
+    "IC",
+    50,
+    3
+   ]
+  ],
+  "mention": 2
+ },
+ "pierre-ferrand": {
+  "primary": [
+   "pierre ferrand cognac",
+   "NC",
+   1900,
+   15
+  ],
+  "secondary": [
+   [
+    "pierre ferrand grande champagne cognac",
+    "IT",
+    50,
+    10
+   ],
+   [
+    "pierre ferrand 1840",
+    "IC",
+    720,
+    8
+   ],
+   [
+    "pierre ferrand ambre",
+    "C",
+    210,
+    9
+   ],
+   [
+    "pierre ferrand reserve",
+    "C",
+    140,
+    9
+   ],
+   [
+    "pierre ferrand selection des anges",
+    "C",
+    70,
+    1
+   ],
+   [
+    "pierre ferrand 1840 cognac",
+    "C",
+    320,
+    7
+   ]
+  ],
+  "mention": 1
+ },
+ "the-glenlivet": {
+  "primary": [
+   "the glenlivet scotch whisky",
+   "C",
+   480,
+   23
+  ],
+  "secondary": [
+   [
+    "glenlivet 21 year old",
+    "C",
+    260,
+    10
+   ],
+   [
+    "glenlivet single malt scotch",
+    "C",
+    320,
+    26
+   ],
+   [
+    "glenlivet 21",
+    "C",
+    2400,
+    13
+   ],
+   [
+    "glenlivet 12",
+    "IC",
+    18100,
+    10
+   ],
+   [
+    "glenlivet 18",
+    "C",
+    6600,
+    10
+   ],
+   [
+    "glenlivet price",
+    "T",
+    260,
+    22
+   ],
+   [
+    "whiskey glenlivet",
+    "IC",
+    320,
+    18
+   ],
+   [
+    "the glenlivet single malt scotch whisky",
+    "C",
+    320,
+    17
+   ]
+  ],
+  "mention": 2
+ },
+ "the-balvenie": {
+  "primary": [
+   "balvenie scotch whisky",
+   "NC",
+   720,
+   20
+  ],
+  "secondary": [
+   [
+    "balvenie 21 portwood",
+    "C",
+    590,
+    8
+   ],
+   [
+    "balvenie 30",
+    "C",
+    320,
+    8
+   ],
+   [
+    "balvenie 21",
+    "IC",
+    1900,
+    20
+   ],
+   [
+    "balvenie 12",
+    "C",
+    5400,
+    23
+   ],
+   [
+    "balvenie 14",
+    "C",
+    2400,
+    9
+   ],
+   [
+    "balvenie doublewood",
+    "IC",
+    1300,
+    14
+   ],
+   [
+    "balvenie single malt",
+    "NC",
+    210,
+    15
+   ],
+   [
+    "balvenie whiskey price",
+    "T",
+    170,
+    12
+   ]
+  ],
+  "mention": 2
+ },
+ "ardbeg": {
+  "primary": [
+   "ardbeg distillery",
+   "TN",
+   590,
+   25
+  ],
+  "secondary": [
+   [
+    "ardbeg 25",
+    "C",
+    170,
+    8
+   ],
+   [
+    "ardbeg 10",
+    "T",
+    1900,
+    6
+   ],
+   [
+    "ardbeg uigeadail",
+    "IC",
+    1900,
+    8
+   ],
+   [
+    "ardbeg corryvreckan",
+    "IC",
+    1000,
+    11
+   ],
+   [
+    "ardbeg wee beastie",
+    "C",
+    720,
+    7
+   ],
+   [
+    "ardbeg price",
+    "T",
+    170,
+    13
+   ],
+   [
+    "ardbeg whiskey",
+    "C",
+    590,
+    19
+   ],
+   [
+    "ardbeg scotch whisky",
+    "C",
+    210,
+    22
+   ]
+  ],
+  "mention": 1
+ },
+ "lagavulin": {
+  "primary": [
+   "lagavulin islay scotch",
+   "C",
+   3600,
+   27
+  ],
+  "secondary": [
+   [
+    "lagavulin 16 year old",
+    "IC",
+    880,
+    26
+   ],
+   [
+    "lagavulin 16",
+    "IC",
+    18100,
+    23
+   ],
+   [
+    "lagavulin 16 price",
+    "T",
+    880,
+    16
+   ],
+   [
+    "lagavulin scotch price",
+    "T",
+    170,
+    8
+   ],
+   [
+    "lagavulin price",
+    "T",
+    170,
+    17
+   ],
+   [
+    "lagavulin whiskey price",
+    "T",
+    170,
+    14
+   ],
+   [
+    "lagavulin scotch whisky",
+    "C",
+    210,
+    21
+   ],
+   [
+    "lagavulin distillers edition",
+    "IC",
+    720,
+    11
+   ]
+  ],
+  "mention": 1
+ },
+ "laphroaig": {
+  "primary": [
+   "islay whisky laphroaig",
+   "NC",
+   1000,
+   19
+  ],
+  "secondary": [
+   [
+    "laphroaig 10 year",
+    "IC",
+    590,
+    28
+   ],
+   [
+    "laphroaig 10",
+    "T",
+    5400,
+    25
+   ],
+   [
+    "laphroaig ten",
+    "C",
+    720,
+    16
+   ],
+   [
+    "laphroaig whisky price",
+    "T",
+    210,
+    15
+   ],
+   [
+    "laphroaig 10 price",
+    "T",
+    140,
+    14
+   ],
+   [
+    "laphroaig quarter cask",
+    "C",
+    590,
+    10
+   ],
+   [
+    "laphroaig select",
+    "T",
+    260,
+    10
+   ],
+   [
+    "cost of laphroaig whisky",
+    "IC",
+    260,
+    7
+   ]
+  ],
+  "mention": 1
+ },
+ "bowmore": {
+  "primary": [
+   "bowmore single malt scotch",
+   "NC",
+   390,
+   24
+  ],
+  "secondary": [
+   [
+    "bowmore 25",
+    "IC",
+    140,
+    6
+   ],
+   [
+    "bowmore scotch",
+    "C",
+    880,
+    16
+   ],
+   [
+    "bowmore 18",
+    "C",
+    1000,
+    12
+   ],
+   [
+    "bowmore 12",
+    "C",
+    880,
+    6
+   ],
+   [
+    "bowmore whisky price",
+    "T",
+    90,
+    6
+   ],
+   [
+    "bowmore scotch whisky",
+    "IC",
+    210,
+    15
+   ],
+   [
+    "bowmore price",
+    "T",
+    70,
+    7
+   ],
+   [
+    "bowmore single malt price",
+    "T",
+    70,
+    4
+   ]
+  ],
+  "mention": 1
+ },
+ "springbank": {
+  "primary": [
+   "springbank single malt",
+   "C",
+   170,
+   22
+  ],
+  "secondary": [
+   [
+    "springbank 21",
+    "C",
+    260,
+    4
+   ],
+   [
+    "springbank 10",
+    "C",
+    1300,
+    7
+   ],
+   [
+    "springbank 15",
+    "C",
+    1000,
+    15
+   ],
+   [
+    "springbank 18",
+    "C",
+    590,
+    9
+   ],
+   [
+    "springbank 12 cask strength",
+    "C",
+    390,
+    6
+   ],
+   [
+    "springbank 25",
+    "C",
+    70,
+    3
+   ],
+   [
+    "springbank 30",
+    "C",
+    90,
+    5
+   ]
+  ],
+  "mention": 1
+ },
+ "auchentoshan": {
+  "primary": [
+   "auchentoshan scotch",
+   "N",
+   720,
+   15
+  ],
+  "secondary": [
+   [
+    "auchentoshan american oak",
+    "C",
+    170,
+    4
+   ],
+   [
+    "auchentoshan three wood",
+    "C",
+    480,
+    8
+   ],
+   [
+    "auchentoshan whiskey",
+    "T",
+    210,
+    14
+   ],
+   [
+    "auchentoshan 12",
+    "C",
+    140,
+    9
+   ],
+   [
+    "auchentoshan triple wood",
+    "IC",
+    140,
+    12
+   ],
+   [
+    "auchentoshan single malt scotch",
+    "C",
+    90,
+    8
+   ],
+   [
+    "auchentoshan 18",
+    "C",
+    50,
+    9
+   ]
+  ],
+  "mention": 2
+ },
+ "tomatin": {
+  "primary": [
+   "tomatin scotch",
+   "NC",
+   720,
+   18
+  ],
+  "secondary": [
+   [
+    "tomatin 12 year",
+    "IC",
+    90,
+    4
+   ],
+   [
+    "tomatin 18",
+    "C",
+    140,
+    15
+   ],
+   [
+    "tomatin 12",
+    "IC",
+    210,
+    5
+   ],
+   [
+    "tomatin whiskey",
+    "C",
+    260,
+    19
+   ],
+   [
+    "tomatin legacy",
+    "C",
+    50,
+    2
+   ],
+   [
+    "tomatin 12 year scotch",
+    "C",
+    40,
+    1
+   ],
+   [
+    "tomatin whisky",
+    "NC",
+    70,
+    11
+   ]
+  ],
+  "mention": 2
  }
 }
