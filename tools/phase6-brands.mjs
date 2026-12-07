@@ -100,7 +100,8 @@ for (const e of fs.readdirSync('shop/brands', { withFileTypes: true }).filter(e 
     }
   }
   if (h !== orig) {
-    h = h.replace(/"dateModified": "[\d-]+"/g, '"dateModified": "2026-11-18"').replace(/(Last updated: <time datetime=")[\d-]+(">)[^<]*(<\/time>)/, (m, a, b, c) => a + '2026-11-18' + b + 'November 18, 2026' + c);
+    const now = new Date(); const iso = now.toISOString().slice(0, 10); const human = now.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+    h = h.replace(/"dateModified": "[\d-]+"/g, `"dateModified": "${iso}"`).replace(/(Last updated: <time datetime=")[\d-]+(">)[^<]*(<\/time>)/, (m, a, b, c) => a + iso + b + human + c);
     if (!DRY) fs.writeFileSync(f, h);
     console.log(`${slug}: ${conflicts.length ? 'removed ' + conflicts.join(' ; ') : ''}${h.includes('<!--p6-start-->') ? ' [+buying section]' : ''}`);
   }

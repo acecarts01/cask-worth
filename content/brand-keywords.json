@@ -1,0 +1,681 @@
+{
+ "_readme": "Phase 6 brand-page keywords. Source: Semrush Keyword Magic US, 3.semrush.com.in, 7 Dec 2026, pages 1-3 read after Update metrics on page 1. Every keyword KD 1-28, volume >= 10. Primary = Navigational where a natural brand-level N keyword exists, else best Transactional/Commercial. Secondaries Transactional/Commercial only. Format of each entry: [keyword, intent, volume, KD]. Keywords already owned by a product page were removed to avoid cannibalisation.",
+ "glendronach": {
+  "primary": [
+   "glendronach scotch whiskey",
+   "NC",
+   110,
+   23
+  ],
+  "secondary": [
+   [
+    "glendronach 18",
+    "C",
+    1300,
+    19
+   ],
+   [
+    "glendronach 21",
+    "C",
+    590,
+    11
+   ],
+   [
+    "glendronach port wood",
+    "C",
+    260,
+    6
+   ],
+   [
+    "glendronach 18 allardice",
+    "C",
+    170,
+    10
+   ],
+   [
+    "glendronach cask strength",
+    "C",
+    110,
+    5
+   ],
+   [
+    "glendronach parliament 21",
+    "C",
+    90,
+    5
+   ]
+  ]
+ },
+ "macallan": {
+  "primary": [
+   "the macallan scotch",
+   "NC",
+   1300,
+   16
+  ],
+  "secondary": [
+   [
+    "macallan 30",
+    "C",
+    3600,
+    7
+   ],
+   [
+    "macallan 12 year",
+    "C",
+    2900,
+    10
+   ],
+   [
+    "macallan 18 sherry oak",
+    "C",
+    2400,
+    20
+   ],
+   [
+    "macallan 21",
+    "IC",
+    1600,
+    15
+   ],
+   [
+    "macallan 15 price",
+    "T",
+    1600,
+    7
+   ],
+   [
+    "macallan 30 price",
+    "T",
+    1600,
+    6
+   ],
+   [
+    "macallan 25 year",
+    "IC",
+    1000,
+    11
+   ],
+   [
+    "macallan sherry oak 12",
+    "C",
+    1000,
+    6
+   ],
+   [
+    "the macallan whisky",
+    "NC",
+    390,
+    5
+   ]
+  ]
+ },
+ "glenfiddich": {
+  "primary": [
+   "glenfiddich scotch whisky",
+   "TN",
+   1600,
+   17
+  ],
+  "secondary": [
+   [
+    "glenfiddich 14",
+    "IC",
+    5400,
+    14
+   ],
+   [
+    "glenfiddich 15",
+    "IC",
+    3600,
+    12
+   ],
+   [
+    "glenfiddich 21",
+    "C",
+    2400,
+    9
+   ],
+   [
+    "glenfiddich 16",
+    "IC",
+    1300,
+    13
+   ],
+   [
+    "glenfiddich whisky",
+    "NC",
+    880,
+    23
+   ],
+   [
+    "glenfiddich single malt",
+    "T",
+    880,
+    9
+   ],
+   [
+    "glenfiddich scotch whiskey",
+    "NC",
+    170,
+    7
+   ]
+  ]
+ },
+ "chivas-regal": {
+  "primary": [
+   "chivas regal scotch whisky",
+   "C",
+   590,
+   11
+  ],
+  "secondary": [
+   [
+    "chivas regal 12",
+    "C",
+    3600,
+    14
+   ],
+   [
+    "chivas regal 18",
+    "IC",
+    2900,
+    6
+   ],
+   [
+    "chivas regal price",
+    "C",
+    1000,
+    24
+   ],
+   [
+    "chivas regal whisky 12",
+    "IC",
+    1000,
+    11
+   ],
+   [
+    "chivas regal 25",
+    "IC",
+    880,
+    11
+   ],
+   [
+    "chivas regal drink price",
+    "C",
+    880,
+    9
+   ],
+   [
+    "chivas regal 12 year old",
+    "T",
+    720,
+    8
+   ],
+   [
+    "chivas regal 12 whisky",
+    "C",
+    590,
+    10
+   ]
+  ]
+ },
+ "johnnie-walker": {
+  "primary": [
+   "johnnie walker whisky brand",
+   "NC",
+   480,
+   28
+  ],
+  "secondary": [
+   [
+    "johnnie walker green label",
+    "C",
+    6600,
+    22
+   ],
+   [
+    "johnnie walker blue label whiskey",
+    "IC",
+    5400,
+    16
+   ],
+   [
+    "johnnie walker gold label",
+    "C",
+    4400,
+    25
+   ],
+   [
+    "red label johnnie walker",
+    "C",
+    3600,
+    11
+   ],
+   [
+    "johnnie walker blue label scotch price",
+    "T",
+    3600,
+    22
+   ]
+  ]
+ },
+ "dewars": {
+  "primary": [
+   "dewars whiskey",
+   "NC",
+   1300,
+   27
+  ],
+  "secondary": [
+   [
+    "dewars 12",
+    "IC",
+    1000,
+    14
+   ],
+   [
+    "dewars 12 years",
+    "IC",
+    480,
+    22
+   ],
+   [
+    "dewars scotch white label",
+    "IC",
+    390,
+    19
+   ],
+   [
+    "dewars 15 year old",
+    "IC",
+    320,
+    6
+   ],
+   [
+    "dewars 18",
+    "IC",
+    320,
+    11
+   ],
+   [
+    "dewars 21",
+    "C",
+    260,
+    3
+   ],
+   [
+    "dewars liquor",
+    "NC",
+    260,
+    14
+   ],
+   [
+    "whisky dewars white label",
+    "T",
+    210,
+    12
+   ],
+   [
+    "dewars 15",
+    "IC",
+    170,
+    6
+   ]
+  ]
+ },
+ "aberlour": {
+  "primary": [
+   "aberlour scotch",
+   "IN",
+   720,
+   22
+  ],
+  "secondary": [
+   [
+    "aberlour 12",
+    "IC",
+    1900,
+    13
+   ],
+   [
+    "aberlour 16",
+    "C",
+    590,
+    14
+   ],
+   [
+    "aberlour 18",
+    "C",
+    390,
+    15
+   ],
+   [
+    "aberlour whiskey",
+    "IT",
+    390,
+    22
+   ],
+   [
+    "aberlour single malt scotch",
+    "NC",
+    320,
+    14
+   ],
+   [
+    "12 year aberlour",
+    "C",
+    260,
+    12
+   ],
+   [
+    "aberlour distillery reserve 16",
+    "C",
+    210,
+    3
+   ],
+   [
+    "aberlour scotch whisky",
+    "TN",
+    170,
+    15
+   ]
+  ]
+ },
+ "talisker": {
+  "primary": [
+   "talisker scotch whiskey",
+   "C",
+   590,
+   10
+  ],
+  "secondary": [
+   [
+    "talisker single malt 10 year",
+    "C",
+    1300,
+    9
+   ],
+   [
+    "talisker whiskey",
+    "IC",
+    880,
+    27
+   ],
+   [
+    "talisker 18",
+    "C",
+    480,
+    17
+   ],
+   [
+    "talisker distillers edition",
+    "C",
+    320,
+    9
+   ],
+   [
+    "talisker single malt",
+    "IC",
+    320,
+    21
+   ],
+   [
+    "talisker single malt scotch whisky",
+    "C",
+    320,
+    17
+   ],
+   [
+    "talisker storm single malt scotch",
+    "C",
+    260,
+    6
+   ]
+  ]
+ },
+ "monkey-shoulder": {
+  "primary": [
+   "monkey shoulder blended malt scotch whisky",
+   "N",
+   260,
+   15
+  ],
+  "secondary": [
+   [
+    "whisky monkey shoulder",
+    "C",
+    320,
+    20
+   ],
+   [
+    "monkey shoulder price",
+    "T",
+    260,
+    13
+   ],
+   [
+    "scotch whisky monkey shoulder price",
+    "T",
+    210,
+    8
+   ],
+   [
+    "whiskey monkey shoulder",
+    "IC",
+    110,
+    12
+   ],
+   [
+    "monkey shoulder blended scotch whiskey",
+    "C",
+    90,
+    16
+   ],
+   [
+    "monkey shoulder scotch cost",
+    "C",
+    50,
+    10
+   ],
+   [
+    "monkey shoulder scotch whisky price",
+    "T",
+    50,
+    3
+   ]
+  ]
+ },
+ "oban": {
+  "primary": [
+   "oban single malt",
+   "NC",
+   720,
+   27
+  ],
+  "secondary": [
+   [
+    "oban single malt 18",
+    "IC",
+    5400,
+    8
+   ],
+   [
+    "oban 14",
+    "C",
+    4400,
+    14
+   ],
+   [
+    "oban scotch",
+    "C",
+    4400,
+    27
+   ],
+   [
+    "oban 18 price",
+    "C",
+    1600,
+    10
+   ],
+   [
+    "oban whisky 18",
+    "C",
+    1300,
+    10
+   ],
+   [
+    "oban 14 year",
+    "IC",
+    1000,
+    18
+   ],
+   [
+    "oban single malt scotch",
+    "C",
+    1000,
+    20
+   ],
+   [
+    "oban distillers edition",
+    "C",
+    480,
+    4
+   ],
+   [
+    "oban 15",
+    "C",
+    320,
+    7
+   ],
+   [
+    "oban 14 year scotch",
+    "IC",
+    260,
+    10
+   ]
+  ]
+ },
+ "basil-haydens": {
+  "primary": [
+   "basil hayden's kentucky bourbon whiskey",
+   "C",
+   110,
+   4
+  ],
+  "secondary": [
+   [
+    "basil hayden straight bourbon",
+    "C",
+    110,
+    20
+   ],
+   [
+    "basil hayden subtle smoke bourbon",
+    "C",
+    110,
+    10
+   ],
+   [
+    "basil hayden red wine cask finish",
+    "C",
+    110,
+    10
+   ],
+   [
+    "basil hayden's dark rye",
+    "C",
+    110,
+    14
+   ],
+   [
+    "basil hayden's rye",
+    "IT",
+    110,
+    12
+   ],
+   [
+    "basil hayden toast price",
+    "T",
+    110,
+    6
+   ],
+   [
+    "basil hayden's caribbean reserve rye",
+    "C",
+    110,
+    10
+   ],
+   [
+    "whiskey basil hayden",
+    "IT",
+    110,
+    12
+   ]
+  ]
+ },
+ "pappy-van-winkle": {
+  "primary": [
+   "buy pappy van winkle bourbon",
+   "T",
+   260,
+   15
+  ],
+  "secondary": [
+   [
+    "pappy van winkle 23",
+    "C",
+    12100,
+    25
+   ],
+   [
+    "pappy van winkle 15",
+    "C",
+    6600,
+    21
+   ],
+   [
+    "pappy van winkle 20 year",
+    "C",
+    4400,
+    18
+   ],
+   [
+    "pappy van winkle 10 year",
+    "C",
+    2900,
+    14
+   ],
+   [
+    "12 year pappy van winkle",
+    "C",
+    720,
+    10
+   ],
+   [
+    "pappy van winkle bottle",
+    "IC",
+    590,
+    8
+   ],
+   [
+    "price pappy van winkle 23",
+    "T",
+    480,
+    18
+   ],
+   [
+    "where can i buy pappy van winkle",
+    "T",
+    390,
+    15
+   ],
+   [
+    "pappy van winkle 15 for sale",
+    "IT",
+    260,
+    13
+   ]
+  ]
+ }
+}
