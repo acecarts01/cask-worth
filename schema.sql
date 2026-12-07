@@ -14,7 +14,7 @@ CREATE TABLE IF NOT EXISTS orders (
   subtotal TEXT NOT NULL,
   discount TEXT NOT NULL,
   total TEXT NOT NULL,
-  payment TEXT NOT NULL,              -- CRYPTO | PAYPAL | APPLEPAY | CHIME
+  payment TEXT NOT NULL,              -- CRYPTO | APPLEPAY | CHIME
   wallet_key TEXT,                    -- which coin, when payment = CRYPTO (e.g. 'usdt-eth')
   payment_details TEXT,               -- merchant-typed, order-specific payment info, set at invoice dispatch
   created_at TEXT NOT NULL,

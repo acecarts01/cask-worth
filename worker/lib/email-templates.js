@@ -20,7 +20,7 @@ function itemsRows(itemsStr) {
     .join('');
 }
 
-// No payment specifics (wallet address, bank/Zelle recipient, PayPal link, etc.)
+// No payment specifics (wallet address, bank/Zelle recipient, etc.)
 // are ever auto-generated. The merchant is the sole source of payment details --
 // this neutral placeholder shows until they've personally typed something in at
 // invoice-dispatch time (see customPaymentDetailsHtml below).

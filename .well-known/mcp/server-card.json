@@ -48,7 +48,7 @@
     },
     "commerce": {
       "ordering": "human-assisted-website-checkout",
-      "payment": ["cryptocurrency", "PayPal", "Apple Pay", "bank-transfer"],
+      "payment": ["cryptocurrency", "Apple Pay", "bank-transfer"],
       "currency": "USD",
       "minimumOrder": "249.99",
       "freeShipping": null,

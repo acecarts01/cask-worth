@@ -354,11 +354,6 @@
         <span class="pay-off">10% OFF</span>
         <div class="pay-radio">&#10003;</div>
       </div>
-      <div class="pay-opt" onclick="choosePay('paypal',this)" data-pay="paypal">
-        <div class="pay-ico" style="background:#003087;color:#fff;font-size:13px;font-weight:800;border-radius:8px">P</div>
-        <div><div class="pay-name">PayPal</div><div class="pay-desc">Safe &amp; instant</div></div>
-        <div class="pay-radio"></div>
-      </div>
       <div class="pay-opt" onclick="choosePay('applepay',this)" data-pay="applepay">
         <div class="pay-ico" style="background:#000;color:#fff;font-size:18px;border-radius:8px">&#63743;</div>
         <div><div class="pay-name">Apple Pay</div><div class="pay-desc">Touch / Face ID</div></div>
@@ -400,10 +395,6 @@
   <div id="applepay-box" style="display:none;background:#f9f9f9;border:1px solid #e0d8cc;border-radius:12px;padding:18px">
     <p style="font-size:14px;font-weight:700;margin-bottom:8px">&#63743; Apple Pay Instructions</p>
     <p style="font-size:13px;color:#444;line-height:1.6">Complete your order form and click "Place Order". Our team will send you a secure Apple Pay payment link via email or WhatsApp.</p>
-  </div>
-  <div id="paypal-box" style="display:none;background:#f0f7ff;border:1px solid #b3d4f5;border-radius:12px;padding:18px">
-    <p style="font-size:14px;font-weight:700;margin-bottom:8px">P PayPal Instructions</p>
-    <p style="font-size:13px;color:#444;line-height:1.6">Complete your order form and click "Place Order". We will send a PayPal invoice to your email address. No PayPal account required.</p>
   </div>
   <div id="chime-box" style="display:none;background:#f0fff5;border:1px solid #86efac;border-radius:12px;padding:18px">
     <p style="font-size:14px;font-weight:700;margin-bottom:8px">$ Chime / Zelle Instructions</p>
@@ -713,7 +704,7 @@ function choosePay(method, el) {
     if (rr) rr.textContent = String.fromCharCode(10003);
   }
   /* Show/hide payment panels */
-  var panels = ['crypto-box','applepay-box','paypal-box','chime-box'];
+  var panels = ['crypto-box','applepay-box','chime-box'];
   panels.forEach(function(id) {
     var p = document.getElementById(id);
     if (p) p.style.display = 'none';

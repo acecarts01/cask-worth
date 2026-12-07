@@ -13,7 +13,7 @@ export const FAQ_DATA = [
   },
   {
     question: "What payment methods do you accept?",
-    answer: "Caskworth accepts cryptocurrency (Bitcoin, Ethereum, USDT, Solana, XRP, BNB), PayPal, Apple Pay and Chime. QR codes for all crypto wallets are shown at checkout."
+    answer: "Caskworth accepts cryptocurrency (Bitcoin, Ethereum, USDT, Solana, XRP, BNB), Apple Pay and Chime. QR codes for all crypto wallets are shown at checkout."
   },
   {
     question: "Is age verification required?",
