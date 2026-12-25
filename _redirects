@@ -34,6 +34,8 @@
 /blog/ultra-premium-same-day-delivery/ /blog/same-day-whiskey-delivery/ 301
 
 # -- Duplicate product consolidation (apostrophe slug variants) --
+/products/chicken-cock-cotton-club-20-year-rye  /products/chicken-cock-cotton-club-20-year-old-canadian-rye-whiskey  301
+/products/chicken-cock-cotton-club-20-year-rye.html  /products/chicken-cock-cotton-club-20-year-old-canadian-rye-whiskey  301
 /products/blended-scotch-gift-set /shop/gifts/ 301
 /products/craft-bourbon-gift-set /shop/gifts/ 301
 /products/irish-whiskey-gift-set /shop/gifts/ 301
@@ -399,7 +401,6 @@
 /products/chateau-du-breuil-xo-calvados.html  /products/chateau-du-breuil-xo-calvados  301
 /products/chichibu-whisky.html  /products/chichibu-whisky  301
 /products/chicken-cock-cotton-club-20-year-old-canadian-rye-whiskey.html  /products/chicken-cock-cotton-club-20-year-old-canadian-rye-whiskey  301
-/products/chicken-cock-cotton-club-20-year-rye.html  /products/chicken-cock-cotton-club-20-year-rye  301
 /products/chivas-brothers-blend.html  /products/chivas-brothers-blend  301
 /products/chivas-regal-12-year.html  /products/chivas-regal-12-year  301
 /products/chivas-regal-18-year-gold-signature.html  /products/chivas-regal-18-year-gold-signature  301

@@ -26,3 +26,4 @@ highwood-20-year-centennial-limited => /products/highwood-ninety-20-year
 the-macallan-masters-of-photography-ansel-adams-edition => /shop/scotch/
 suntory-ultimate-collection-vault => /shop/japanese/
 the-pappy-family-legacy-collection => /products/the-pappy-van-winkle-experience
+chicken-cock-cotton-club-20-year-rye => /products/chicken-cock-cotton-club-20-year-old-canadian-rye-whiskey

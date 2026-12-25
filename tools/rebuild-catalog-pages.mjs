@@ -7,7 +7,7 @@ import fs from 'fs';
 import vm from 'vm';
 import { execFileSync } from 'child_process';
 
-const V = '20261224a'; // cache version for app.js / catalog.js
+const V = '20261226a'; // cache version for app.js / catalog.js
 const rd = (f) => fs.readFileSync(f, 'utf8');
 const stats = {};
 const note = (k, n = 1) => { stats[k] = (stats[k] || 0) + n; };
@@ -27,7 +27,7 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const money = (n) => '$' + Number(n).toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
 const short = (n) => (n >= 1000 ? '$' + Math.round(n).toLocaleString('en-US') : '$' + Number(n).toFixed(2)); // same as app.js
 const crypto = (n) => Math.round(n * 0.9 * 100) / 100;
-const TODAY = '2026-12-24';
+const TODAY = '2026-12-25';
 
 const CATS = { bourbon: 'Bourbon', scotch: 'Scotch Whisky', japanese: 'Japanese Whisky', irish: 'Irish Whiskey', rye: 'Rye Whiskey', canadian: 'Canadian Whisky', world: 'World Whisky', allocated: 'Rare & Allocated', cognac: 'Cognac', brandy: 'Brandy & Armagnac', gifts: 'Gift Sets' };
 const inCat = (t) => P.filter((p) => p.tag === t);

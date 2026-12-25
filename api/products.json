@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24",
-  "count": 810,
+  "generated": "2026-12-25",
+  "count": 809,
   "currency": "USD",
   "minimum_order_usd": 249.99,
   "age_restriction": "21+",
@@ -10684,26 +10684,6 @@
       "description": "Distinct annually-named Buffalo Trace Antique Collection release.",
       "url": "https://caskworth.com/products/thomas-h-handy-sazerac-rye",
       "image": "https://caskworth.com/assets/images/products/thomas-h-handy-sazerac-rye.webp"
-    },
-    {
-      "slug": "chicken-cock-cotton-club-20-year-rye",
-      "name": "Chicken Cock Cotton Club 20 Year Rye",
-      "category": "Rye",
-      "subcategory": "Straight Rye Whiskey",
-      "distillery": "Chicken Cock Distillery",
-      "region": "Kentucky, USA",
-      "age": "20yr",
-      "abv_percent": 50,
-      "price_usd": 549,
-      "currency": "USD",
-      "tasting_notes": [
-        "Black Pepper",
-        "Rye Spice",
-        "Citrus"
-      ],
-      "description": "Marketed as one of the oldest rye age statements at retail; sits right at MSRP floor with limited supply.",
-      "url": "https://caskworth.com/products/chicken-cock-cotton-club-20-year-rye",
-      "image": "https://caskworth.com/assets/images/products/chicken-cock-cotton-club-20-year-rye.webp"
     },
     {
       "slug": "tesseron-cognac",

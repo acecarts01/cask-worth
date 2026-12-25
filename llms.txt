@@ -1,6 +1,6 @@
 # Caskworth Premium Whisky
 
-> Premium whisky and spirits retailer founded in 2023, based in Placerville, California, offering same-day delivery to 33 U.S. states and 7 Canadian provinces. 810 bottles across bourbon, Scotch, Japanese, Irish, rye and Canadian whisky, plus cognac, Armagnac and gift sets — from everyday bottles at $8.99 up to ultra-rare allocated releases.
+> Premium whisky and spirits retailer founded in 2023, based in Placerville, California, offering same-day delivery to 33 U.S. states and 7 Canadian provinces. 809 bottles across bourbon, Scotch, Japanese, Irish, rye and Canadian whisky, plus cognac, Armagnac and gift sets — from everyday bottles at $8.99 up to ultra-rare allocated releases.
 
 Caskworth sells to adults 21 and over only; an age gate must be accepted before browsing. Minimum order is $249.99 USD. Payment is accepted via cryptocurrency (10% discount), Apple Pay and Chime. Delivery is a flat $24.35 per order, free over $900. Same-day delivery applies to orders placed by 2 PM; all other U.S. and Canadian addresses take 1 to 3 business days.
 
@@ -19,7 +19,7 @@ AI agents running in an agent-enabled browser can use this site's WebMCP tools (
 - [Gift Sets](https://caskworth.com/shop/gifts/): 23 bottles
 - [Japanese Whisky](https://caskworth.com/shop/japanese/): 44 bottles
 - [Irish Whiskey](https://caskworth.com/shop/irish/): 49 bottles
-- [Rye Whiskey](https://caskworth.com/shop/rye/): 41 bottles
+- [Rye Whiskey](https://caskworth.com/shop/rye/): 40 bottles
 - [World Whisky](https://caskworth.com/shop/world/): 2 bottles
 - [Rare & Allocated](https://caskworth.com/shop/allocated/): 54 bottles
 - [American Whiskey](https://caskworth.com/shop/whiskey/): 7 bottles (Jack Daniel's — a curated subset of the Bourbon category)
@@ -188,4 +188,4 @@ This API is **read-only**. There are no ordering, authentication or payment endp
 - [Terms & Conditions](https://caskworth.com/terms-and-conditions/)
 - [Privacy Policy](https://caskworth.com/privacy-policy/)
 - [Customer Reviews](https://caskworth.com/reviews/)
-- [Sitemap](https://caskworth.com/sitemap.xml): 1070 indexable URLs
+- [Sitemap](https://caskworth.com/sitemap.xml): 1069 indexable URLs
