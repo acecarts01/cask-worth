@@ -31,6 +31,8 @@ for (const u of locs) {
 }
 console.log('sitemap urls:', locs.length);
 
+for (const c of ['.nav-drop-menu{', '#mob-nav{']) if (!read('assets/css/style.css').includes(c)) fail(`shared stylesheet lacks ${c}`);
+if (!read('assets/js/app.js').includes('buildMobNav')) fail('app.js lacks the phone menu builder');
 // product pages: canonical, json-ld, internal links
 const prods = fs.readdirSync('products').filter(f => f.endsWith('.html'));
 for (const f of prods) {
@@ -38,6 +40,8 @@ for (const f of prods) {
   const c = (h.match(/rel="canonical" href="([^"]+)"/) || [])[1];
   if (c !== `https://caskworth.com/products/${slug}`) fail(`canonical mismatch ${slug}: ${c}`);
   for (const m of h.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) { try { JSON.parse(m[1]); } catch { fail(`invalid JSON-LD ${slug}`); } }
+  // visible "undefined" text, and shared header styles that every product page relies on
+  if (/undefined/.test(h.replace(/<script(?![^>]*ld\+json)[\s\S]*?<\/script>/g, ''))) fail(`"undefined" shown on ${slug}`);
 }
 // internal links in html: no .html product links, no links to redirect sources
 let bad = 0;

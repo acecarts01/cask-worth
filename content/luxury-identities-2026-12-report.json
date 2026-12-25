@@ -1,0 +1,529 @@
+[
+ {
+  "id": "green-spot-chateau-leoville-barton",
+  "old": "green-spot-chateau-leoville-barton-1989-vintage",
+  "was": {
+   "name": "Green Spot Chateau Leoville Barton 1989 Vintage",
+   "abv": 46,
+   "price": 65000,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Green Spot Château Léoville Barton",
+   "abv": 46,
+   "price": 109.99,
+   "age": "NAS"
+  },
+  "source": "Sip Whiskey 109.99"
+ },
+ {
+  "id": "powers-johns-lane-12-year",
+  "old": "powers-johns-lane-28-year-single-cask-1993",
+  "was": {
+   "name": "Powers John's Lane 28 Year Single Cask 1993",
+   "abv": 46,
+   "price": 69000,
+   "age": "28yr"
+  },
+  "now": {
+   "name": "Powers John's Lane 12 Year",
+   "abv": 46,
+   "price": 69.99,
+   "age": "12yr"
+  },
+  "source": "Sip Whiskey and The Barrel Tap 69.99"
+ },
+ {
+  "id": "george-dickel-17-year-reserve",
+  "old": "george-dickel-rye-1988-cask-strength-heritage",
+  "was": {
+   "name": "George Dickel Rye 1988 Cask Strength Heritage",
+   "abv": 56,
+   "price": 65000,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "George Dickel 17 Year Reserve",
+   "abv": 46,
+   "price": 249.99,
+   "age": "17yr"
+  },
+  "source": "US shops 179.99 to 294.99, launch price 250"
+ },
+ {
+  "id": "whistlepig-boss-hog-v-spirit-of-mauve",
+  "old": "whistlepig-boss-hog-spirit-of-mauve-special-edition",
+  "was": {
+   "name": "WhistlePig Boss Hog Spirit of Mauve Special Edition",
+   "abv": 57.8,
+   "price": 89000,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "WhistlePig Boss Hog V Spirit of Mauve",
+   "abv": 0,
+   "price": 1199.99,
+   "age": "13yr"
+  },
+  "source": "Wooden Cork and The Barrel Tap 1,199.99"
+ },
+ {
+  "id": "parkers-heritage-promise-of-hope",
+  "old": "parkers-heritage-promise-of-hope-27-year-signed",
+  "was": {
+   "name": "Parker's Heritage Promise of Hope 27 Year Signed",
+   "abv": 48,
+   "price": 72000,
+   "age": "27yr"
+  },
+  "now": {
+   "name": "Parker's Heritage Promise of Hope",
+   "abv": 48,
+   "price": 1989.99,
+   "age": "10yr"
+  },
+  "source": "Wooden Cork 1,989.99"
+ },
+ {
+  "id": "parkers-heritage-27-year",
+  "old": "parkers-heritage-27-year-promise-of-hope",
+  "was": {
+   "name": "Parker's Heritage 27 Year Promise of Hope",
+   "abv": 48,
+   "price": 6999.99,
+   "age": "27yr"
+  },
+  "now": {
+   "name": "Parker's Heritage 27 Year",
+   "abv": 48,
+   "price": 3999.99,
+   "age": "27yr"
+  },
+  "source": "Wooden Cork 3,999.99"
+ },
+ {
+  "id": "very-xtra-old-fitzgerald-10-year",
+  "old": "old-fitzgerald-1954-bottled-in-bond-stitzel-weller",
+  "was": {
+   "name": "Old Fitzgerald 1954 Bottled-in-Bond Stitzel-Weller",
+   "abv": 50,
+   "price": 98000,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Very Xtra Old Fitzgerald 10 Year",
+   "abv": 50,
+   "price": 5299.99,
+   "age": "10yr"
+  },
+  "source": "converted, The Whisky Exchange 4,000 GBP for 1956 and 1958 vintages"
+ },
+ {
+  "id": "michters-celebration-sour-mash",
+  "old": "michters-25-year-celebration-bourbon",
+  "was": {
+   "name": "Michter's 25 Year Celebration Bourbon",
+   "abv": 58.4,
+   "price": 26999.99,
+   "age": "25yr"
+  },
+  "now": {
+   "name": "Michter's Celebration Sour Mash",
+   "abv": 57.6,
+   "price": 14999.99,
+   "age": "NAS"
+  },
+  "source": "Sip Whiskey 14,999.99, 2025 release"
+ },
+ {
+  "id": "michters-25-year-rye",
+  "old": "michters-25-year-american-rye-pre-prohibition-era",
+  "was": {
+   "name": "Michter's 25 Year American Rye Pre-Prohibition Era",
+   "abv": 58.4,
+   "price": 145000,
+   "age": "25yr"
+  },
+  "now": {
+   "name": "Michter's 25 Year Rye",
+   "abv": 58.65,
+   "price": 25000,
+   "age": "25yr"
+  },
+  "source": "auctions: Bonhams Skinner 25,000 in 2023, Unicorn 20,500"
+ },
+ {
+  "id": "redbreast-32-year-dream-cask",
+  "old": "redbreast-32-year-cask-strength",
+  "was": {
+   "name": "Redbreast 32 Year Cask Strength",
+   "abv": 52.5,
+   "price": 6999.99,
+   "age": "32yr"
+  },
+  "now": {
+   "name": "Redbreast 32 Year Dream Cask",
+   "abv": 46.5,
+   "price": 3999.99,
+   "age": "32yr"
+  },
+  "source": "converted, Green Acres 3,600 EUR; auctions 2,200 to 2,400 GBP"
+ },
+ {
+  "id": "frapin-1270",
+  "old": "frapin-1858-grande-champagne-1er-cru",
+  "was": {
+   "name": "Frapin 1858 Grande Champagne 1er Cru",
+   "abv": 41,
+   "price": 195000,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Frapin 1270 Grande Champagne",
+   "abv": 40,
+   "price": 54.99,
+   "age": "NAS"
+  },
+  "source": "Sip Whiskey 54.99"
+ },
+ {
+  "id": "chateau-de-laubade-1988-vintage-armagnac",
+  "old": "chateau-de-laubade-1888-vintage-armagnac",
+  "was": {
+   "name": "Chateau de Laubade 1888 Vintage Armagnac",
+   "abv": 40,
+   "price": 98000,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Chateau de Laubade 1988 Vintage Armagnac",
+   "abv": 40,
+   "price": 179.99,
+   "age": "NAS"
+  },
+  "source": "converted, Amathus 134 GBP"
+ },
+ {
+  "id": "courvoisier-lesprit",
+  "old": "courvoisier-lesprit-original-1800s-reserve",
+  "was": {
+   "name": "Courvoisier L'Esprit Original 1800s Reserve",
+   "abv": 40,
+   "price": 98000,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Courvoisier L'Esprit",
+   "abv": 42,
+   "price": 3499.99,
+   "age": "NAS"
+  },
+  "source": "converted, auctions 1,750 to 2,630 GBP"
+ },
+ {
+  "id": "dalmore-trinitas-64-year",
+  "old": "dalmore-62-year-trinitas",
+  "was": {
+   "name": "Dalmore 62 Year Trinitas",
+   "abv": 42,
+   "price": 195000,
+   "age": "62yr"
+  },
+  "now": {
+   "name": "Dalmore Trinitas 64 Year",
+   "abv": 40.5,
+   "price": 160000,
+   "age": "64yr"
+  },
+  "source": "two bottles sold at 100,000 GBP in 2010; valued above 160,000"
+ },
+ {
+  "id": "glenfiddich-janet-sheed-roberts-reserve",
+  "old": "the-glenfiddich-janet-sheed-roberts-reserve-1955-set",
+  "was": {
+   "name": "The Glenfiddich Janet Sheed Roberts Reserve 1955 Set",
+   "abv": 0,
+   "price": 285000,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Glenfiddich Janet Sheed Roberts Reserve",
+   "abv": 44.4,
+   "price": 94000,
+   "age": "55yr"
+  },
+  "source": "auction, 94,000 in New York in 2012"
+ },
+ {
+  "id": "macallan-25-year-sherry-oak",
+  "old": "macallan-25-year-double-cask",
+  "was": {
+   "name": "Macallan 25 Year Double Cask",
+   "abv": 43,
+   "price": 1299.99,
+   "age": "25yr"
+  },
+  "now": {
+   "name": "Macallan 25 Year Sherry Oak",
+   "abv": 43,
+   "price": 2499.99,
+   "age": "25yr"
+  },
+  "source": "Wooden Cork and Sip Whiskey 2,499.99"
+ },
+ {
+  "id": "macallan-40-year-red-collection",
+  "old": "macallan-40-year-double-cask",
+  "was": {
+   "name": "Macallan 40 Year Double Cask",
+   "abv": 43,
+   "price": 12999.99,
+   "age": "40yr"
+  },
+  "now": {
+   "name": "Macallan 40 Year Red Collection",
+   "abv": 0,
+   "price": 21499.99,
+   "age": "40yr"
+  },
+  "source": "Selfridges 21,450; Master of Malt 16,000 GBP"
+ },
+ {
+  "id": "macallan-50-year-red-collection",
+  "old": "macallan-50-year-in-lalique-crystal",
+  "was": {
+   "name": "Macallan 50 Year in Lalique Crystal",
+   "abv": 46,
+   "price": 39999.99,
+   "age": "50yr"
+  },
+  "now": {
+   "name": "Macallan 50 Year Red Collection",
+   "abv": 45.1,
+   "price": 54999.99,
+   "age": "50yr"
+  },
+  "source": "The Liquor Barn 54,999.99"
+ },
+ {
+  "id": "dalmore-17-year-luminary-no-3",
+  "old": "dalmore-luminary-no3-1987",
+  "was": {
+   "name": "Dalmore Luminary No.3 1987",
+   "abv": 46.5,
+   "price": 14999.99,
+   "age": "36yr"
+  },
+  "now": {
+   "name": "Dalmore 17 Year Luminary No. 3",
+   "abv": 49.2,
+   "price": 399.99,
+   "age": "17yr"
+  },
+  "source": "launch price 399.99"
+ },
+ {
+  "id": "port-ellen-32-year-12th-release",
+  "old": "port-ellen-32-year-13th-release",
+  "was": {
+   "name": "Port Ellen 32 Year 13th Release",
+   "abv": 52.6,
+   "price": 7999.99,
+   "age": "32yr"
+  },
+  "now": {
+   "name": "Port Ellen 32 Year 12th Release",
+   "abv": 52.5,
+   "price": 5239.99,
+   "age": "32yr"
+  },
+  "source": "CaskCartel 5,239.99"
+ },
+ {
+  "id": "port-ellen-37-year-16th-release",
+  "old": "port-ellen-38-year-annual-release",
+  "was": {
+   "name": "Port Ellen 38 Year Annual Release",
+   "abv": 50.4,
+   "price": 11999.99,
+   "age": "38yr"
+  },
+  "now": {
+   "name": "Port Ellen 37 Year 16th Release",
+   "abv": 55.2,
+   "price": 6199.99,
+   "age": "37yr"
+  },
+  "source": "CaskCartel 6,199.99"
+ },
+ {
+  "id": "karuizawa-1964-48-year-old-cask-3603",
+  "old": "karuizawa-1964-noh-whisky-single-cask",
+  "was": {
+   "name": "Karuizawa 1964 Noh Whisky Single Cask",
+   "abv": 56,
+   "price": 195000,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Karuizawa 1964 48 Year Cask 3603",
+   "abv": 57.7,
+   "price": 26999.99,
+   "age": "48yr"
+  },
+  "source": "auction, 26,825 in March 2026"
+ },
+ {
+  "id": "nikka-yoichi-1987-single-cask",
+  "old": "nikka-yoichi-1987-single-cask-35-year",
+  "was": {
+   "name": "Nikka Yoichi 1987 Single Cask 35 Year",
+   "abv": 52,
+   "price": 75000,
+   "age": "35yr"
+  },
+  "now": {
+   "name": "Nikka Yoichi 1987 Single Cask",
+   "abv": 0,
+   "price": 2999.99,
+   "age": "NAS"
+  },
+  "source": "converted, Nick's 4,499 AUD; auctions 1,900 GBP to 3,068 EUR"
+ },
+ {
+  "id": "yamazaki-1984-25th-anniversary",
+  "old": "suntory-yamazaki-1984-single-cask",
+  "was": {
+   "name": "Suntory Yamazaki 1984 Single Cask",
+   "abv": 57,
+   "price": 19999.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Yamazaki 1984 25th Anniversary",
+   "abv": 48,
+   "price": 18899.99,
+   "age": "25yr"
+  },
+  "source": "converted, whisky.auction 14,200 GBP"
+ },
+ {
+  "id": "alberta-premium-dark-horse",
+  "old": "alberta-premium-30-year-dark-horse",
+  "was": {
+   "name": "Alberta Premium 30 Year Dark Horse",
+   "abv": 40,
+   "price": 2499.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Alberta Premium Dark Horse",
+   "abv": 45,
+   "price": 31.99,
+   "age": "NAS"
+  },
+  "source": "US listings 29.99 to 31.99; 34.95 CAD"
+ },
+ {
+  "id": "alberta-premium-20-year",
+  "old": "alberta-premium-25-year",
+  "was": {
+   "name": "Alberta Premium 25 Year",
+   "abv": 40,
+   "price": 1799.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Alberta Premium 20 Year",
+   "abv": 42,
+   "price": 69.99,
+   "age": "20yr"
+  },
+  "source": "converted, Craft Cellars 95.99 CAD"
+ },
+ {
+  "id": "highwood-ninety-20-year",
+  "old": "highwood-25-year-presidents-reserve",
+  "was": {
+   "name": "Highwood 25 Year President's Reserve",
+   "abv": 40,
+   "price": 1499.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Highwood Ninety 20 Year",
+   "abv": 45,
+   "price": 58.99,
+   "age": "20yr"
+  },
+  "source": "converted, Wine and Beyond 80.99 CAD"
+ },
+ {
+  "id": "glen-breton-rare-14-year",
+  "old": "glenora-glen-breton-rare-25-year",
+  "was": {
+   "name": "Glenora Glen Breton Rare 25 Year",
+   "abv": 40,
+   "price": 3999.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Glen Breton Rare 14 Year",
+   "abv": 43,
+   "price": 139.99,
+   "age": "14yr"
+  },
+  "source": "The Liquor Barn 139.99"
+ },
+ {
+  "id": "martell-single-cru-petite-champagne",
+  "old": "martell-cohiba-edition",
+  "was": {
+   "name": "Martell Cohiba Edition",
+   "abv": 40,
+   "price": 349.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Martell Single Cru Petite Champagne",
+   "abv": 40,
+   "price": 116.99,
+   "age": "NAS"
+  },
+  "source": "converted, The Whisky Exchange 87.95 GBP"
+ },
+ {
+  "id": "crown-royal-cask-no-16",
+  "old": "gimli-distillery-crown-royal-cask-series-no16",
+  "was": {
+   "name": "Gimli Distillery Crown Royal Cask Series No.16",
+   "abv": 40,
+   "price": 1299.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Crown Royal Cask No. 16",
+   "abv": 40,
+   "price": 999.99,
+   "age": "NAS"
+  },
+  "source": "Wooden Cork 999.99"
+ },
+ {
+  "id": "whistlepig-farmstock-rye-crop-no003",
+  "old": "whistlepig-farmstock-rye-crop-no003",
+  "was": {
+   "name": "WhistlePig FarmStock Rye Crop No.003",
+   "abv": 43,
+   "price": 74.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "WhistlePig FarmStock Rye Crop No.003",
+   "abv": 43,
+   "price": 74.99,
+   "age": "NAS"
+  },
+  "source": "US listings 71.99 to 72.99"
+ }
+]

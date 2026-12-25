@@ -3,7 +3,7 @@
 import fs from 'fs';
 import { execSync } from 'child_process';
 const DRY = process.argv.includes('--dry');
-const files = execSync('git ls-files "*.html"', { maxBuffer: 1 << 26 }).toString().split('\n').filter(f => f && !/^(Reviews Folder|Products to Stock|New |new |backlink|node_modules)/.test(f));
+const files = execSync('git ls-files -co --exclude-standard "*.html"', { maxBuffer: 1 << 26 }).toString().split('\n').filter(f => f && fs.existsSync(f) && !/^(Reviews Folder|Products to Stock|New |new |backlink|node_modules)/.test(f));
 const dec = s => s.replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 const rx = /("@type":\s*"WebPage",\s*"@id":\s*"[^"]*",\s*"url":\s*"[^"]*",\s*"name":\s*)"((?:[^"\\]|\\.)*)"/;
 let changed = 0, same = 0, none = 0;

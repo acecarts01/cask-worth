@@ -7,7 +7,7 @@
       "type": "skill",
       "description": "Search and browse the Caskworth premium whisky and spirits catalogue, look up bottle details and pricing, check delivery coverage and ordering terms, and stage items in the cart.",
       "url": "https://caskworth.com/.well-known/agent-skills/caskworth-catalog/SKILL.md",
-      "sha256": "dc22d1e5db04e1d4fef0b59171ee28a40bb3c457baaf19e2dbd8ace0bae24240"
+      "sha256": "44f2a9ed171762dd3374272502fefa5406a1f03b0a10b36a4259242bb4294908"
     }
   ]
 }

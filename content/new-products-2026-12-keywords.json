@@ -1,0 +1,1275 @@
+{
+ "0": {
+  "kw": "glenlivet 12",
+  "us": 18100,
+  "kd": "13",
+  "intent": "C"
+ },
+ "1": {
+  "kw": "four roses bourbon",
+  "us": 22200,
+  "kd": "23",
+  "intent": "C"
+ },
+ "2": {
+  "kw": "buy penelope bourbon online",
+  "us": 18100,
+  "kd": "24",
+  "intent": "I",
+  "secondary": [
+   "penelope bourbon price",
+   "penelope bourbon for sale",
+   "buy penelope bourbon",
+   "order penelope bourbon",
+   "penelope bourbon delivery"
+  ],
+  "src": "Buy-intent form of \"penelope bourbon\" (Semrush US Dec 2026: volume 18100, KD 24, intent I); volume of the buy-intent form not checked"
+ },
+ "3": {
+  "kw": "crown royal apple",
+  "us": 12100,
+  "kd": "14",
+  "intent": "T"
+ },
+ "4": {
+  "kw": "crown royal chocolate",
+  "us": 12100,
+  "kd": "21",
+  "intent": "IC"
+ },
+ "5": {
+  "kw": "buy weller special reserve online",
+  "us": 12100,
+  "kd": "16",
+  "intent": "I",
+  "secondary": [
+   "weller special reserve price",
+   "weller special reserve for sale",
+   "buy weller special reserve",
+   "order weller special reserve",
+   "weller special reserve delivery"
+  ],
+  "src": "Buy-intent form of \"weller special reserve\" (Semrush US Dec 2026: volume 12100, KD 16, intent I); volume of the buy-intent form not checked"
+ },
+ "6": {
+  "kw": "buy macallan 15 online",
+  "us": 9900,
+  "kd": "15",
+  "intent": "I",
+  "secondary": [
+   "macallan 15 price",
+   "macallan 15 for sale",
+   "buy macallan 15",
+   "order macallan 15",
+   "macallan 15 delivery"
+  ],
+  "src": "Buy-intent form of \"macallan 15\" (Semrush US Dec 2026: volume 9900, KD 15, intent I); volume of the buy-intent form not checked"
+ },
+ "7": {
+  "kw": "buy crown royal marquis online",
+  "us": 12100,
+  "kd": "21",
+  "intent": "I",
+  "secondary": [
+   "crown royal marquis price",
+   "crown royal marquis for sale",
+   "buy crown royal marquis",
+   "order crown royal marquis",
+   "crown royal marquis delivery"
+  ],
+  "src": "Buy-intent form of \"crown royal marquis\" (Semrush US Dec 2026: volume 12100, KD 21, intent I); volume of the buy-intent form not checked"
+ },
+ "8": {
+  "kw": "old fitzgerald 7 year",
+  "us": 12100,
+  "kd": "17",
+  "intent": "C"
+ },
+ "9": {
+  "kw": "buy seagrams 7 online",
+  "us": 12100,
+  "kd": "22",
+  "intent": "I",
+  "secondary": [
+   "seagrams 7 price",
+   "seagrams 7 for sale",
+   "buy seagrams 7",
+   "order seagrams 7",
+   "seagrams 7 delivery"
+  ],
+  "src": "Buy-intent form of \"seagrams 7\" (Semrush US Dec 2026: volume 12100, KD 22, intent I); volume of the buy-intent form not checked"
+ },
+ "10": {
+  "kw": "four roses single barrel",
+  "us": 9900,
+  "kd": "28",
+  "intent": "C"
+ },
+ "11": {
+  "kw": "buy sazerac rye online",
+  "us": 9900,
+  "kd": "",
+  "intent": "I",
+  "secondary": [
+   "sazerac rye price",
+   "sazerac rye for sale",
+   "buy sazerac rye",
+   "order sazerac rye",
+   "sazerac rye delivery"
+  ],
+  "src": "Buy-intent form of \"sazerac rye\" (Semrush US Dec 2026: volume 9900, KD n/a, intent I); volume of the buy-intent form not checked"
+ },
+ "12": {
+  "kw": "weller single barrel",
+  "us": 9900,
+  "kd": "16",
+  "intent": "IC"
+ },
+ "13": {
+  "kw": "buy weller cypb online",
+  "us": 9900,
+  "kd": "9",
+  "intent": "I",
+  "secondary": [
+   "weller cypb price",
+   "weller cypb for sale",
+   "buy weller cypb",
+   "order weller cypb",
+   "weller cypb delivery"
+  ],
+  "src": "Buy-intent form of \"weller cypb\" (Semrush US Dec 2026: volume 9900, KD 9, intent I); volume of the buy-intent form not checked"
+ },
+ "14": {
+  "kw": "eagle rare 12",
+  "us": 9900,
+  "kd": "21",
+  "intent": "?"
+ },
+ "15": {
+  "kw": "buy traveller whiskey online",
+  "us": 8100,
+  "kd": "21",
+  "intent": "I",
+  "secondary": [
+   "traveller whiskey price",
+   "traveller whiskey for sale",
+   "buy traveller whiskey",
+   "order traveller whiskey",
+   "traveller whiskey delivery"
+  ],
+  "src": "Buy-intent form of \"traveller whiskey\" (Semrush US Dec 2026: volume 8100, KD 21, intent I); volume of the buy-intent form not checked"
+ },
+ "16": {
+  "kw": "buy glenfiddich 15 online",
+  "us": 3600,
+  "kd": "10",
+  "intent": "I",
+  "secondary": [
+   "glenfiddich 15 price",
+   "glenfiddich 15 for sale",
+   "buy glenfiddich 15",
+   "order glenfiddich 15",
+   "glenfiddich 15 delivery"
+  ],
+  "src": "Buy-intent form of \"glenfiddich 15\" (Semrush US Dec 2026: volume 3600, KD 10, intent I); volume of the buy-intent form not checked"
+ },
+ "17": {
+  "kw": "glenlivet 18",
+  "us": 6600,
+  "kd": "12",
+  "intent": "C"
+ },
+ "18": {
+  "kw": "crown royal blackberry",
+  "us": 6600,
+  "kd": "13",
+  "intent": "C"
+ },
+ "19": {
+  "kw": "brothers bond bourbon",
+  "us": 8100,
+  "kd": "28",
+  "intent": "C"
+ },
+ "20": {
+  "kw": "jameson triple triple",
+  "us": 6600,
+  "kd": "23",
+  "intent": "C"
+ },
+ "21": {
+  "kw": "glenfiddich 14",
+  "us": 5400,
+  "kd": "23",
+  "intent": "T"
+ },
+ "22": {
+  "kw": "crown royal peach",
+  "us": 6600,
+  "kd": "9",
+  "intent": "C"
+ },
+ "23": {
+  "kw": "buy indri whisky online",
+  "us": 1300,
+  "kd": "13",
+  "intent": "I",
+  "secondary": [
+   "indri whisky price",
+   "indri whisky for sale",
+   "buy indri whisky",
+   "order indri whisky",
+   "indri whisky delivery"
+  ],
+  "src": "Buy-intent form of \"indri whisky\" (Semrush US Dec 2026: volume 1300, KD 13, intent I); volume of the buy-intent form not checked"
+ },
+ "24": {
+  "kw": "buy martell blue swift online",
+  "us": 5400,
+  "kd": "10",
+  "intent": "I",
+  "secondary": [
+   "martell blue swift price",
+   "martell blue swift for sale",
+   "buy martell blue swift",
+   "order martell blue swift",
+   "martell blue swift delivery"
+  ],
+  "src": "Buy-intent form of \"martell blue swift\" (Semrush US Dec 2026: volume 5400, KD 10, intent I); volume of the buy-intent form not checked"
+ },
+ "25": {
+  "kw": "glenlivet 15",
+  "us": 3600,
+  "kd": "10",
+  "intent": "C"
+ },
+ "26": {
+  "kw": "stagg jr",
+  "us": 5400,
+  "kd": "10",
+  "intent": "IC"
+ },
+ "27": {
+  "kw": "buy dalmore 12 online",
+  "us": 2900,
+  "kd": "10",
+  "intent": "I",
+  "secondary": [
+   "dalmore 12 price",
+   "dalmore 12 for sale",
+   "buy dalmore 12",
+   "order dalmore 12",
+   "dalmore 12 delivery"
+  ],
+  "src": "Buy-intent form of \"dalmore 12\" (Semrush US Dec 2026: volume 2900, KD 10, intent I); volume of the buy-intent form not checked"
+ },
+ "28": {
+  "kw": "buy buchanans 18 online",
+  "us": 5400,
+  "kd": "9",
+  "intent": "I",
+  "secondary": [
+   "buchanans 18 price",
+   "buchanans 18 for sale",
+   "buy buchanans 18",
+   "order buchanans 18",
+   "buchanans 18 delivery"
+  ],
+  "src": "Buy-intent form of \"buchanans 18\" (Semrush US Dec 2026: volume 5400, KD 9, intent I); volume of the buy-intent form not checked"
+ },
+ "29": {
+  "kw": "old grand dad 114",
+  "us": 5400,
+  "kd": "",
+  "intent": "?"
+ },
+ "30": {
+  "kw": "tx whiskey",
+  "us": 5400,
+  "kd": "21",
+  "intent": "C"
+ },
+ "31": {
+  "kw": "jack daniels blackberry",
+  "us": 5400,
+  "kd": "26",
+  "intent": "IC"
+ },
+ "32": {
+  "kw": "buy bird dog whiskey online",
+  "us": 5400,
+  "kd": "9",
+  "intent": "I",
+  "secondary": [
+   "bird dog whiskey price",
+   "bird dog whiskey for sale",
+   "buy bird dog whiskey",
+   "order bird dog whiskey",
+   "bird dog whiskey delivery"
+  ],
+  "src": "Buy-intent form of \"bird dog whiskey\" (Semrush US Dec 2026: volume 5400, KD 9, intent I); volume of the buy-intent form not checked"
+ },
+ "33": {
+  "kw": "buy skrewball online",
+  "us": 4400,
+  "kd": "27",
+  "intent": "I",
+  "secondary": [
+   "skrewball price",
+   "skrewball for sale",
+   "buy skrewball",
+   "order skrewball",
+   "skrewball delivery"
+  ],
+  "src": "Buy-intent form of \"skrewball\" (Semrush US Dec 2026: volume 4400, KD 27, intent I); volume of the buy-intent form not checked"
+ },
+ "34": {
+  "kw": "buy alberta premium online",
+  "us": 480,
+  "kd": "22",
+  "intent": "I",
+  "secondary": [
+   "alberta premium price",
+   "alberta premium for sale",
+   "buy alberta premium",
+   "order alberta premium",
+   "alberta premium delivery"
+  ],
+  "src": "Buy-intent form of \"alberta premium\" (Semrush US Dec 2026: volume 480, KD 22, intent I); volume of the buy-intent form not checked"
+ },
+ "35": {
+  "kw": "buy knob creek 12 online",
+  "us": 4400,
+  "kd": "23",
+  "intent": "I",
+  "secondary": [
+   "knob creek 12 price",
+   "knob creek 12 for sale",
+   "buy knob creek 12",
+   "order knob creek 12",
+   "knob creek 12 delivery"
+  ],
+  "src": "Buy-intent form of \"knob creek 12\" (Semrush US Dec 2026: volume 4400, KD 23, intent I); volume of the buy-intent form not checked"
+ },
+ "36": {
+  "kw": "buy buchanans pineapple online",
+  "us": 4400,
+  "kd": "13",
+  "intent": "I",
+  "secondary": [
+   "buchanans pineapple price",
+   "buchanans pineapple for sale",
+   "buy buchanans pineapple",
+   "order buchanans pineapple",
+   "buchanans pineapple delivery"
+  ],
+  "src": "Buy-intent form of \"buchanans pineapple\" (Semrush US Dec 2026: volume 4400, KD 13, intent I); volume of the buy-intent form not checked"
+ },
+ "37": {
+  "kw": "old forester 1910",
+  "us": 4400,
+  "kd": "15",
+  "intent": "C"
+ },
+ "38": {
+  "kw": "frank august bourbon",
+  "us": 4400,
+  "kd": "24",
+  "intent": "?"
+ },
+ "39": {
+  "kw": "benchmark bourbon",
+  "us": 4400,
+  "kd": "16",
+  "intent": "IC"
+ },
+ "40": {
+  "kw": "jack daniels single barrel barrel proof",
+  "us": 4400,
+  "kd": "21",
+  "intent": "C"
+ },
+ "41": {
+  "kw": "jack daniels winter jack",
+  "us": 4400,
+  "kd": "17",
+  "intent": "C"
+ },
+ "42": {
+  "kw": "glenlivet 14",
+  "us": 3600,
+  "kd": "14",
+  "intent": "C"
+ },
+ "43": {
+  "kw": "buy crown royal reserve online",
+  "us": 2400,
+  "kd": "14",
+  "intent": "I",
+  "secondary": [
+   "crown royal reserve price",
+   "crown royal reserve for sale",
+   "buy crown royal reserve",
+   "order crown royal reserve",
+   "crown royal reserve delivery"
+  ],
+  "src": "Buy-intent form of \"crown royal reserve\" (Semrush US Dec 2026: volume 2400, KD 14, intent I); volume of the buy-intent form not checked"
+ },
+ "44": {
+  "kw": "crown royal vanilla",
+  "us": 3600,
+  "kd": "15",
+  "intent": "C"
+ },
+ "45": {
+  "kw": "bowmore 12",
+  "us": 720,
+  "kd": "7",
+  "intent": "C"
+ },
+ "46": {
+  "kw": "crown royal salted caramel",
+  "us": 2900,
+  "kd": "15",
+  "intent": "C"
+ },
+ "47": {
+  "kw": "woodinville bourbon",
+  "us": 3600,
+  "kd": "20",
+  "intent": "IT"
+ },
+ "48": {
+  "kw": "evan williams bottled in bond",
+  "us": 3600,
+  "kd": "16",
+  "intent": "C"
+ },
+ "49": {
+  "kw": "branson cognac",
+  "us": 3600,
+  "kd": "28",
+  "intent": "C"
+ },
+ "50": {
+  "kw": "glenlivet caribbean reserve",
+  "us": 2900,
+  "kd": "9",
+  "intent": "C"
+ },
+ "51": {
+  "kw": "glenlivet founders reserve",
+  "us": 1600,
+  "kd": "9",
+  "intent": "IC"
+ },
+ "52": {
+  "kw": "buy glenfiddich 21 online",
+  "us": 2400,
+  "kd": "10",
+  "intent": "I",
+  "secondary": [
+   "glenfiddich 21 price",
+   "glenfiddich 21 for sale",
+   "buy glenfiddich 21",
+   "order glenfiddich 21",
+   "glenfiddich 21 delivery"
+  ],
+  "src": "Buy-intent form of \"glenfiddich 21\" (Semrush US Dec 2026: volume 2400, KD 10, intent I); volume of the buy-intent form not checked"
+ },
+ "53": {
+  "kw": "buy bearface whiskey online",
+  "us": 320,
+  "kd": "22",
+  "intent": "N",
+  "secondary": [
+   "bearface whiskey price",
+   "bearface whiskey for sale",
+   "buy bearface whiskey",
+   "order bearface whiskey",
+   "bearface whiskey delivery"
+  ],
+  "src": "Buy-intent form of \"bearface whiskey\" (Semrush US Dec 2026: volume 320, KD 22, intent N); volume of the buy-intent form not checked"
+ },
+ "54": {
+  "kw": "jameson orange",
+  "us": 2900,
+  "kd": "13",
+  "intent": "C"
+ },
+ "55": {
+  "kw": "st remy brandy",
+  "us": 480,
+  "kd": "10",
+  "intent": "C"
+ },
+ "56": {
+  "kw": "ardbeg 10",
+  "us": 1900,
+  "kd": "13",
+  "intent": "C"
+ },
+ "57": {
+  "kw": "ardbeg uigeadail",
+  "us": 1900,
+  "kd": "9",
+  "intent": "C"
+ },
+ "58": {
+  "kw": "dimple pinch",
+  "us": 2400,
+  "kd": "8",
+  "intent": "IC"
+ },
+ "59": {
+  "kw": "buy blood oath bourbon online",
+  "us": 2900,
+  "kd": "18",
+  "intent": "I",
+  "secondary": [
+   "blood oath bourbon price",
+   "blood oath bourbon for sale",
+   "buy blood oath bourbon",
+   "order blood oath bourbon",
+   "blood oath bourbon delivery"
+  ],
+  "src": "Buy-intent form of \"blood oath bourbon\" (Semrush US Dec 2026: volume 2900, KD 18, intent I); volume of the buy-intent form not checked"
+ },
+ "60": {
+  "kw": "smoke wagon bourbon",
+  "us": 2900,
+  "kd": "20",
+  "intent": "?"
+ },
+ "61": {
+  "kw": "uncle nearest 1884",
+  "us": 2900,
+  "kd": "24",
+  "intent": "IC"
+ },
+ "62": {
+  "kw": "redwood empire bourbon",
+  "us": 2900,
+  "kd": "",
+  "intent": "C"
+ },
+ "63": {
+  "kw": "chicken cock whiskey",
+  "us": 2900,
+  "kd": "23",
+  "intent": "C"
+ },
+ "64": {
+  "kw": "buy tincup whiskey online",
+  "us": 2900,
+  "kd": "24",
+  "intent": "N",
+  "secondary": [
+   "tincup whiskey price",
+   "tincup whiskey for sale",
+   "buy tincup whiskey",
+   "order tincup whiskey",
+   "tincup whiskey delivery"
+  ],
+  "src": "Buy-intent form of \"tincup whiskey\" (Semrush US Dec 2026: volume 2900, KD 24, intent N); volume of the buy-intent form not checked"
+ },
+ "65": {
+  "kw": "westward whiskey",
+  "us": 2900,
+  "kd": "27",
+  "intent": "?"
+ },
+ "66": {
+  "kw": "highland park 12",
+  "us": 1300,
+  "kd": "14",
+  "intent": "C"
+ },
+ "67": {
+  "kw": "macallan rare cask",
+  "us": 1900,
+  "kd": "17",
+  "intent": "IC"
+ },
+ "68": {
+  "kw": "balvenie 14",
+  "us": 2400,
+  "kd": "19",
+  "intent": "T"
+ },
+ "69": {
+  "kw": "signal hill whisky",
+  "us": 20,
+  "kd": "8",
+  "intent": "IC"
+ },
+ "70": {
+  "kw": "buchanans master",
+  "us": 2400,
+  "kd": "14",
+  "intent": "IC"
+ },
+ "71": {
+  "kw": "buy four roses small batch select online",
+  "us": 2400,
+  "kd": "16",
+  "intent": "I",
+  "secondary": [
+   "four roses small batch select price",
+   "four roses small batch select for sale",
+   "buy four roses small batch select",
+   "order four roses small batch select",
+   "four roses small batch select delivery"
+  ],
+  "src": "Buy-intent form of \"four roses small batch select\" (Semrush US Dec 2026: volume 2400, KD 16, intent I); volume of the buy-intent form not checked"
+ },
+ "72": {
+  "kw": "jack daniels 12 year",
+  "us": 2400,
+  "kd": "18",
+  "intent": "C"
+ },
+ "73": {
+  "kw": "buy little book bourbon online",
+  "us": 2400,
+  "kd": "20",
+  "intent": "I",
+  "secondary": [
+   "little book bourbon price",
+   "little book bourbon for sale",
+   "buy little book bourbon",
+   "order little book bourbon",
+   "little book bourbon delivery"
+  ],
+  "src": "Buy-intent form of \"little book bourbon\" (Semrush US Dec 2026: volume 2400, KD 20, intent I); volume of the buy-intent form not checked"
+ },
+ "74": {
+  "kw": "pinhook bourbon",
+  "us": 2400,
+  "kd": "9",
+  "intent": "C"
+ },
+ "75": {
+  "kw": "buy old overholt online",
+  "us": 2400,
+  "kd": "17",
+  "intent": "I",
+  "secondary": [
+   "old overholt price",
+   "old overholt for sale",
+   "buy old overholt",
+   "order old overholt",
+   "old overholt delivery"
+  ],
+  "src": "Buy-intent form of \"old overholt\" (Semrush US Dec 2026: volume 2400, KD 17, intent I); volume of the buy-intent form not checked"
+ },
+ "76": {
+  "kw": "laphroaig quarter cask",
+  "us": 590,
+  "kd": "12",
+  "intent": "C"
+ },
+ "77": {
+  "kw": "macallan 18 sherry oak",
+  "us": 1900,
+  "kd": "13",
+  "intent": "C"
+ },
+ "78": {
+  "kw": "elijah craig 15",
+  "us": 1900,
+  "kd": "17",
+  "intent": "C"
+ },
+ "79": {
+  "kw": "angels envy triple oak",
+  "us": 1900,
+  "kd": "16",
+  "intent": "?"
+ },
+ "80": {
+  "kw": "joseph magnus cigar blend",
+  "us": 1900,
+  "kd": "14",
+  "intent": "?"
+ },
+ "81": {
+  "kw": "breckenridge bourbon",
+  "us": 1900,
+  "kd": "13",
+  "intent": "C"
+ },
+ "82": {
+  "kw": "jack daniels bonded",
+  "us": 1900,
+  "kd": "17",
+  "intent": "IC"
+ },
+ "83": {
+  "kw": "buy jim beam apple online",
+  "us": 1900,
+  "kd": "11",
+  "intent": "I",
+  "secondary": [
+   "jim beam apple price",
+   "jim beam apple for sale",
+   "buy jim beam apple",
+   "order jim beam apple",
+   "jim beam apple delivery"
+  ],
+  "src": "Buy-intent form of \"jim beam apple\" (Semrush US Dec 2026: volume 1900, KD 11, intent I); volume of the buy-intent form not checked"
+ },
+ "84": {
+  "kw": "jim beam honey",
+  "us": 1900,
+  "kd": "9",
+  "intent": "C"
+ },
+ "85": {
+  "kw": "jim beam vanilla",
+  "us": 1900,
+  "kd": "8",
+  "intent": "C"
+ },
+ "86": {
+  "kw": "buy mellow corn online",
+  "us": 1900,
+  "kd": "16",
+  "intent": "I",
+  "secondary": [
+   "mellow corn price",
+   "mellow corn for sale",
+   "buy mellow corn",
+   "order mellow corn",
+   "mellow corn delivery"
+  ],
+  "src": "Buy-intent form of \"mellow corn\" (Semrush US Dec 2026: volume 1900, KD 16, intent I); volume of the buy-intent form not checked"
+ },
+ "87": {
+  "kw": "whistlepig piggyback",
+  "us": 1900,
+  "kd": "22",
+  "intent": "C"
+ },
+ "88": {
+  "kw": "buy reifel rye online",
+  "us": 50,
+  "kd": "21",
+  "intent": "I",
+  "secondary": [
+   "reifel rye price",
+   "reifel rye for sale",
+   "buy reifel rye",
+   "order reifel rye",
+   "reifel rye delivery"
+  ],
+  "src": "Buy-intent form of \"reifel rye\" (Semrush US Dec 2026: volume 50, KD 21, intent I); volume of the buy-intent form not checked"
+ },
+ "89": {
+  "kw": "balvenie 12",
+  "us": 5400,
+  "kd": "30",
+  "intent": "C"
+ },
+ "90": {
+  "kw": "octomore",
+  "us": 1300,
+  "kd": "10",
+  "intent": "IC"
+ },
+ "91": {
+  "kw": "redbreast 15",
+  "us": 1600,
+  "kd": "11",
+  "intent": "C"
+ },
+ "92": {
+  "kw": "buy dalmore 15 online",
+  "us": 1300,
+  "kd": "12",
+  "intent": "I",
+  "secondary": [
+   "dalmore 15 price",
+   "dalmore 15 for sale",
+   "buy dalmore 15",
+   "order dalmore 15",
+   "dalmore 15 delivery"
+  ],
+  "src": "Buy-intent form of \"dalmore 15\" (Semrush US Dec 2026: volume 1300, KD 12, intent I); volume of the buy-intent form not checked"
+ },
+ "93": {
+  "kw": "dalmore cigar malt",
+  "us": 1300,
+  "kd": "8",
+  "intent": "C"
+ },
+ "94": {
+  "kw": "springbank 10",
+  "us": 1300,
+  "kd": "14",
+  "intent": "C"
+ },
+ "95": {
+  "kw": "amrut fusion",
+  "us": 1300,
+  "kd": "17",
+  "intent": "C"
+ },
+ "96": {
+  "kw": "bowmore 18",
+  "us": 1000,
+  "kd": "12",
+  "intent": "C"
+ },
+ "97": {
+  "kw": "ardbeg corryvreckan",
+  "us": 1000,
+  "kd": "",
+  "intent": "IC"
+ },
+ "98": {
+  "kw": "red spot whiskey",
+  "us": 1300,
+  "kd": "11",
+  "intent": "IC"
+ },
+ "99": {
+  "kw": "eh taylor rye",
+  "us": 1600,
+  "kd": "14",
+  "intent": "C"
+ },
+ "100": {
+  "kw": "buy knob creek 18 online",
+  "us": 1600,
+  "kd": "19",
+  "intent": "I",
+  "secondary": [
+   "knob creek 18 price",
+   "knob creek 18 for sale",
+   "buy knob creek 18",
+   "order knob creek 18",
+   "knob creek 18 delivery"
+  ],
+  "src": "Buy-intent form of \"knob creek 18\" (Semrush US Dec 2026: volume 1600, KD 19, intent I); volume of the buy-intent form not checked"
+ },
+ "101": {
+  "kw": "knob creek smoked maple",
+  "us": 1600,
+  "kd": "",
+  "intent": "C"
+ },
+ "102": {
+  "kw": "buy lagavulin 8 online",
+  "us": 590,
+  "kd": "16",
+  "intent": "N",
+  "secondary": [
+   "lagavulin 8 price",
+   "lagavulin 8 for sale",
+   "buy lagavulin 8",
+   "order lagavulin 8",
+   "lagavulin 8 delivery"
+  ],
+  "src": "Buy-intent form of \"lagavulin 8\" (Semrush US Dec 2026: volume 590, KD 16, intent N); volume of the buy-intent form not checked"
+ },
+ "103": {
+  "kw": "highland park 18",
+  "us": 880,
+  "kd": "7",
+  "intent": "C"
+ },
+ "104": {
+  "kw": "caol ila 12",
+  "us": 880,
+  "kd": "12",
+  "intent": "C"
+ },
+ "105": {
+  "kw": "blue spot whiskey",
+  "us": 1000,
+  "kd": "15",
+  "intent": "IC"
+ },
+ "106": {
+  "kw": "springbank 15",
+  "us": 1000,
+  "kd": "15",
+  "intent": "T"
+ },
+ "107": {
+  "kw": "glenfiddich 16",
+  "us": 1300,
+  "kd": "14",
+  "intent": "?"
+ },
+ "108": {
+  "kw": "buy old parr 12 online",
+  "us": 1300,
+  "kd": "11",
+  "intent": "N",
+  "secondary": [
+   "old parr 12 price",
+   "old parr 12 for sale",
+   "buy old parr 12",
+   "order old parr 12",
+   "old parr 12 delivery"
+  ],
+  "src": "Buy-intent form of \"old parr 12\" (Semrush US Dec 2026: volume 1300, KD 11, intent N); volume of the buy-intent form not checked"
+ },
+ "109": {
+  "kw": "old parr 18",
+  "us": 1300,
+  "kd": "7",
+  "intent": "IT"
+ },
+ "110": {
+  "kw": "old fitzgerald 10 year",
+  "us": 1300,
+  "kd": "7",
+  "intent": "C"
+ },
+ "111": {
+  "kw": "buy old forester statesman online",
+  "us": 1300,
+  "kd": "17",
+  "intent": "I",
+  "secondary": [
+   "old forester statesman price",
+   "old forester statesman for sale",
+   "buy old forester statesman",
+   "order old forester statesman",
+   "old forester statesman delivery"
+  ],
+  "src": "Buy-intent form of \"old forester statesman\" (Semrush US Dec 2026: volume 1300, KD 17, intent I); volume of the buy-intent form not checked"
+ },
+ "112": {
+  "kw": "legent bourbon",
+  "us": 1300,
+  "kd": "17",
+  "intent": "C"
+ },
+ "113": {
+  "kw": "knob creek single barrel",
+  "us": 1300,
+  "kd": "15",
+  "intent": "C"
+ },
+ "114": {
+  "kw": "buy crown royal northern harvest rye online",
+  "us": 320,
+  "kd": "14",
+  "intent": "I",
+  "secondary": [
+   "crown royal northern harvest rye price",
+   "crown royal northern harvest rye for sale",
+   "buy crown royal northern harvest rye",
+   "order crown royal northern harvest rye",
+   "crown royal northern harvest rye delivery"
+  ],
+  "src": "Buy-intent form of \"crown royal northern harvest rye\" (Semrush US Dec 2026: volume 320, KD 14, intent I); volume of the buy-intent form not checked"
+ },
+ "116": {
+  "kw": "bowmore 15",
+  "us": 390,
+  "kd": "13",
+  "intent": "C"
+ },
+ "117": {
+  "kw": "port charlotte 10",
+  "us": 480,
+  "kd": "15",
+  "intent": "C"
+ },
+ "118": {
+  "kw": "crown royal single malt",
+  "us": 590,
+  "kd": "22",
+  "intent": "C"
+ },
+ "119": {
+  "kw": "canadian club 1858",
+  "us": 590,
+  "kd": "7",
+  "intent": "C"
+ },
+ "121": {
+  "kw": "glenfarclas 25",
+  "us": 1000,
+  "kd": "23",
+  "intent": "C"
+ },
+ "122": {
+  "kw": "peerless double oak",
+  "us": 1000,
+  "kd": "11",
+  "intent": "?"
+ },
+ "123": {
+  "kw": "buy dalmore 18 online",
+  "us": 880,
+  "kd": "12",
+  "intent": "I",
+  "secondary": [
+   "dalmore 18 price",
+   "dalmore 18 for sale",
+   "buy dalmore 18",
+   "order dalmore 18",
+   "dalmore 18 delivery"
+  ],
+  "src": "Buy-intent form of \"dalmore 18\" (Semrush US Dec 2026: volume 880, KD 12, intent I); volume of the buy-intent form not checked"
+ },
+ "124": {
+  "kw": "glenallachie 15",
+  "us": 880,
+  "kd": "12",
+  "intent": "IC"
+ },
+ "125": {
+  "kw": "michters 10 year rye",
+  "us": 880,
+  "kd": "15",
+  "intent": "T"
+ },
+ "126": {
+  "kw": "old forester 1897",
+  "us": 880,
+  "kd": "6",
+  "intent": "IT"
+ },
+ "127": {
+  "kw": "old forester 100",
+  "us": 880,
+  "kd": "16",
+  "intent": "C"
+ },
+ "128": {
+  "kw": "buy michters sour mash online",
+  "us": 880,
+  "kd": "14",
+  "intent": "I",
+  "secondary": [
+   "michters sour mash price",
+   "michters sour mash for sale",
+   "buy michters sour mash",
+   "order michters sour mash",
+   "michters sour mash delivery"
+  ],
+  "src": "Buy-intent form of \"michters sour mash\" (Semrush US Dec 2026: volume 880, KD 14, intent I); volume of the buy-intent form not checked"
+ },
+ "129": {
+  "kw": "high west a midwinter nights dram",
+  "us": 880,
+  "kd": "11",
+  "intent": "IC"
+ },
+ "130": {
+  "kw": "jameson 18",
+  "us": 720,
+  "kd": "",
+  "intent": "C"
+ },
+ "131": {
+  "kw": "buy glen breton online",
+  "us": 20,
+  "kd": "24",
+  "intent": "N",
+  "secondary": [
+   "glen breton price",
+   "glen breton for sale",
+   "buy glen breton",
+   "order glen breton",
+   "glen breton delivery"
+  ],
+  "src": "Buy-intent form of \"glen breton\" (Semrush US Dec 2026: volume 20, KD 24, intent N); volume of the buy-intent form not checked"
+ },
+ "132": {
+  "kw": "ardbeg wee beastie",
+  "us": 720,
+  "kd": "10",
+  "intent": "C"
+ },
+ "133": {
+  "kw": "glenfarclas 12",
+  "us": 720,
+  "kd": "17",
+  "intent": "T"
+ },
+ "134": {
+  "kw": "old forester 1870",
+  "us": 720,
+  "kd": "16",
+  "intent": "C"
+ },
+ "135": {
+  "kw": "bulleit 10 year",
+  "us": 720,
+  "kd": "21",
+  "intent": "C"
+ },
+ "136": {
+  "kw": "noahs mill",
+  "us": 720,
+  "kd": "14",
+  "intent": "C"
+ },
+ "137": {
+  "kw": "jack daniels triple mash",
+  "us": 720,
+  "kd": "9",
+  "intent": "IC"
+ },
+ "138": {
+  "kw": "pierre ferrand 1840",
+  "us": 720,
+  "kd": "12",
+  "intent": "IC"
+ },
+ "139": {
+  "kw": "forty creek barrel select",
+  "us": 90,
+  "kd": "16",
+  "intent": "IT"
+ },
+ "140": {
+  "kw": "macallan harmony",
+  "us": 480,
+  "kd": "14",
+  "intent": "C"
+ },
+ "141": {
+  "kw": "pendleton midnight",
+  "us": 480,
+  "kd": "13",
+  "intent": "?"
+ },
+ "142": {
+  "kw": "blantons black",
+  "us": 480,
+  "kd": "11",
+  "intent": "C"
+ },
+ "143": {
+  "kw": "redbreast 18",
+  "us": 480,
+  "kd": "12",
+  "intent": "?"
+ },
+ "144": {
+  "kw": "pendleton 1910",
+  "us": 320,
+  "kd": "7",
+  "intent": "IC"
+ },
+ "145": {
+  "kw": "dalmore 14",
+  "us": 260,
+  "kd": "7",
+  "intent": "?"
+ },
+ "146": {
+  "kw": "pendleton directors reserve",
+  "us": 260,
+  "kd": "6",
+  "intent": "?"
+ },
+ "147": {
+  "kw": "blantons green",
+  "us": 210,
+  "kd": "14",
+  "intent": "?"
+ },
+ "148": {
+  "kw": "buy king of kentucky bourbon online",
+  "us": 9900,
+  "kd": "19",
+  "intent": "I",
+  "secondary": [
+   "king of kentucky bourbon price",
+   "king of kentucky bourbon for sale",
+   "buy king of kentucky bourbon",
+   "order king of kentucky bourbon",
+   "king of kentucky bourbon delivery"
+  ],
+  "src": "Buy-intent form of \"king of kentucky bourbon\" (Semrush US Dec 2026: volume 9900, KD 19, intent I); volume of the buy-intent form not checked"
+ },
+ "149": {
+  "kw": "eagle rare 17",
+  "us": 8100,
+  "kd": "19",
+  "intent": "C"
+ },
+ "150": {
+  "kw": "double eagle very rare",
+  "us": 5400,
+  "kd": "14",
+  "intent": "C"
+ },
+ "151": {
+  "kw": "buy jack daniels 14 year online",
+  "us": 2400,
+  "kd": "22",
+  "intent": "I",
+  "secondary": [
+   "jack daniels 14 year price",
+   "jack daniels 14 year for sale",
+   "buy jack daniels 14 year",
+   "order jack daniels 14 year",
+   "jack daniels 14 year delivery"
+  ],
+  "src": "Buy-intent form of \"jack daniels 14 year\" (Semrush US Dec 2026: volume 2400, KD 22, intent I); volume of the buy-intent form not checked"
+ },
+ "152": {
+  "kw": "jack daniels coy hill",
+  "us": 2400,
+  "kd": "4",
+  "intent": "C"
+ },
+ "153": {
+  "kw": "old forester birthday bourbon 2025",
+  "us": 1900,
+  "kd": "11",
+  "intent": "C"
+ },
+ "154": {
+  "kw": "van winkle 12",
+  "us": 880,
+  "kd": "19",
+  "intent": "?"
+ },
+ "x1": {
+  "kw": "blood oath pact 7",
+  "us": "",
+  "kd": "",
+  "src": "Product name; Semrush volume not checked"
+ },
+ "x2": {
+  "kw": "bushmills black bush",
+  "us": 1000,
+  "kd": ""
+ },
+ "x3": {
+  "kw": "bushmills 10",
+  "us": "",
+  "kd": "",
+  "src": "Product name; Semrush volume not checked"
+ },
+ "x4": {
+  "kw": "bushmills 21",
+  "us": 260,
+  "kd": 10
+ },
+ "x0@bushmills-irish-whiskey": {
+  "kw": "buy bushmills original online",
+  "us": "",
+  "kd": "",
+  "secondary": [
+   "bushmills original price",
+   "bushmills original for sale",
+   "buy bushmills irish whiskey",
+   "bushmills whiskey price",
+   "order bushmills online"
+  ],
+  "src": "Buy-intent product name; bushmills alone is KD 64 (above the limit); volume not checked"
+ }
+}

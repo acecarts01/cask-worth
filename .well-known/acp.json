@@ -11,10 +11,11 @@
   "capabilities": {
     "services": ["product-catalog", "wholesale", "blog", "faq"],
     "ordering": "human-assisted-website-checkout",
-    "payment_methods": ["cryptocurrency", "Apple Pay", "bank-transfer"],
+    "payment_methods": ["cryptocurrency", "Apple Pay", "Chime"],
     "currency": "USD",
     "minimum_order_usd": "249.99",
-    "free_shipping_threshold_usd": null
+    "flat_shipping_usd": "24.35",
+    "free_shipping_threshold_usd": "900.00"
   },
   "contact": {
     "whatsapp": "https://wa.me/14482348667",

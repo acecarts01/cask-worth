@@ -18,6 +18,69 @@
 import { handleCreateOrder, handleInvoicePage } from './orders.js';
 import { handleAdminSetup, handleAdminLogin, handleAdminLogout, handleAdminOrders, handleAdminOrderAction } from './admin.js';
 
+/* ---------- Canonical URLs (one permanent redirect per old address) ---------- */
+// Search Console reported http:// copies, slash/no-slash twins (the platform answers those with a
+// temporary 307), old ?cat= / ?page= shop filters and retired .html product slugs. Each one now
+// gets a single 301 to the live page.
+
+const HOST = 'caskworth.com';
+const CATEGORY_PATHS = {
+  scotch: '/shop/scotch/', bourbon: '/shop/bourbon/', rye: '/shop/rye/', irish: '/shop/irish/',
+  japanese: '/shop/japanese/', canadian: '/shop/canadian/', world: '/shop/world/', cognac: '/shop/cognac/',
+  brandy: '/shop/brandy/', gifts: '/shop/gifts/', allocated: '/shop/allocated/',
+  rare: '/shop/allocated/', whisky: '/shop/whiskey/', whiskey: '/shop/whiskey/',
+};
+
+function permanent(location) {
+  return new Response(null, {
+    status: 301,
+    headers: { location, 'cache-control': 'public, max-age=3600' },
+  });
+}
+
+function canonicalRedirect(request, url) {
+  if (request.method !== 'GET' && request.method !== 'HEAD') return null;
+  if (url.pathname.startsWith('/.well-known/')) return null;
+  const live = url.hostname === HOST || url.hostname === 'www.' + HOST;
+  const target = new URL(url.href);
+  if (live) {
+    target.protocol = 'https:';
+    target.hostname = HOST;
+  }
+  // Text search (?q=) on the shop page is a real feature: leave it alone.
+  if ((url.pathname === '/shop/' || url.pathname === '/shop') && !url.searchParams.has('q')
+      && (url.searchParams.has('cat') || url.searchParams.has('page'))) {
+    const cat = (url.searchParams.get('cat') || '').toLowerCase();
+    target.pathname = Object.hasOwn(CATEGORY_PATHS, cat) ? CATEGORY_PATHS[cat] : '/shop/';
+    target.searchParams.delete('cat');
+    target.searchParams.delete('page');
+  }
+  return target.href === url.href ? null : permanent(target.href);
+}
+
+async function serveAsset(request, env) {
+  const response = await env.ASSETS.fetch(request);
+  if (request.method !== 'GET' && request.method !== 'HEAD') return response;
+  const url = new URL(request.url);
+
+  // The asset server only emits 307 for slash / .html normalisation, which never changes back.
+  if (response.status === 307 && response.headers.has('location')) {
+    return permanent(new URL(response.headers.get('location'), url).href);
+  }
+
+  // Retired product slug asked for as "slug.html" or "slug/": use the rule for the clean slug.
+  const m = response.status === 404 && /^\/products\/([^/]+?)(?:\.html|\/)$/.exec(url.pathname);
+  if (m) {
+    const clean = new URL('/products/' + m[1], url);
+    const probe = await env.ASSETS.fetch(new Request(clean.href, { method: 'HEAD', redirect: 'manual' }));
+    if (probe.status === 200) return permanent(clean.href);
+    if (probe.status >= 301 && probe.status <= 308 && probe.headers.has('location')) {
+      return permanent(new URL(probe.headers.get('location'), url).href);
+    }
+  }
+  return response;
+}
+
 /* ---------- Markdown negotiation for AI agents ---------- */
 
 function prefersMarkdownOverHtml(accept) {
@@ -118,13 +181,13 @@ async function maybeNegotiateMarkdown(request, env, url) {
   const accept = request.headers.get('accept') || '';
 
   if (SKIP_PREFIXES.some((p) => url.pathname.startsWith(p)) || SKIP_EXT.test(url.pathname)) {
-    return env.ASSETS.fetch(request);
+    return serveAsset(request, env);
   }
   if (!prefersMarkdownOverHtml(accept)) {
-    return env.ASSETS.fetch(request);
+    return serveAsset(request, env);
   }
 
-  const response = await env.ASSETS.fetch(request);
+  const response = await serveAsset(request, env);
   const contentType = response.headers.get('content-type') || '';
   if (!response.ok || !contentType.includes('text/html')) {
     return response;
@@ -157,6 +220,9 @@ export default {
     const url = new URL(request.url);
     const path = url.pathname;
 
+    const redirect = canonicalRedirect(request, url);
+    if (redirect) return redirect;
+
     if (path === '/api/orders') {
       return handleCreateOrder(request, env);
     }
@@ -184,7 +250,7 @@ export default {
       return await maybeNegotiateMarkdown(request, env, url);
     } catch (e) {
       // Never let markdown conversion break a real page load.
-      return env.ASSETS.fetch(request);
+      return serveAsset(request, env);
     }
   },
 };

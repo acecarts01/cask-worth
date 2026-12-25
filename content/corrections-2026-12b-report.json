@@ -1,0 +1,978 @@
+[
+ {
+  "id": "courvoisier-xo",
+  "was": {
+   "name": "Courvoisier XO",
+   "abv": 40,
+   "price": 289.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Courvoisier XO",
+   "abv": 40,
+   "price": 179.99,
+   "age": "NAS"
+  },
+  "source": "Wooden Cork 179.99, Sip Whiskey 199.99 (289.99 was the XO Royal)"
+ },
+ {
+  "id": "collingwood-21-year-rare-limited",
+  "was": {
+   "name": "Collingwood 21 Year Rare Limited",
+   "abv": 40,
+   "price": 149.99,
+   "age": "21yr"
+  },
+  "now": {
+   "name": "Collingwood 21 Year Rare Limited",
+   "abv": 40,
+   "price": 475.99,
+   "age": "21yr"
+  },
+  "source": "Caskers 475.99, CaskCartel 719.99"
+ },
+ {
+  "id": "jp-wisers-18-year-dissertation",
+  "was": {
+   "name": "J.P. Wiser's Dissertation",
+   "abv": 46.1,
+   "price": 2499.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "J.P. Wiser's Dissertation",
+   "abv": 46.1,
+   "price": 199.99,
+   "age": "NAS"
+  },
+  "source": "CaskCartel 199.99, launch price 64.95 CAD"
+ },
+ {
+  "id": "lheraud-cognac",
+  "was": {
+   "name": "Lhéraud Bons Bois 1967",
+   "abv": 40,
+   "price": 119.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Lhéraud Bons Bois 1967",
+   "abv": 46,
+   "price": 606.99,
+   "age": "NAS"
+  },
+  "source": "Cognac Expert 607"
+ },
+ {
+  "id": "normandin-mercier-cognac",
+  "was": {
+   "name": "Normandin-Mercier Très Vieille Grande Champagne",
+   "abv": 40,
+   "price": 169.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Normandin-Mercier Très Vieille Grande Champagne",
+   "abv": 40,
+   "price": 179.99,
+   "age": "NAS"
+  },
+  "source": "The Barrel Tap 179.99, Wooden Cork 185.99"
+ },
+ {
+  "id": "darroze-bas-armagnac",
+  "was": {
+   "name": "Darroze Bas Armagnac",
+   "abv": 43,
+   "price": 199.99,
+   "age": "30yr"
+  },
+  "now": {
+   "name": "Darroze Bas Armagnac",
+   "abv": 43,
+   "price": 129.99,
+   "age": "30yr"
+  },
+  "source": "Wine Library 129.99"
+ },
+ {
+  "id": "roger-groult-calvados",
+  "was": {
+   "name": "Roger Groult Calvados",
+   "abv": 40,
+   "price": 139.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Roger Groult Vénérable Calvados",
+   "abv": 41,
+   "price": 92.99,
+   "age": "18yr"
+  },
+  "source": "converted, SAQ 128.75 CAD"
+ },
+ {
+  "id": "marquis-de-montesquiou-armagnac",
+  "was": {
+   "name": "Marquis de Montesquiou",
+   "abv": 40,
+   "price": 249.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Marquis de Montesquiou Extra Armagnac",
+   "abv": 40,
+   "price": 95.99,
+   "age": "NAS"
+  },
+  "source": "Wooden Cork 95.99, The Barrel Tap 99.99"
+ },
+ {
+  "id": "old-fitzgerald-19-year-bottled-in-bond",
+  "was": {
+   "name": "Old Fitzgerald 19 Year Bottled-in-Bond",
+   "abv": 50,
+   "price": 499.99,
+   "age": "19yr"
+  },
+  "now": {
+   "name": "Old Fitzgerald 19 Year Bottled-in-Bond",
+   "abv": 50,
+   "price": 949.99,
+   "age": "19yr"
+  },
+  "source": "Wooden Cork 949.99"
+ },
+ {
+  "id": "okanagan-spirits-laird-of-fintry",
+  "was": {
+   "name": "Okanagan Spirits Laird of Fintry",
+   "abv": 40,
+   "price": 85,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Okanagan Spirits Laird of Fintry",
+   "abv": 42,
+   "price": 85,
+   "age": "NAS"
+  },
+  "source": "distillery, 42%"
+ },
+ {
+  "id": "nagahama-tokyo-2020-whisky",
+  "was": {
+   "name": "Nagahama Tokyo 2020 Whisky",
+   "abv": 40,
+   "price": 529.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Nagahama Tokyo 2020 Whisky",
+   "abv": 0,
+   "price": 529.99,
+   "age": "NAS"
+  },
+  "source": "dekanta listing, about 530"
+ },
+ {
+  "id": "balvenie-30-year",
+  "was": {
+   "name": "Balvenie 30 Year",
+   "abv": 47.3,
+   "price": 1499.99,
+   "age": "30yr"
+  },
+  "now": {
+   "name": "Balvenie 30 Year",
+   "abv": 47.3,
+   "price": 3999.99,
+   "age": "30yr"
+  },
+  "source": "CaskCartel 3,999.99"
+ },
+ {
+  "id": "forty-creek-heart-of-gold",
+  "was": {
+   "name": "Forty Creek Heart of Gold",
+   "abv": 43,
+   "price": 1299.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Forty Creek Heart of Gold",
+   "abv": 43,
+   "price": 69.99,
+   "age": "NAS"
+  },
+  "source": "launch price 69.95 CAD, no current shop price found"
+ },
+ {
+  "id": "courvoisier-succession-js",
+  "was": {
+   "name": "Courvoisier Succession J.S",
+   "abv": 40,
+   "price": 1499.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Courvoisier Succession J.S",
+   "abv": 42,
+   "price": 3599.99,
+   "age": "NAS"
+  },
+  "source": "Luxify 3,635; Cognatheque 3,500 EUR"
+ },
+ {
+  "id": "karuizawa-1984-single-cask",
+  "was": {
+   "name": "Karuizawa 1984 Single Cask",
+   "abv": 60,
+   "price": 2499.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Karuizawa 1984 Single Cask",
+   "abv": 0,
+   "price": 13299.99,
+   "age": "NAS"
+  },
+  "source": "CaskCartel 13,299.99 and up"
+ },
+ {
+  "id": "ae-dor-vsop-fine-champagne",
+  "was": {
+   "name": "A.E. Dor VSOP Fine Champagne",
+   "abv": 40,
+   "price": 269.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "A.E. Dor VSOP Fine Champagne",
+   "abv": 40,
+   "price": 42.99,
+   "age": "NAS"
+  },
+  "source": "Caskers 42.99"
+ },
+ {
+  "id": "larsen-vsop",
+  "was": {
+   "name": "Larsen VSOP",
+   "abv": 40,
+   "price": 139.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Larsen VSOP",
+   "abv": 40,
+   "price": 57.99,
+   "age": "NAS"
+  },
+  "source": "Cognac Expert 58"
+ },
+ {
+  "id": "prunier-vsop-grande-champagne",
+  "was": {
+   "name": "Prunier VSOP Grande Champagne",
+   "abv": 40,
+   "price": 169.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Prunier VSOP Grande Champagne",
+   "abv": 40,
+   "price": 102.99,
+   "age": "NAS"
+  },
+  "source": "Caskers 102.99, Bassins 56.99"
+ },
+ {
+  "id": "renault-vsop-carte-noire",
+  "was": {
+   "name": "Renault VSOP Carte Noire",
+   "abv": 40,
+   "price": 209.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Renault VSOP Carte Noire",
+   "abv": 40,
+   "price": 63.99,
+   "age": "NAS"
+  },
+  "source": "Nordic Expat Shop 63.80"
+ },
+ {
+  "id": "knappogue-castle-1951-vintage",
+  "was": {
+   "name": "Knappogue Castle 1951 Vintage",
+   "abv": 40,
+   "price": 125000,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Knappogue Castle 1951 36 Year",
+   "abv": 40,
+   "price": 2099.99,
+   "age": "36yr"
+  },
+  "source": "converted, Celtic Whiskey Shop 1,800 EUR"
+ },
+ {
+  "id": "glenlivet-50-year",
+  "was": {
+   "name": "Glenlivet 50 Year",
+   "abv": 42,
+   "price": 27999.99,
+   "age": "50yr"
+  },
+  "now": {
+   "name": "Glenlivet 50 Year",
+   "abv": 0,
+   "price": 24999.99,
+   "age": "50yr"
+  },
+  "source": "launch price 25,000 for the Winchester Collection vintages"
+ },
+ {
+  "id": "benriach-50-year",
+  "was": {
+   "name": "Benriach 50 Year",
+   "abv": 43.7,
+   "price": 22999.99,
+   "age": "50yr"
+  },
+  "now": {
+   "name": "Benriach 50 Year",
+   "abv": 44.5,
+   "price": 30999.99,
+   "age": "50yr"
+  },
+  "source": "launch price 25,000 GBP, about 31,000"
+ },
+ {
+  "id": "highland-park-50-year",
+  "was": {
+   "name": "Highland Park 50 Year",
+   "abv": 44,
+   "price": 19999.99,
+   "age": "50yr"
+  },
+  "now": {
+   "name": "Highland Park 50 Year",
+   "abv": 44.8,
+   "price": 19999.99,
+   "age": "50yr"
+  },
+  "source": "just-drinks, 44.8% for the first release"
+ },
+ {
+  "id": "glenfiddich-1937-rare-collection",
+  "was": {
+   "name": "Glenfiddich 1937 Rare Collection",
+   "abv": 40,
+   "price": 410000,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Glenfiddich 1937 Rare Collection",
+   "abv": 44,
+   "price": 105000,
+   "age": "64yr"
+  },
+  "source": "auction, hammer 102,496 in 2019"
+ },
+ {
+  "id": "glenfiddich-40-year",
+  "was": {
+   "name": "Glenfiddich 40 Year",
+   "abv": 45.2,
+   "price": 14999.99,
+   "age": "40yr"
+  },
+  "now": {
+   "name": "Glenfiddich 40 Year",
+   "abv": 44.6,
+   "price": 4999.99,
+   "age": "40yr"
+  },
+  "source": "Wooden Cork 4,999.99"
+ },
+ {
+  "id": "macallan-1926-fine-rare-60-year",
+  "was": {
+   "name": "Macallan 1926 Fine & Rare 60 Year",
+   "abv": 43,
+   "price": 980000,
+   "age": "60yr"
+  },
+  "now": {
+   "name": "Macallan 1926 Fine & Rare 60 Year",
+   "abv": 42.6,
+   "price": 2800000,
+   "age": "60yr"
+  },
+  "source": "auction, 2,807,975 on 9 October 2026"
+ },
+ {
+  "id": "macallan-the-reach-81-year",
+  "was": {
+   "name": "Macallan The Reach 81 Year",
+   "abv": 42.5,
+   "price": 49999.99,
+   "age": "81yr"
+  },
+  "now": {
+   "name": "Macallan The Reach 81 Year",
+   "abv": 41.6,
+   "price": 125000,
+   "age": "81yr"
+  },
+  "source": "launch price 125,000"
+ },
+ {
+  "id": "yamazaki-55-year-2021-release",
+  "was": {
+   "name": "Yamazaki 55 Year 2021 Release",
+   "abv": 41.6,
+   "price": 600000,
+   "age": "55yr"
+  },
+  "now": {
+   "name": "Yamazaki 55 Year 2021 Release",
+   "abv": 46,
+   "price": 300000,
+   "age": "55yr"
+  },
+  "source": "Christie's estimate 240,000 to 350,000 in June 2026"
+ },
+ {
+  "id": "yamazaki-50-year",
+  "was": {
+   "name": "Yamazaki 50 Year",
+   "abv": 42,
+   "price": 49999.99,
+   "age": "50yr"
+  },
+  "now": {
+   "name": "Yamazaki 50 Year",
+   "abv": 0,
+   "price": 225000,
+   "age": "50yr"
+  },
+  "source": "converted, Sotheby's estimate 150,000 to 200,000 GBP in November 2025"
+ },
+ {
+  "id": "yamazaki-35-year",
+  "was": {
+   "name": "Yamazaki 35 Year",
+   "abv": 43,
+   "price": 14999.99,
+   "age": "35yr"
+  },
+  "now": {
+   "name": "Yamazaki 35 Year",
+   "abv": 43,
+   "price": 53000,
+   "age": "35yr"
+  },
+  "source": "auction, 53,289 in June 2024"
+ },
+ {
+  "id": "hibiki-35-year",
+  "was": {
+   "name": "Hibiki 35 Year",
+   "abv": 43,
+   "price": 11999.99,
+   "age": "35yr"
+  },
+  "now": {
+   "name": "Hibiki 35 Year",
+   "abv": 47,
+   "price": 21999.99,
+   "age": "35yr"
+  },
+  "source": "Sotheby's estimate 18,000 to 26,000"
+ },
+ {
+  "id": "karuizawa-1960-single-cask",
+  "was": {
+   "name": "Karuizawa 1960 Single Cask",
+   "abv": 56.2,
+   "price": 44999.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Karuizawa 1960 Single Cask",
+   "abv": 51.8,
+   "price": 435000,
+   "age": "52yr"
+  },
+  "source": "auction, 435,273 in March 2020; 638,007 since"
+ },
+ {
+  "id": "karuizawa-1967-single-cask",
+  "was": {
+   "name": "Karuizawa 1967 Single Cask",
+   "abv": 53.8,
+   "price": 28999.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Karuizawa 1967 Single Cask",
+   "abv": 58.4,
+   "price": 27299.99,
+   "age": "42yr"
+  },
+  "source": "converted, auction 23,364 EUR in July 2022"
+ },
+ {
+  "id": "midleton-very-rare-silent-distillery-chapter-four",
+  "was": {
+   "name": "Midleton Very Rare Silent Distillery Chapter Four",
+   "abv": 50.7,
+   "price": 95000,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Midleton Very Rare Silent Distillery Chapter Four",
+   "abv": 53.9,
+   "price": 50000,
+   "age": "48yr"
+  },
+  "source": "US launch price 50,000"
+ },
+ {
+  "id": "midleton-silent-distillery-chapter-one",
+  "was": {
+   "name": "Midleton Silent Distillery Chapter One",
+   "abv": 50.7,
+   "price": 11999.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Midleton Silent Distillery Chapter One",
+   "abv": 51.2,
+   "price": 35000,
+   "age": "45yr"
+  },
+  "source": "launch price 35,000"
+ },
+ {
+  "id": "camus-cuvee-5150-grande-champagne",
+  "was": {
+   "name": "Camus Cuvee 5.150 Grande Champagne",
+   "abv": 40,
+   "price": 72000,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Camus Cuvee 5.150 Grande Champagne",
+   "abv": 40,
+   "price": 13500,
+   "age": "NAS"
+  },
+  "source": "launch price 13,500"
+ },
+ {
+  "id": "hennessy-ellipse",
+  "was": {
+   "name": "Hennessy Ellipse",
+   "abv": 40,
+   "price": 12999.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Hennessy Ellipse",
+   "abv": 43.5,
+   "price": 14499.99,
+   "age": "NAS"
+  },
+  "source": "Wine-Searcher average 14,512"
+ },
+ {
+  "id": "remy-martin-louis-xiii-black-pearl",
+  "was": {
+   "name": "Remy Martin Louis XIII Black Pearl",
+   "abv": 40,
+   "price": 24999.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Remy Martin Louis XIII Black Pearl",
+   "abv": 40,
+   "price": 19999.99,
+   "age": "NAS"
+  },
+  "source": "converted, auction high 15,000 GBP in 2019"
+ },
+ {
+  "id": "remy-martin-louis-xiii-rare-cask",
+  "was": {
+   "name": "Remy Martin Louis XIII Rare Cask",
+   "abv": 40,
+   "price": 34999.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Remy Martin Louis XIII Rare Cask",
+   "abv": 43.8,
+   "price": 13999.99,
+   "age": "NAS"
+  },
+  "source": "converted, auction 11,918 EUR"
+ },
+ {
+  "id": "springbank-50-year",
+  "was": {
+   "name": "Springbank 50 Year",
+   "abv": 42,
+   "price": 34999.99,
+   "age": "50yr"
+  },
+  "now": {
+   "name": "Springbank 50 Year",
+   "abv": 40.5,
+   "price": 15999.99,
+   "age": "50yr"
+  },
+  "source": "converted, Mark Littler 12,000 GBP for the Millennium bottling"
+ },
+ {
+  "id": "brora-40-year-annual-release",
+  "was": {
+   "name": "Brora 40 Year Annual Release",
+   "abv": 49.9,
+   "price": 10999.99,
+   "age": "40yr"
+  },
+  "now": {
+   "name": "Brora 1982 40 Year Old & Rare",
+   "abv": 47.4,
+   "price": 7299.99,
+   "age": "40yr"
+  },
+  "source": "converted, The Whisky Exchange 5,500 GBP"
+ },
+ {
+  "id": "chivas-regal-icon",
+  "was": {
+   "name": "Chivas Regal Icon",
+   "abv": 40,
+   "price": 3999.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Chivas Regal Icon",
+   "abv": 43,
+   "price": 3299.99,
+   "age": "NAS"
+  },
+  "source": "Tipxy 3,336.99, ForWhiskeyLovers 2,976.99"
+ },
+ {
+  "id": "remy-martin-300-years-anniversary",
+  "was": {
+   "name": "Remy Martin 300 Years Anniversary",
+   "abv": 42,
+   "price": 999.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Remy Martin 300 Years Anniversary",
+   "abv": 40,
+   "price": 2499.99,
+   "age": "NAS"
+  },
+  "source": "Total Wine 2,499.99"
+ },
+ {
+  "id": "nikka-single-malt-yoichi-20-year",
+  "was": {
+   "name": "Nikka Single Malt Yoichi 20 Year",
+   "abv": 52,
+   "price": 899.99,
+   "age": "20yr"
+  },
+  "now": {
+   "name": "Nikka Single Malt Yoichi 20 Year",
+   "abv": 52,
+   "price": 5999.99,
+   "age": "20yr"
+  },
+  "source": "CaskCartel 5,999.99"
+ },
+ {
+  "id": "george-t-stagg-2007-vintage-release",
+  "was": {
+   "name": "George T. Stagg 2007 Vintage Release",
+   "abv": 71,
+   "price": 7999.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "George T. Stagg 2007 Vintage Release",
+   "abv": 71,
+   "price": 2999.99,
+   "age": "NAS"
+  },
+  "source": "Sip Whiskey 2,999.99 for the 2006 release"
+ },
+ {
+  "id": "ah-hirsch-reserve-bourbon",
+  "was": {
+   "name": "A.H. Hirsch Reserve",
+   "abv": 45,
+   "price": 7078,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "A.H. Hirsch Reserve 16 Year",
+   "abv": 45.8,
+   "price": 7078,
+   "age": "16yr"
+  },
+  "source": "shop research; Sotheby's estimates 2,400 to 7,000"
+ },
+ {
+  "id": "balvenie-50-year",
+  "was": {
+   "name": "Balvenie 50 Year",
+   "abv": 42,
+   "price": 45000,
+   "age": "50yr"
+  },
+  "now": {
+   "name": "Balvenie 50 Year",
+   "abv": 0,
+   "price": 45000,
+   "age": "50yr"
+  },
+  "source": "strength differs by release"
+ },
+ {
+  "id": "the-buffalo-trace-antique-collection",
+  "was": {
+   "name": "The Buffalo Trace Antique Collection",
+   "abv": 0,
+   "price": 2499.99,
+   "age": "—"
+  },
+  "now": {
+   "name": "The Buffalo Trace Antique Collection",
+   "abv": 0,
+   "price": 7749.99,
+   "age": "—"
+  },
+  "source": "sum of the five bottles"
+ },
+ {
+  "id": "the-pappy-van-winkle-experience",
+  "was": {
+   "name": "The Pappy Van Winkle Experience",
+   "abv": 0,
+   "price": 3999.99,
+   "age": "—"
+  },
+  "now": {
+   "name": "The Pappy Van Winkle Experience",
+   "abv": 0,
+   "price": 8999.99,
+   "age": "—"
+  },
+  "source": "sum of the four bottles"
+ },
+ {
+  "id": "the-rare-japanese-masters-set",
+  "was": {
+   "name": "The Rare Japanese Masters Set",
+   "abv": 0,
+   "price": 2999.99,
+   "age": "—"
+  },
+  "now": {
+   "name": "The Rare Japanese Masters Set",
+   "abv": 0,
+   "price": 8449.99,
+   "age": "—"
+  },
+  "source": "sum of the four bottles"
+ },
+ {
+  "id": "the-japanese-century-collection",
+  "was": {
+   "name": "The Japanese Century Collection",
+   "abv": 0,
+   "price": 9999.99,
+   "age": "—"
+  },
+  "now": {
+   "name": "The Japanese Century Collection",
+   "abv": 0,
+   "price": 32799.99,
+   "age": "—"
+  },
+  "source": "sum of the bottles; Hakushu 25 at Wooden Cork 6,999"
+ },
+ {
+  "id": "the-macallan-sherry-cask-journey",
+  "was": {
+   "name": "The Macallan Sherry Cask Journey",
+   "abv": 0,
+   "price": 1999.99,
+   "age": "—"
+  },
+  "now": {
+   "name": "The Macallan Sherry Cask Journey",
+   "abv": 0,
+   "price": 3019.99,
+   "age": "—"
+  },
+  "source": "sum of the four bottles"
+ },
+ {
+  "id": "the-macallan-pinnacle-collection",
+  "was": {
+   "name": "The Macallan Pinnacle Collection",
+   "abv": 0,
+   "price": 7999.99,
+   "age": "—"
+  },
+  "now": {
+   "name": "The Macallan Pinnacle Collection",
+   "abv": 0,
+   "price": 28999.99,
+   "age": "—"
+  },
+  "source": "sum of the three bottles"
+ },
+ {
+  "id": "the-legendary-islay-vault",
+  "was": {
+   "name": "The Legendary Islay Vault",
+   "abv": 0,
+   "price": 6999.99,
+   "age": "—"
+  },
+  "now": {
+   "name": "The Legendary Islay Vault",
+   "abv": 0,
+   "price": 14089.99,
+   "age": "—"
+  },
+  "source": "sum of the bottles"
+ },
+ {
+  "id": "macallan-discovery-set",
+  "was": {
+   "name": "Macallan Discovery Set",
+   "abv": 40,
+   "price": 149.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Macallan Discovery Set",
+   "abv": 40,
+   "price": 369.99,
+   "age": "NAS"
+  },
+  "source": "sum of the three bottles"
+ },
+ {
+  "id": "the-collectors-ultimate-cellar",
+  "was": {
+   "name": "The Collector's Ultimate Cellar",
+   "abv": 0,
+   "price": 49999.99,
+   "age": "—"
+  },
+  "now": {
+   "name": "The Collector's Ultimate Cellar",
+   "abv": 0,
+   "price": 370999.99,
+   "age": "—"
+  },
+  "source": "sum of the four bottles"
+ },
+ {
+  "id": "the-worlds-finest-whisky-box",
+  "was": {
+   "name": "The World's Finest Whisky Box",
+   "abv": 0,
+   "price": 24999.99,
+   "age": "—"
+  },
+  "now": {
+   "name": "The World's Finest Whisky Box",
+   "abv": 0,
+   "price": 83299.99,
+   "age": "—"
+  },
+  "source": "sum of the four bottles"
+ },
+ {
+  "id": "glenfiddich-50-year",
+  "was": {
+   "name": "Glenfiddich 50 Year",
+   "abv": 44,
+   "price": 39999.99,
+   "age": "50yr"
+  },
+  "now": {
+   "name": "Glenfiddich 50 Year",
+   "abv": 0,
+   "price": 68999.99,
+   "age": "50yr"
+  },
+  "source": "CaskCartel 68,999.99 for the 2009 release shown; newer releases 42,999 to 55,419"
+ },
+ {
+  "id": "hine-triomphe-grande-champagne",
+  "was": {
+   "name": "Hine Triomphe Grande Champagne",
+   "abv": 40,
+   "price": 499.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Hine Triomphe Grande Champagne",
+   "abv": 40,
+   "price": 1499.99,
+   "age": "NAS"
+  },
+  "source": "CaskCartel 1,499.99"
+ },
+ {
+  "id": "martell-cordon-bleu-extra",
+  "was": {
+   "name": "Martell Cordon Bleu Extra",
+   "abv": 40,
+   "price": 499.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Martell Cordon Bleu Extra",
+   "abv": 40,
+   "price": 799.99,
+   "age": "NAS"
+  },
+  "source": "CaskCartel 799.99"
+ },
+ {
+  "id": "camus-extra-elegance",
+  "was": {
+   "name": "Camus Extra Elegance",
+   "abv": 40,
+   "price": 499.99,
+   "age": "NAS"
+  },
+  "now": {
+   "name": "Camus Extra Elegance",
+   "abv": 40,
+   "price": 1019.99,
+   "age": "NAS"
+  },
+  "source": "CaskCartel 1,019.99"
+ }
+]

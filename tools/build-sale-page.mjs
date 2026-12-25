@@ -89,7 +89,7 @@ const ld = [
 const gridItems = T.slice(0, 4).concat(G.slice(0, 2)).map(p => `<a href="/products/${p.slug}"><img src="/assets/images/products/${p.slug}.webp" alt="${esc(p.name)} in the Caskworth whiskey sale, 15% off" width="110" height="140" loading="lazy" style="display:block;margin:0 auto 10px;object-fit:contain">${esc(p.name)}<small><s>${money(p.list)}</s> <strong style="color:#e11d2e">${money(p.sale)}</strong></small></a>`).join('');
 const mainHtml = `<main id="main-content">
 <section class="sale-hero"><div class="container">
-  <a class="promo-seal promo-seal-static" href="#what" aria-label="Christmas and New Year sale, 15 percent off">${'<!--SEAL-->'}</a>
+  <a class="promo-seal promo-seal-static" href="#what">${'<!--SEAL-->'}</a>
   <h1>Whiskey Sale: 15% Off Every Bottle This Christmas &amp; New Year</h1>
   <p>${intro}</p>
   <div class="sale-count" role="timer" aria-label="Time left in the whiskey sale"><div><b data-cd="d">0</b><span>Days</span></div><div><b data-cd="h">00</b><span>Hours</span></div><div><b data-cd="m">00</b><span>Mins</span></div><div><b data-cd="s">00</b><span>Secs</span></div></div><br>
@@ -120,7 +120,7 @@ h = h.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>\n?/g, '')
 h = h.replace('</head>', () => ld.map(o => `<script type="application/ld+json">${JSON.stringify(o, null, 2)}</script>`).join('\n') + '\n</head>');
 h = h.replace(/<main[\s\S]*?<\/main>/, () => mainHtml.replace('<!--SEAL-->', '<span data-seal></span>'));
 // last-updated line before the footer
-if (!h.includes('class="page-updated"')) h = h.replace(/<footer/, () => `<p class="page-updated" style="margin:0;padding:18px 20px;font-size:12px;color:#8a8a8a;text-align:center;background:#fff">Last updated: <time datetime="${TODAY}">November 18, 2026</time></p>\n<footer`);
+if (!h.includes('class="page-updated"')) h = h.replace(/<footer/, () => `<p class="page-updated" style="margin:0;padding:18px 20px;font-size:12px;color:#666;text-align:center;background:#fff">Last updated: <time datetime="${TODAY}">November 18, 2026</time></p>\n<footer`);
 // seal markup is injected client side too, but ship a static copy for no-JS crawlers via an inline script-free SVG placeholder
 h = h.replace('<span data-seal></span>', '<span class="sr-only">15% off everything until 20 February</span>');
 fs.mkdirSync(R + '/whiskey-sale', { recursive: true });

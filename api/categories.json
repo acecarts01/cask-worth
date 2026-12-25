@@ -1,56 +1,61 @@
 {
- "generated": "2026-08-31",
- "count": 10,
+ "generated": "2026-12-25",
+ "count": 11,
  "categories": [
   {
    "name": "Scotch",
-   "product_count": 177,
-   "url": "https://caskworth.com/shop/?cat=scotch"
+   "product_count": 222,
+   "url": "https://caskworth.com/shop/scotch/"
+  },
+  {
+   "name": "Bourbon",
+   "product_count": 147,
+   "url": "https://caskworth.com/shop/bourbon/"
   },
   {
    "name": "Cognac",
    "product_count": 99,
-   "url": "https://caskworth.com/shop/?cat=cognac"
-  },
-  {
-   "name": "Bourbon",
-   "product_count": 105,
-   "url": "https://caskworth.com/shop/?cat=bourbon"
-  },
-  {
-   "name": "Brandy",
-   "product_count": 64,
-   "url": "https://caskworth.com/shop/?cat=brandy"
+   "url": "https://caskworth.com/shop/cognac/"
   },
   {
    "name": "Canadian",
-   "product_count": 53,
-   "url": "https://caskworth.com/shop/?cat=canadian"
+   "product_count": 68,
+   "url": "https://caskworth.com/shop/canadian/"
   },
   {
-   "name": "Gifts",
-   "product_count": 28,
-   "url": "https://caskworth.com/shop/?cat=gifts"
-  },
-  {
-   "name": "Japanese",
-   "product_count": 48,
-   "url": "https://caskworth.com/shop/?cat=japanese"
-  },
-  {
-   "name": "Irish",
-   "product_count": 41,
-   "url": "https://caskworth.com/shop/?cat=irish"
-  },
-  {
-   "name": "Rye",
-   "product_count": 39,
-   "url": "https://caskworth.com/shop/?cat=rye"
+   "name": "Brandy",
+   "product_count": 61,
+   "url": "https://caskworth.com/shop/brandy/"
   },
   {
    "name": "Allocated",
-   "product_count": 28,
-   "url": "https://caskworth.com/shop/?cat=allocated"
+   "product_count": 54,
+   "url": "https://caskworth.com/shop/allocated/"
+  },
+  {
+   "name": "Irish",
+   "product_count": 49,
+   "url": "https://caskworth.com/shop/irish/"
+  },
+  {
+   "name": "Japanese",
+   "product_count": 44,
+   "url": "https://caskworth.com/shop/japanese/"
+  },
+  {
+   "name": "Rye",
+   "product_count": 41,
+   "url": "https://caskworth.com/shop/rye/"
+  },
+  {
+   "name": "Gifts",
+   "product_count": 23,
+   "url": "https://caskworth.com/shop/gifts/"
+  },
+  {
+   "name": "World",
+   "product_count": 2,
+   "url": "https://caskworth.com/shop/world/"
   }
  ]
 }

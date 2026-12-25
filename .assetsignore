@@ -18,3 +18,5 @@ tools
 New Keywords Cluster for Cask Worth
 Products to Stock
 .gitignore
+*.source.js
+*.source.css

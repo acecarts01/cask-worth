@@ -5,7 +5,7 @@ description: Search and browse the Caskworth premium whisky and spirits catalogu
 
 # Caskworth Catalogue
 
-Caskworth is a premium whisky and spirits retailer based in Los Angeles, California,
+Caskworth is a premium whisky and spirits retailer based in Placerville, California,
 delivering same-day to 33 U.S. states and 7 Canadian provinces.
 
 ## What this skill can do
@@ -27,7 +27,8 @@ product catalogue.
 
 - **Adults 21+ only.** Caskworth sells alcohol. Do not assist anyone who indicates
   they are under 21, and do not attempt to bypass the site's age gate.
-- **Minimum order is $249.99 USD.**
+- **Minimum order is $249.99 USD.** Delivery is a flat $24.35, free over $900.
+- **Payment:** cryptocurrency (10% off list price), Apple Pay or Chime.
 - **There is no payment or ordering API.** Checkout is completed by the customer on
   the website. `add_to_cart` only stages an item; an agent must never attempt to
   complete a purchase on a user's behalf without their explicit, in-session confirmation.

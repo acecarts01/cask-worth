@@ -2073,5 +2073,105 @@
    ]
   ],
   "mention": 2
+ },
+ "benromach": {
+  "primary": [
+   "benromach distillery",
+   "TN",
+   720,
+   18
+  ],
+  "secondary": [
+   [
+    "benromach 10",
+    "C",
+    480,
+    9
+   ],
+   [
+    "benromach 15",
+    "C",
+    320,
+    4
+   ],
+   [
+    "benromach cask strength",
+    "C",
+    110,
+    3
+   ],
+   [
+    "benromach scotch",
+    "C",
+    70,
+    11
+   ],
+   [
+    "benromach whiskey",
+    "C",
+    70,
+    14
+   ],
+   [
+    "benromach peat smoke",
+    "C",
+    40,
+    2
+   ]
+  ],
+  "mention": 2
+ },
+ "benriach": {
+  "primary": [
+   "benriach scotch",
+   "NC",
+   140,
+   14
+  ],
+  "secondary": [
+   [
+    "benriach 12",
+    "IC",
+    480,
+    7
+   ],
+   [
+    "benriach 10",
+    "C",
+    320,
+    13
+   ],
+   [
+    "benriach 21",
+    "C",
+    110,
+    10
+   ],
+   [
+    "benriach smoky 12",
+    "C",
+    140,
+    4
+   ],
+   [
+    "benriach 25",
+    "C",
+    50,
+    3
+   ],
+   [
+    "benriach 16",
+    "C",
+    50,
+    4
+   ],
+   [
+    "benriach whiskey",
+    "NC",
+    110,
+    12
+   ]
+  ],
+  "mention": 0
  }
 }

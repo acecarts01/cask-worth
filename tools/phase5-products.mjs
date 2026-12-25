@@ -3,7 +3,9 @@
 // Idempotent (<!--p5-start-->..<!--p5-end--> block, FAQ item tagged data-p5). Never invents data: GTIN only from product-seo.json.
 import fs from 'fs';
 const seo = JSON.parse(fs.readFileSync('content/product-seo.json', 'utf8'));
-const slugs = process.argv.slice(2).length ? process.argv.slice(2) : Object.keys(seo).filter(k => !k.startsWith('_'));
+const DATE = process.env.CW_DATE || '2026-12-24'; const DATE_L = new Date(DATE + 'T12:00:00Z').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+const argv = process.argv[2] === '--new' ? JSON.parse(fs.readFileSync('content/new-products-2026-12-ids.json', 'utf8')) : process.argv.slice(2);
+const slugs = argv.length ? argv : Object.keys(seo).filter(k => !k.startsWith('_'));
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const dec = s => String(s).replace(/&#39;/g, "'").replace(/&amp;/g, '&').replace(/&rsquo;/g, '’').replace(/&mdash;/g, '—').replace(/&quot;/g, '"');
 const tc = s => s.replace(/\b([a-z])([a-z']*)/g, (m, a, b) => a.toUpperCase() + b).replace(/\b(\d+)ml\b/gi, '$1ml');
@@ -37,21 +39,24 @@ for (const slug of slugs) {
   const nose = bpf('Nose'), palate = bpf('Palate'), finish = bpf('Finish');
   const P = d.primary, PT = tc(P);
   const list = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
-  const ageTxt = /yr|year/i.test(age) || /^\d/.test(age) ? age.replace(/yr$/, ' year') : '';
+  const ageTxt = /yr|year/i.test(age) || /^\d/.test(age) ? age.replace(/yr$/, ' years') : '';
   // --- sections (answer-first openers 40-60 words) ---
-  const s1 = (nose || palate || finish)
-    ? `${name} is described by its producer ${nose ? `with a nose of ${nose.charAt(0).toLowerCase() + nose.slice(1)}` : ''}${palate ? `${nose ? ', ' : ' with '}a palate of ${palate.charAt(0).toLowerCase() + palate.slice(1)}` : ''}${finish ? ` and a finish that is ${finish.charAt(0).toLowerCase() + finish.slice(1)}` : ''}. At Caskworth the listed tasting notes are ${list(notes.map(x => x.toLowerCase()))}, so expect those flavours to lead when you pour a glass.`
+  const listing = bp.includes('data-src="listing"'); const it = listing ? 'this bottle' : name; const low = s => s.charAt(0).toLowerCase() + s.slice(1);
+  const s1 = listing
+    ? `Here is what to expect from ${name.replace(/\.$/, '')}. Nose: ${low(nose)}. Palate: ${low(palate)}. Finish: ${low(finish)}. The flavours that lead are ${list(notes.map(x => x.toLowerCase()))}.`
+    : (nose || palate || finish)
+    ? `${name} is described ${bp.includes('data-src="listing"') ? '' : 'by its producer '}${nose ? `with a nose of ${nose.charAt(0).toLowerCase() + nose.slice(1)}` : ''}${palate ? `${nose ? ', ' : ' with '}a palate of ${palate.charAt(0).toLowerCase() + palate.slice(1)}` : ''}${finish ? ` and a finish that is ${finish.charAt(0).toLowerCase() + finish.slice(1)}` : ''}. At Caskworth the listed tasting notes are ${list(notes.map(x => x.toLowerCase()))}, so expect those flavours to lead when you pour a glass.`
     : `${name} is listed at Caskworth with tasting notes of ${list(notes.map(x => x.toLowerCase()))}. Those flavours are what you should expect to lead when you pour a glass, and they are the reason many buyers choose this ${type ? type.toLowerCase() : 'whisky'}.`;
-  const trim = t => { const w = t.split(' '); return w.length > 58 ? w.slice(0, 58).join(' ').replace(/[,;]\s*\S*$/, '') + '.' : t; };
-  const s2 = `The price is easy to check here: ${name} is listed at ${money(price)} at Caskworth, and paying with cryptocurrency (Bitcoin, Ethereum, USDT, Solana, XRP or BNB) takes 10% off automatically, bringing it to ${crypto}. Delivery is a flat $24.35 per order, and orders over $900 ship free.`;
+  const trim = t => { const w = t.split(' '); if (w.length <= 60) return t; const cut = w.slice(0, 60).join(' '); const i = cut.lastIndexOf('. '); if (i > 0) return cut.slice(0, i + 1); return w.slice(0, 58).join(' ').replace(/[,;]\s*\S*$/, '').replace(/\s+(and|with|a|the|of|to|that|is)$/, '') + '.'; };
+  const s2 = `The price is easy to check here: ${it} is listed at ${money(price)} at Caskworth, and paying with cryptocurrency (Bitcoin, Ethereum, USDT, Solana, XRP or BNB) takes 10% off automatically, bringing it to ${crypto}. Delivery is a flat $24.35 per order, and orders over $900 ship free.`;
   const s3 = serve(type, cat) + ' Serve it at room temperature in a clean glass and take your time over the first sip.';
-  const s4 = `Ordering ${name} from Caskworth is simple: add it to the cart and check out, with orders of $249.99 or more eligible for same-day delivery to 33 U.S. states and 7 Canadian provinces when placed by 2PM. Other states and provinces receive delivery in 1–3 business days, and every buyer must be 21 or over.`;
+  const s4 = `Ordering ${it} from Caskworth is simple: add it to the cart and check out, with orders of $249.99 or more eligible for same-day delivery to 33 U.S. states and 7 Canadian provinces when placed by 2PM. Other states and provinces receive delivery in 1–3 business days, and every buyer must be 21 or over.`;
   const facts = [dist && `produced by ${dist}`, region && `in ${region}`, abv && `bottled at ${abv} ABV`, ageTxt && `with an age statement of ${ageTxt}`].filter(Boolean);
   const intro = `${P.split(' ').length >= 5 ? '' : PT + ': '}${name} is ${facts.length ? facts.join(', ') : 'available now'}, and Caskworth lists it at ${money(price)} with delivery across the U.S. and Canada. This guide covers its flavour, price, serving and how ordering works.`;
   const guideLinks = [...h.matchAll(/<a href="(\/blog\/[^"]+)">([^<]+)<\/a>/g)].slice(0, 2);
   const catHref = (h.match(/<a href="(\/shop\/[a-z-]+\/)">([^<]+)<\/a>\s*&rsaquo;\s*<span/) || []);
   const links = !catHref[1] ? '' : `<p>${catHref[1] ? `Browse more in our <a href="${catHref[1]}">${catHref[2]} collection</a>. ` : ''}</p>`;
-  const fit = t => { let w = wc(t); if (w < 41) t += ' Give it a minute in the glass before you judge it.'; w = wc(t); if (w > 60) t = t.replace(/, with orders of \$249\.99 or more eligible for same-day delivery to 33 U\.S\. states and 7 Canadian provinces when placed by 2PM/, ', with same-day delivery available in 33 U.S. states and 7 Canadian provinces on qualifying orders'); return t; };
+  const fit = t => { let w = wc(t); if (w < 41) t += ' Give it a minute in the glass before you judge it.'; if (wc(t) < 41) t += ' A few drops of water can bring out more of the lighter notes.'; if (wc(t) < 41) t += ' Your own impressions may differ.'; w = wc(t); if (w > 60) t = t.replace(/, with orders of \$249\.99 or more eligible for same-day delivery to 33 U\.S\. states and 7 Canadian provinces when placed by 2PM/, ', with same-day delivery available in 33 U.S. states and 7 Canadian provinces on qualifying orders'); return t; };
   const q = [[`What does ${name} taste like?`, fit(trim(s1))], [`How much is ${name} at Caskworth?`, s2], [`How should you drink ${name}?`, s3], [`How do I order ${name} from Caskworth?`, fit(s4)]];
   const block = `<!--p5-start-->${eol}<section class="pdp-guide-p5" style="margin-top:32px;padding-top:24px;border-top:1px solid var(--border);font-size:14px;line-height:1.7;">${eol}<div class="pdp-section-label">${esc(name)} Buying Guide</div>${eol}<p>${esc(intro)}</p>${eol}${q.map(([h2, a]) => `<h2 style="font-size:17px;margin:20px 0 6px;">${esc(h2)}</h2>${eol}<p>${esc(a)}</p>`).join(eol)}${eol}${links}${eol}</section>${eol}<!--p5-end-->`;
   for (const [h2, a] of q) { const w = wc(a); if (w < 40 || w > 60) { console.log(`  opener ${w}w: ${slug} | ${h2}`); problems++; } }
@@ -85,7 +90,9 @@ for (const slug of slugs) {
   });
   // --- meta/title/keywords ---
   const buyKw = /^buy |online$/.test(P);
-  const title = (buyKw ? [`${PT} | Caskworth`, PT] : [`${PT} — Buy Online | Caskworth`, `${PT} — Buy Online`, `${PT} | Caskworth`, PT]).find(t => t.length <= 60) || PT;
+  let title = (buyKw ? [`${PT} | Caskworth`, PT] : [`${PT} — Buy Online | Caskworth`, `${PT} — Buy Online`, `${PT} | Caskworth`, PT]).find(t => t.length <= 60) || PT;
+  // a bare "Buy X Online" title is too thin: say what kind of bottle it is
+  if (title.length < 30) { const kind = { Bourbon: 'Kentucky Bourbon', Japanese: 'Japanese Whisky', Brandy: 'Brandy', Cognac: 'French Cognac', Scotch: 'Single Malt Scotch', Irish: 'Irish Whiskey', Rye: 'Rye Whiskey', Canadian: 'Canadian Whisky', Whiskey: 'American Whiskey' }[String(cat).split(' ')[0]]; if (kind) title = `${PT}: ${kind} | Caskworth`; }
   let metaD = `${PT}: ${buyKw ? 'in stock' : 'buy ' + name + ' online'} at Caskworth for ${money(price)}${abv ? `, ${abv} ABV` : ''}. Same-day delivery in 33 U.S. states and 7 Canadian provinces.`;
   if (metaD.length > 155) metaD = metaD.replace('in 33 U.S. states and 7 Canadian provinces', 'across the U.S. and Canada');
   if (metaD.length > 155) metaD = metaD.replace(/, [\d.]+% ABV/, '');
@@ -98,7 +105,7 @@ for (const slug of slugs) {
   const kws = [P, ...(d.secondary || [])].filter((x, i, a) => a.indexOf(x) === i);
   const oldKw = (h.match(/<meta name="keywords" content="([^"]*)"/) || [])[1];
   if (oldKw) { const merged = [...kws, ...dec(oldKw).split(',').map(x => x.trim()).filter(x => x && !kws.includes(x))].slice(0, 10); h = h.replace(/<meta name="keywords" content="[^"]*">/, () => `<meta name="keywords" content="${esc(merged.join(', '))}">`); h = h.replace(/(<p class="pdp-tags-text">)[^<]*(<\/p>)/, (m, a, b) => `${a}${esc(merged.join(', '))}${b}`); }
-  h = h.replace(/"dateModified": "[\d-]+"/g, '"dateModified": "2026-11-18"').replace(/(Last updated: <time datetime=")[\d-]+(">)[^<]*(<\/time>)/, (m, a, b, c) => a + '2026-11-18' + b + 'November 18, 2026' + c);
+  h = h.replace(/"dateModified": "[\d-]+"/g, `"dateModified": "${DATE}"`).replace(/(Last updated: <time datetime=")[\d-]+(">)[^<]*(<\/time>)/, (m, a, b, c) => a + DATE + b + DATE_L + c);
   fs.writeFileSync(f, h);
   const text = h.slice(h.indexOf('<main')); const words = wc(text.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[\s\S]*?<\/style>/g, ''));
   const pc = (text.replace(/<script[\s\S]*?<\/script>/g, '').toLowerCase().match(new RegExp(P.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'g')) || []).length;

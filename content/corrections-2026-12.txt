@@ -1,0 +1,334 @@
+# id|name|abv (0 = varies)|price|age|sub|distillery|region|tags|nose|palate|finish|about|source
+# Blank or "-" keeps what the page has. Prices: US shop prices checked 24 Dec 2026. Where only a foreign price exists the source says "converted".
+# Bottles with no reliable evidence are left out on purpose.
+
+# ---- Scotch: page rewritten for the bottle that is really in the photo ----
+ballantines-scotch-whisky|-|-|-|-|-|Ballantine's|-|Heather Honey,Red Apple,Milk Chocolate|soft heather honey with a hint of spice|milk chocolate, red apple and vanilla|soft, sweet and lightly floral|Ballantine's Finest is a blended Scotch made from malt and grain whiskies matured in oak casks. It is light gold, gentle and easy to mix.|producer notes at Sip Whiskey
+cutty-sark-scotch-whisky|-|-|18.99|-|-|Cutty Sark|-|Citrus,Vanilla,Orchard Fruit|zesty citrus, cut grass and sweet vanilla|orchard fruit, creamy vanilla and light toasted oak|clean and crisp with sweet malt|Cutty Sark is a light-bodied blended Scotch with a pale colour and a fresh citrus character. It is bottled at 40% and suits highballs and long drinks.|US shops 18.99 to 19.99
+jb-rare-scotch-whisky|-|-|-|-|-|Justerini & Brooks|-|Green Apple,Vanilla,Malt|soft floral notes, orchard fruit and a little heather|green apple, vanilla and malt|clean and crisp, with light grain sweetness and spice|J&B Rare is a blended Scotch that brings together more than 40 malt and grain whiskies, with Speyside malts at its heart. It is light, smooth and made for mixing.|The Barrel Tap
+white-horse-scotch-whisky|-|-|19.99|-|-|White Horse|-|-||||White Horse is a blended Scotch whisky with a history that goes back to 1890. It is bottled at 40% and works neat, on ice or in a highball.|The Liquor Barn 19.99
+whyte-and-mackay-scotch-whisky|Whyte & Mackay Special|-|24.99|-|-|Whyte & Mackay|-|-||||Whyte & Mackay Special is the house's standard blended Scotch whisky, bottled at 40%. It is an everyday blend for sipping on ice or mixing.|converted from GBP 19.50, Master of Malt
+glenrothes-single-malt-scotch|The Glenrothes Bourbon Cask Reserve|-|-|-|-|The Glenrothes Distillery|-|-||||The Glenrothes Bourbon Cask Reserve is a Speyside single malt matured in American oak casks that once held bourbon. It carries no age statement and is bottled at 40%.|bottle label
+knockando-single-malt-scotch|Knockando 12 Year|43|-|12yr|-|Knockando Distillery|-|-||||Knockando 12 Year is a Speyside single malt aged at least 12 years and bottled at 43%. It is a light, fruit-led style that suits a quiet pour before dinner.|bottle label and retailers
+kilchoman-single-malt-scotch|Kilchoman Machir Bay|46|-|-|-|Kilchoman Distillery|-|-||||Machir Bay is the core single malt from Kilchoman, a farm distillery on the west coast of Islay that opened in 2005. It is peated, named after the beach near the distillery, and bottled at 46%.|Wooden Cork, label
+deanston-single-malt-scotch|Deanston 12 Year|46.3|-|12yr|-|Deanston Distillery|-|Honey,Barley,Creamy Toffee||||Deanston 12 Year is a Highland single malt aged for 12 years in ex-bourbon casks at Deanston Mill, beside the River Teith. It is malt-forward, with sweet barley, honey and creamy toffee, and is bottled at 46.3%.|The Barrel Tap
+tobermory-single-malt-scotch|Tobermory 12 Year|46.3|119.99|12yr|-|Tobermory Distillery|Isle of Mull, Scotland|Orchard Fruit,Citrus,Gentle Spice||||Tobermory 12 Year is an unpeated single malt from the only whisky distillery on the Isle of Mull. It is aged at least 12 years and bottled at 46.3%.|US shops 119.99 to 129.99
+old-pulteney-single-malt-scotch|Old Pulteney Huddart|46|72.99|-|-|Pulteney Distillery|-|Sea Salt,Honey,Light Smoke||||Old Pulteney Huddart is a Highland single malt from the coastal town of Wick, named after Huddart Street where the distillery stands. It is finished in casks that held heavily peated whisky and is bottled at 46%.|The Barrel Tap 72.99
+wolfburn-single-malt-scotch|Wolfburn Aurora|46|-|-|-|Wolfburn Distillery|-|Sherry Sweetness,Orchard Fruit,Gentle Spice||||Wolfburn Aurora is a sherry-influenced single malt from Thurso, home of the most northerly distillery on the Scottish mainland. The modern distillery opened in 2013, and this bottling is 46%.|Wooden Cork
+glengoyne-single-malt-scotch|Glengoyne 12 Year|43|-|12yr|-|Glengoyne Distillery|-|Lemon,Honey,Apple|lemon and honey|apple and gingerbread|soft cinnamon and oak|Glengoyne 12 Year is an unpeated Highland single malt matured in European and American oak sherry casks with selected refill oak. It is aged at least 12 years and bottled at 43%.|The Barrel Tap
+bruichladdich-single-malt-scotch|Bruichladdich The Classic Laddie|50|57.99|-|-|Bruichladdich Distillery|-|Barley Sugar,Wildflower,Sea Air|barley sugar, wildflowers, fresh mint and a hint of sea air|ripe green fruit, oats, honey and clean malt sweetness|long, fresh and lightly saline|The Classic Laddie is Bruichladdich's signature unpeated Islay single malt, made from 100% Scottish barley. It is bottled at 50% without chill filtration.|US shops 49.99 to 63.99
+bunnahabhain-single-malt-scotch|Bunnahabhain 12 Year|46.3|79.99|12yr|-|Bunnahabhain Distillery|-|Vanilla Fudge,Berries,Sea Spray||||Bunnahabhain 12 Year is an unpeated single malt from the north-east coast of Islay, aged at least 12 years. Expect vanilla fudge, berries and nuts with a touch of sea spray, bottled at 46.3%.|US shops 74.99 to 89.99
+arran-single-malt-scotch|Arran 10 Year|46|-|10yr|-|Lochranza Distillery|Isle of Arran, Scotland|Vanilla,Honey,Green Apple|vanilla cream, heather honey, green apple and light citrus|honeyed malt, orchard fruit, light toffee and gentle spice|clean and medium, with vanilla and a faint coastal note|Arran 10 Year is the flagship single malt from Lochranza on the Isle of Arran. It is unpeated, aged at least 10 years and bottled at 46%.|US shops
+jura-single-malt-scotch|Jura 10 Year|43|-|10yr|-|Jura Distillery|Isle of Jura, Scotland|Orange,Vanilla,Dark Chocolate||||Jura 10 Year is a single malt from the Isle of Jura, matured in American white oak ex-bourbon barrels with a sherry cask finish. It brings vanilla, orange and soft malt with a little dark chocolate and pepper.|US shops 34.95 to 39.99
+tullibardine-single-malt-scotch|Tullibardine 12 Year|-|-|12yr|-|Tullibardine Distillery|-|-||||Tullibardine 12 Year is a Highland single malt from Blackford in Perthshire, aged at least 12 years. It is bottled at 40% and sits at the gentle, malty end of the Highland style.|US shops 44.99
+loch-lomond-single-malt-scotch|Loch Lomond 12 Year|46|49.99|12yr|-|Loch Lomond Distillery|-|Green Apple,Pear,Lemon|green apple, ripe pear and lemon with golden cereal|orchard fruit and lemon meringue with vanilla and biscuit|medium, with gentle wood smoke and a light tang|Loch Lomond 12 Year is a Highland single malt aged at least 12 years and bottled at 46%. It is bright and fruity, with only a trace of smoke at the end.|Sip Whiskey 49.99
+tamdhu-single-malt-scotch|Tamdhu 12 Year|43|69.99|12yr|-|Tamdhu Distillery|-|Sherry Sweetness,Dried Fruit,Vanilla||||Tamdhu 12 Year is a Speyside single malt matured only in sherry-seasoned oak casks. It is aged at least 12 years and bottled at 43%.|Oregon OLCC 69.95
+glen-grant-single-malt-scotch|Glen Grant 12 Year|43|-|12yr|-|Glen Grant Distillery|-|Apple Pie,Caramel,Light Spice||||Glen Grant 12 Year is a Speyside single malt from a distillery founded by brothers John and James Grant. Tall stills and purifiers give it a light style, with apple pie crust, caramel and a hint of spice.|US shops 55 to 60
+cragganmore-single-malt-scotch|Cragganmore 12 Year|-|-|12yr|Speyside Single Malt|Cragganmore Distillery|Speyside, Scotland|Honey,Orange Zest,Light Smoke||||Cragganmore 12 Year is a Speyside single malt aged at least 12 years. It is known for honey and orange zest with a little smoke, and is bottled at 40%.|US shops 69.95 to 89.99
+cardhu-single-malt-scotch|Cardhu 12 Year|-|-|12yr|-|Cardhu Distillery|-|-||||Cardhu 12 Year is a Speyside single malt aged at least 12 years and bottled at 40%. It is a soft, honeyed style that many drinkers find easy to start with.|bottle label
+balvenie-25-year-old|-|48|-|-|-|The Balvenie Distillery|-|Candied Orange,Honey,Toasted Marshmallow|smooth and honeyed, with mellow oak and candied orange peel|vanilla oak, toasted marshmallow, fresh fruit and cinnamon apple tart|exceptionally long, with lasting sweetness|The Balvenie 25 Year Old Rare Marriages is a Speyside single malt that brings together casks aged at least 25 years. It is bottled at 48%.|US shops 680 to 1,100
+glenfarclas-40-year-old|-|43|-|-|-|Glenfarclas Distillery|-|-||||Glenfarclas 40 Year Old is a sherried Speyside single malt from a family-owned distillery, aged for at least 40 years. It is bottled at 43% and released in small amounts.|Total Wine 1,299.99
+
+# ---- American whiskey: page rewritten ----
+willett-bourbon|Willett Pot Still Reserve|47|59.99|-|-|Willett Distillery|-|-||||Willett Pot Still Reserve is a Kentucky straight bourbon sold in a bottle shaped like the family's copper pot still. It is bottled at 47% and is the most recognisable whiskey in the Willett range.|US shops 59.99 to 62.95
+high-west-bourbon|High West Bourbon|46|34.99|-|Blended Straight Bourbon|High West Distillery|Utah, USA|Caramel,Honey Nougat,Cornbread|light caramel and sweet vanilla|candy corn, honey nougat and sweet cornbread|vanilla with caramel apple and pecan pie|High West Bourbon is a blend of straight bourbons from High West in Park City, Utah. It is bottled at 46% without chill filtration.|US shops 34.99
+bakers-bourbon|Baker's 7 Year Single Barrel|53.5|59.99|7yr|Single Barrel Bourbon|Jim Beam Distillery|-|Caramel,Toasted Nuts,Vanilla|fruit and caramel with vanilla from the oak|medium-bodied, with toasted nuts, vanilla and oak|warm and rounded|Baker's is a Kentucky straight bourbon drawn from one barrel at a time and aged at least seven years. It is bottled at 107 proof, so balance and intensity vary a little between barrels.|US shops 59.99
+widow-jane-bourbon|Widow Jane 10 Year|45.5|-|10yr|Blended Straight Bourbon|Widow Jane|-|Cherry,Caramel,Oak||||Widow Jane 10 Year is a blend of straight bourbons aged at least 10 years and put together in Brooklyn in five-barrel batches. It is cut with mineral water from the Rosendale Mines in New York and is not chill filtered.|US shops 69.99 to 84.99
+rebel-yell-bourbon|Rebel 100|50|-|-|-|Lux Row Distillers|-|Caramel,Honey,Baking Spice|vanilla, caramel and warm oak|honey and toffee with baking spice and dark fruit|smooth and lingering, softened by wheat|Rebel 100 is the 100 proof wheated bourbon from the brand long known as Rebel Yell. It is a Kentucky straight bourbon made with corn, wheat and malted barley.|US shops 19.99
+1792-bourbon|1792 Small Batch|46.85|29.99|-|-|Barton 1792 Distillery|-|-||||1792 Small Batch is a Kentucky straight bourbon from the Barton 1792 Distillery in Bardstown. It is named after the year Kentucky became a state and is bottled at 93.7 proof.|US shops 29.99 to 34.50
+old-grand-dad-bourbon|Old Grand-Dad Bonded|50|24.99|-|-|Jim Beam Distillery|-|Rye Spice,Caramel,Oak||||Old Grand-Dad Bonded is a high-rye Kentucky straight bourbon bottled in bond at 100 proof. Expect spice and caramel with oak and fruit, and enough strength for cocktails.|US shops 24.99
+ezra-brooks-bourbon|Ezra Brooks 99|49.5|24.99|-|-|Lux Row Distillers|-|Caramel,Chocolate,Cinnamon|caramel, vanilla, chocolate and spice|sweet corn, vanilla, cinnamon and oak|mellow and warm|Ezra Brooks 99 is a Kentucky straight bourbon bottled at 99 proof and filtered through charcoal. The mash bill is 78% corn, 10% rye and 12% malted barley.|US shops 24.99 to 29.99
+redemption-bourbon|Redemption High Rye Bourbon|46|29.99|-|-|Redemption Whiskey|-|Cocoa,Cinnamon,Mint||||Redemption High Rye Bourbon uses a generous share of rye in its mash bill for extra spice. Bright fruit and light mint lead into cocoa and cinnamon, bottled at 46%.|US shops 29.99
+bardstown-bourbon-company|Bardstown Bourbon Company West Virginia Great Barrel Co. Rye|55|-|-|Blended Rye Whiskey|Bardstown Bourbon Company|-|Rye Spice,Cherry,Toasted Oak||||This is a collaboration between Bardstown Bourbon Company and the West Virginia Great Barrel Company. It is a blended rye finished in infrared-toasted cherry and oak barrels and bottled at 110 proof.|US shops 99.99 to 249.99, label
+new-riff-bourbon|New Riff Bottled in Bond Bourbon|50|-|4yr|-|New Riff Distilling|-|-||||New Riff Bottled in Bond Bourbon is a Kentucky straight bourbon from Newport, made with 65% corn, 30% rye and 5% malted barley. It is aged at least four years and bottled at 100 proof without chill filtration.|US shops 42.50 to 44.99
+old-elk-bourbon|Old Elk Blended Straight Bourbon|44|-|-|-|Old Elk Distillery|-|Maple,Vanilla,Coconut|vanilla and caramel with clove, light maple and almond|maple syrup, chocolate, deep wood and coconut|smooth and coating|Old Elk Blended Straight Bourbon is known for a mash bill with more malted barley than usual, which gives it a rounded texture. It is bottled at 44%.|US shops 39.95 to 54.99
+smooth-ambler-bourbon|Smooth Ambler Contradiction Bourbon|46|44.99|-|Blended Straight Bourbon|Smooth Ambler Spirits|-|Vanilla,Caramel,Oak Spice|vanilla, caramel, dried fruit and oak spice|balanced, with sweet corn, wheat and older oak|medium and smooth|Contradiction is a blend of straight bourbon whiskies, mixing Smooth Ambler's own West Virginia bourbon with sourced barrels. It is bottled at 92 proof.|US shops 36.99 to 49.99
+garrison-brothers-bourbon|Garrison Brothers Small Batch|47|69.99|-|Texas Straight Bourbon|Garrison Brothers Distillery|-|Butterscotch,Orange,Toffee|butterscotch, nutmeg, vanilla and coconut|caramelized orange and fruit|smooth, with toffee and espresso|Garrison Brothers Small Batch is a wheated straight bourbon made in the Texas Hill Country. It is bottled at 94 proof and shows the bold character of hot-climate ageing.|US shops 64.99 to 74.99
+balcones-whiskey|Balcones Baby Blue|46|39.99|-|Texas Corn Whisky|Balcones Distilling|-|Corn,Caramel,Vanilla||||Balcones Baby Blue is a Texas corn whisky made from roasted blue corn at Balcones Distilling in Waco. It is bottled at 46% and is sweeter and more corn-led than a typical bourbon.|US shops 39.95 to 44.99
+henry-mckenna-bourbon|Henry McKenna 10 Year Single Barrel|50|69.99|10yr|-|Heaven Hill Distillery|-|Burnt Caramel,Cinnamon,Leather|warm spice, smoke and burnt caramel with leather and chilli|dried fruit, vanilla and cinnamon|warm, with roasted corn, clove and woody spice|Henry McKenna 10 Year Single Barrel is a Kentucky straight bourbon bottled in bond at 100 proof. Each bottle comes from one barrel aged at least 10 years.|US shops 64.95 to 71.50
+yellowstone-bourbon|Yellowstone Select|46.5|-|-|-|Limestone Branch Distillery|-|Caramel,Vanilla,Light Smoke||||Yellowstone Select is a Kentucky straight bourbon from Limestone Branch, a brand that dates back to 1872. Caramel, vanilla and oak are balanced by spice and a lightly smoky finish.|US shops 24.95 to 34.99
+starlight-distillery-bourbon|Starlight Carl T. Huber's Double Oaked Bourbon|53|64.99|-|Indiana Straight Bourbon|Starlight Distillery|-|-||||Carl T. Huber's Double Oaked is a bourbon from Starlight Distillery on the Huber family farm in Indiana. It is finished in a second oak barrel and bottled at 106 proof.|US shops 60 to 80, label
+calumet-farm-12-year|Calumet Farm 12 Year Single Rack Black|47|109.99|-|-|Calumet Farm|-|-||||Calumet Farm 12 Year Single Rack Black is a Kentucky straight bourbon taken from barrels aged on a single rack. It is aged at least 12 years and bottled at 94 proof.|US shops 99.99 to 119.99
+old-forester-1920-prohibition-style|-|57.5|-|-|-|Brown-Forman|-|Caramel,Dark Fruit,Toasted Oak|bold caramel, toasted oak and dark fruit|caramel, vanilla and dark spice|long and warming|Old Forester 1920 Prohibition Style is a 115 proof Kentucky straight bourbon in the Whiskey Row Series. It marks the brand's time as one of the few allowed to sell medicinal whiskey during Prohibition.|US shops 49.99 to 62.99
+willett-family-estate-single-barrel|-|0|-|-|-|Willett Distillery|-|-||||Willett Family Estate Single Barrel is a series of cask-strength bourbons bottled one barrel at a time. Age and strength change with every barrel, so check the label of the bottle you receive.|bottle label
+elmer-t-lee-bourbon|-|45|-|-|-|Buffalo Trace Distillery|-|Honey,Clove,Vanilla|clove and vanilla with an old-leather note|fruit and honey with vanilla and light spice|long and warming|Elmer T. Lee Single Barrel is named after the Buffalo Trace master distiller who introduced single barrel bourbon. It uses the distillery's Mash Bill No. 2 and is bottled at 90 proof.|The Barrel Tap
+weller-12-year-bourbon|-|45|149.99|-|-|Buffalo Trace Distillery|-|-||||W.L. Weller 12 Year is a wheated Kentucky straight bourbon aged at least 12 years and bottled at 90 proof. Wheat in place of rye gives it a softer, sweeter style.|US shops 139.99 to 149.99
+weller-antique-107|-|53.5|-|-|-|Buffalo Trace Distillery|-|Vanilla,Sweet Fruit,Cinnamon||||Weller Antique 107 is a wheated Kentucky straight bourbon bottled at 107 proof. Sweet fruit and strong vanilla meet sharp spice, with cinnamon on the finish.|Sip Whiskey
+eh-taylor-single-barrel-bourbon|Colonel E.H. Taylor Single Barrel|50|159.99|-|-|Buffalo Trace Distillery|-|Toasted Oak,Fig,Butterscotch|light toasted oak, dried fig and butterscotch|sweetness balanced by tobacco, dark spice and oak|long, with spice and oak and a dry close|Colonel E.H. Taylor Single Barrel is a Kentucky straight bourbon bottled in bond at 100 proof. Each release is drawn from an individual barrel at Buffalo Trace.|US shops 119.99 to 199.99
+orphan-barrel-whiskey|Orphan Barrel Rhetoric 22 Year|45.2|-|22yr|-|Orphan Barrel Whiskey Co.|-|Cherry,Dark Chocolate,Clove|toasted grain, cherry and oak|toasted oak, dark chocolate, ripe banana, clove and anise|long and woody, with dark chocolate|Rhetoric 22 Year is a Kentucky straight bourbon from the Orphan Barrel series, distilled at Bernheim in Louisville. It is aged for 22 years and bottled at 90.4 proof.|Wooden Cork, US shops 400 to 800
+kentucky-owl-batch-7-straight-bourbon|-|59|-|-|-|Kentucky Owl|-|-||||Kentucky Owl Batch 7 is a limited straight bourbon release bottled at 118 proof. Batches are small and are not repeated, which is why bottles are now mostly held by collectors.|retailers and reviews
+black-maple-hill-premium-small-batch|-|47.5|-|-|-|Black Maple Hill|-|-||||Black Maple Hill Premium Small Batch is a Kentucky straight bourbon bottled at 95 proof. It was made in small lots and is hard to find today.|bottle label
+four-roses-limited-edition-single-barrel|Four Roses 2013 Limited Edition Single Barrel|0|1599.99|-|-|Four Roses Distillery|-|-||||Four Roses 2013 Limited Edition Single Barrel is a barrel-strength Kentucky straight bourbon from the distillery's yearly limited releases. Strength differs from barrel to barrel and is printed on the label.|CaskCartel 1,599.99
+old-overholt-rye-whiskey|Old Overholt Extra Aged Cask Strength 12 Year|58.5|-|12yr|-|Jim Beam Distillery|-|-||||This is a limited cask strength release of Old Overholt, aged 12 years and bottled at 117 proof. It is a Kentucky straight rye from one of the oldest whiskey names in America.|label, US shops 90 to 120
+redemption-rye-whiskey|-|46|-|-|-|Redemption Whiskey|Indiana, USA|Rye Spice,Citrus,Mint||||Redemption Rye is made from a mash bill of 95% rye. It shows rye spice with light floral and citrus notes and a slight mint finish, bottled at 92 proof.|US shops 24.99 to 29.99
+dads-hat-rye-whiskey|Dad's Hat Pennsylvania Rye|45|-|-|-|Mountain Laurel Spirits|-|Rye Spice,Black Cherry,Cinnamon||||Dad's Hat is a Pennsylvania rye made in the state's own rye tradition and bottled at 90 proof. Floral spice leads into cinnamon, dried fruit and black cherry, with hints of tobacco and oak.|Sip Whiskey
+woodford-reserve-rye|-|45.2|-|-|-|Woodford Reserve Distillery|-|Clove,Mint,Toffee|rye grain, black pepper, cedar, pear and red apple|clove, mint, molasses and toffee with warming spice|long and warming|Woodford Reserve Rye is a Kentucky straight rye from the distillery in Versailles. It is bottled at 90.4 proof and leans on fruit and spice in equal measure.|Wooden Cork
+jack-daniels-rye-whiskey|Jack Daniel's Single Barrel Barrel Proof Rye|0|64.99|-|Tennessee Rye|Jack Daniel Distillery|-|-||||This is a single barrel Tennessee rye from Jack Daniel's, bottled at full barrel strength. The proof changes from barrel to barrel and is printed on the label.|US shops 59.99 to 65.95
+wild-turkey-rye-101|-|50.5|29.99|-|-|Wild Turkey Distillery|-|Rye Spice,Toasted Oak,Caramel|spicy rye grain, toasted oak and caramel|rye spice, vanilla, oak and a touch of citrus|long and warm, with lingering spice|Wild Turkey 101 Rye is a Kentucky straight rye bottled at 101 proof. It is a favourite for cocktails because the spice carries through mixers.|US shops 29.99
+russells-reserve-rye-whiskey|Russell's Reserve Single Barrel Rye|52|79.99|-|-|Wild Turkey Distillery|-|Pepper,Vanilla,Tobacco||||Russell's Reserve Single Barrel Rye is a Kentucky straight rye chosen by Wild Turkey's Jimmy and Eddie Russell. It is bottled at 104 proof, with spicy pepper, vanilla and tobacco.|US shops 79.99
+knob-creek-rye-whiskey|Knob Creek 7 Year Rye|50|-|7yr|-|Jim Beam Distillery|-|Rye Spice,Vanilla,Herbs||||Knob Creek Rye is a Kentucky straight rye aged seven years and bottled at 100 proof. Bold rye spice comes first, with undertones of vanilla, herbs and oak.|US shops 34.95 to 42.50
+peerless-straight-rye|Peerless Toasted Rye|0|109.99|-|-|Kentucky Peerless Distilling|-|Toasted Marshmallow,Cinnamon,Orange Peel|buttered French toast, warm caramel, salted taffy and toasted marshmallow|toasted orange peel, cinnamon sugar, dried cranberry and clove|brown butter, salted caramel and baking spice|Peerless Toasted Rye is a Kentucky straight rye finished in custom toasted barrels and bottled at barrel strength. The proof changes with each batch and is printed on the label.|US shops 109.99 to 119.99
+few-rye-whiskey|FEW Immortal Rye|46.5|-|-|-|FEW Spirits|Illinois, USA|Rye Spice,Oolong Tea,Citrus||||FEW Immortal Rye takes the distillery's cask-strength straight rye and brings it to proof with cold-extracted oolong tea. The result is a rye of unusual delicacy, bottled at 93 proof.|US shops 44.50 to 59.99
+kentucky-owl-rye-batch-1|-|55.3|-|11yr|-|Kentucky Owl|-|-||||Kentucky Owl Rye Batch 1 is a Kentucky straight rye aged 11 years and bottled at 110.6 proof. It was the first rye under the revived Kentucky Owl name.|label and reviews
+
+# ---- Cognac and brandy: page rewritten ----
+tesseron-cognac|Tesseron Lot No. 90 XO Ovation|-|-|-|XO Cognac|Tesseron|-|-||||Tesseron Lot No. 90 XO Ovation is a blend from Grande Champagne, Petite Champagne and Fins Bois. Its eaux-de-vie have an average age of more than ten years and it is bottled at 40%.|CaskCartel 134.99
+ragnaud-sabourin-cognac|Ragnaud-Sabourin No. 10 VSOP|41|98.99|-|VSOP Cognac|Ragnaud-Sabourin|-|-||||Ragnaud-Sabourin No. 10 VSOP comes from a family estate in the Grande Champagne area of Cognac. The number refers to about ten years in cask, and it is bottled at 41%.|US 98.50, strength from CaskCartel
+otard-cognac|Otard VSOP|-|-|-|VSOP Cognac|Baron Otard|-|-||||Otard VSOP is a cognac from the house of Baron Otard, which ages its eaux-de-vie at the Château de Cognac. VSOP means the youngest spirit in the blend has spent at least four years in oak.|label
+meukow-cognac|Meukow XO|-|124.99|-|XO Cognac|Meukow|-|Dried Fruit,Almond,Toasted Oak|almond, hazelnut and walnut|dried fruit, caramel, vanilla and toasted oak|chocolate and leather with warm spice|Meukow XO is a blend drawn from four areas of Cognac and sold in the house's panther bottle. XO means the youngest spirit in the blend is at least ten years old.|US shops 124.99 to 128.99
+lheraud-cognac|Lhéraud Bons Bois 1967|-|-|-|Vintage Cognac|Lhéraud|-|-||||Lhéraud Bons Bois 1967 is a single-vintage cognac from a family house that bottles by growing area and year. The grapes were harvested in 1967 in the Bons Bois area of Cognac.|label
+normandin-mercier-cognac|Normandin-Mercier Très Vieille Grande Champagne|-|-|-|Grande Champagne Cognac|Normandin-Mercier|-|-||||This is an old Grande Champagne cognac from Normandin-Mercier, a family house near La Rochelle. Every grape in it comes from Grande Champagne, the top growing area of Cognac.|label
+godet-cognac|Godet XO Fine Champagne|-|167.99|-|XO Cognac|Godet|-|-||||Godet XO Fine Champagne is a cognac from a family house based in La Rochelle. Fine Champagne means it blends only Grande Champagne and Petite Champagne eaux-de-vie, and it is bottled at 40%.|Caskers 167.99
+gautier-cognac|Maison Gautier XO|-|154.99|-|XO Cognac|Maison Gautier|-|-||||Maison Gautier XO comes from a cognac house founded in 1755 in Aigre. XO means the youngest spirit in the blend is at least ten years old, and it is bottled at 40%.|Wooden Cork 154.99
+presidente-brandy|-|-|22.99|-|-|Presidente|Mexico|Dried Fruit,Vanilla,Caramel|fruit with light oak, caramel and vanilla|sweet at first, turning drier|slightly bitter caramel and oak|Presidente is a Mexican grape brandy bottled at 40%. It is one of the country's best-known brandies and is often served with cola or soda.|Wooden Cork 22.99
+metaxa-brandy|Metaxa 5 Stars|38|29.99|-|Greek Amber Spirit|House of Metaxa|-|Peach,Apricot,Honey|bitter orange blossom, rose, apricot and flower honey|peach, apricot, raisin and brioche|generous, with light oak and almond|Metaxa 5 Stars is a Greek amber spirit that blends aged wine distillates with Muscat wine from Samos and Mediterranean botanicals. It is bottled at 38%.|US shops 23.99 to 30.99
+asbach-brandy|-|-|32.99|-|-|Asbach|Rüdesheim, Germany|-||||Asbach Uralt is a German brandy from Rüdesheim am Rhein, aged in small oak casks. It is bottled at 40% and is the classic base for a Rüdesheimer coffee.|US 32.45
+baron-de-sigognac-armagnac|Baron de Sigognac 20 Year|-|-|20yr|-|Baron de Sigognac|-|-||||Baron de Sigognac 20 Year is a Bas Armagnac aged for at least 20 years in oak. It is bottled at 40% and comes from the sandy western side of the region.|label
+germain-robin-brandy|Germain-Robin XO|-|-|-|California Alambic Brandy|Germain-Robin|-|Dark Cherry,Peach,Vanilla||||Germain-Robin XO is a California alambic brandy from Mendocino County, distilled in small copper stills. The blend includes Pinot Noir, Colombard and Sémillon, aged in Limousin oak.|US shops 99.50 to 149.99
+lepanto-brandy|Lepanto Solera Gran Reserva|36|69.99|12yr|-|González Byass|-|Toasted Almond,Raisin,Vanilla|caramel and vanilla with toasted notes and a hint of wine|dry and delicate, with toasted almond and raisin|soft and lingering, with sherry wood|Lepanto Solera Gran Reserva is a brandy de Jerez made by González Byass and aged for 12 years in sherry casks. It is bottled at 36%.|US shops 64.99 to 69.99
+larressingle-armagnac|Larressingle VSOP|-|70.99|-|VSOP Armagnac|Larressingle|-|-||||Larressingle VSOP is an armagnac from the Papelorey family. It blends brandies from Bas Armagnac and Ténarèze and is bottled at 40%.|Wooden Cork 70.99
+coeur-de-lion-calvados|Christian Drouin Sélection Calvados|-|42.99|-|-|Christian Drouin|-|-||||Christian Drouin Sélection is a young Normandy calvados from the Coeur de Lion range. It is distilled from apple and pear cider and bottled at 40%, and it suits cocktails as well as cooking.|Wooden Cork 42.99 to 44.99
+domfront-calvados|Comte Louis de Lauriston Fine Calvados Domfrontais|-|36.99|-|-|Comte Louis de Lauriston|-|-||||This is a Calvados Domfrontais, from the part of Normandy where pears make up a large share of the cider. It is bottled at 40% and shows more pear than most calvados.|US 36.50
+boulard-calvados|Boulard Grand Solage|-|44.99|-|-|Calvados Boulard|-|-||||Boulard Grand Solage is a calvados from the Pays d'Auge in Normandy, distilled twice from cider apples. It is bottled at 40% and works neat, on ice or in a cocktail.|Oregon OLCC 44.95
+
+# ---- Canadian: page rewritten ----
+caribou-crossing-canadian-whisky|Caribou Crossing Single Barrel|-|-|-|Single Barrel Canadian Whisky|Caribou Crossing|-|Rye Spice,Vanilla Custard,Orange||||Caribou Crossing is a single barrel Canadian whisky, so each bottle comes from one cask. It pairs spicy rye with creamy vanilla custard, with oak and a hint of orange at the end.|US shops 58.50 to 59.99
+gibsons-finest-canadian-whisky|Gibson's Finest Rare 12 Year|-|28.99|12yr|-|Gibson's Finest|-|-||||Gibson's Finest Rare 12 Year is a blended Canadian whisky aged at least 12 years. It is bottled at 40% and is a soft, easy pour for sipping or mixing.|Oregon OLCC 28.95
+two-brewers-whisky|Two Brewers Release 22 Innovative|51|-|-|-|Two Brewers|-|-||||Two Brewers makes single malt whisky in the Yukon, in small numbered releases. Release 22 belongs to its Innovative style, which plays with special malts and brewing methods, and is bottled at 51%.|bottle label
+gooderham-and-worts-canadian-whisky|Gooderham & Worts Four Grain|44.4|-|-|-|Hiram Walker & Sons|Ontario, Canada|-||||Gooderham & Worts Four Grain is a blended Canadian whisky that pays tribute to the Toronto distillery founded in 1832. It blends whiskies made from corn, rye, wheat and barley and is bottled at 44.4%.|US shops 39.99 to 45.99
+jp-wisers-18-year-dissertation|J.P. Wiser's Dissertation|46.1|-|-|-|Hiram Walker & Sons|Ontario, Canada|-||||J.P. Wiser's Dissertation is a limited Canadian whisky created by blender Don Livermore, whose doctoral thesis was about ageing whisky in oak. It is bottled at 46.1% and carries no age statement.|retailers and reviews
+
+# ---- Japanese: page rewritten ----
+chichibu-whisky|Ichiro's Malt & Grain World Blended|46.5|-|-|World Blended Whisky|Chichibu Distillery|-|Peach,Toffee,Tropical Fruit|peach, dried apricot, butterscotch and citrus zest|toffee, gingerbread, tropical fruit, black pepper and cut hay|medium, with vanilla and dried tropical fruit|Ichiro's Malt & Grain is a world blended whisky put together by Ichiro Akuto at Chichibu. It combines malt and grain whiskies from Japan and abroad and is bottled at 46.5%.|US shops 63.99 to 99.99
+mars-shinshu-whisky|Mars Komagatake 2021 Edition|48|189.99|-|-|Mars Shinshu Distillery|Nagano, Japan|Prune,Honey,Orange|prune, honey, vanilla and tropical fruit|sweet orange, green melon and cocoa powder|long and smooth, with vanilla and persimmon|Komagatake 2021 Edition is a single malt from Mars Shinshu, a distillery high in the Japanese Alps. It is a limited yearly release bottled at 48%.|US shops 179.99 to 199.99
+miyagikyo-whisky|Nikka Miyagikyo Single Malt|45|-|-|-|Miyagikyo Distillery|Sendai, Japan|-||||Nikka Miyagikyo is a single malt from Nikka's distillery near Sendai. It is a softer, fruitier style than Nikka's Yoichi, with a clear sherry cask influence, and is bottled at 45%.|US shops 84.95 to 109.99
+fuji-whisky|Fuji Single Blended Whisky|43|69.99|-|Single Blended Whisky|Mt. Fuji Distillery|Gotemba, Japan|-||||Fuji Single Blended Whisky combines malt and grain whiskies that are both made at one distillery at the foot of Mount Fuji. It is bottled at 43%.|US 69.99
+akashi-whisky|Akashi White Oak Blended|-|-|-|Japanese Blended Whisky|Eigashima Shuzo|Hyogo, Japan|-||||Akashi White Oak is a blended whisky from Eigashima Shuzo, a coastal producer near Kobe that received its first whisky licence in 1919. It is light, bottled at 40% and suits a highball.|US 42.99
+togouchi-whisky|Togouchi 15 Year|43.8|129.99|15yr|Blended Whisky|Chugoku Jozo|Hiroshima, Japan|-||||Togouchi 15 Year is a blended whisky from Chugoku Jozo in Hiroshima. It is made with imported malt and grain whisky that is matured in a disused railway tunnel, and it is bottled at 43.8%.|converted from CAD 177.99, Craft Cellars
+nikka-coffey-whisky|Nikka Coffey Grain|45|64.99|-|-|Miyagikyo Distillery|Sendai, Japan|Tropical Fruit,Vanilla,Coconut|tropical fruit, rich vanilla, caramel and coconut|silky, with tropical fruit and creamy vanilla|long, smooth and richly fruity|Nikka Coffey Grain is a grain whisky distilled mostly from corn in Coffey column stills. The stills keep a full, sweet texture, and it is bottled at 45%.|US 64.95
+ichiros-malt-hanyu-2000-final-vintage-15-year|-|46.5|-|-|-|Hanyu Distillery|-|-||||This 15 year old single malt comes from the last year of distilling at Hanyu, which closed in 2000. It was bottled at 46.5% by Ichiro Akuto, grandson of the distillery's founder.|retailers and reviews
+
+# ---- Irish: page rewritten ----
+teeling-irish-whiskey|Teeling Small Batch|46|-|-|Blended Irish Whiskey|Teeling Whiskey|Dublin, Ireland|-||||Teeling Small Batch is a blended Irish whiskey finished in Central American rum casks. It is bottled at 46% without chill filtration by the Teeling family's Dublin whiskey company.|US 32.99
+yellow-spot-irish-whiskey|Yellow Spot 12 Year|46|99.99|12yr|Single Pot Still Irish Whiskey|Midleton Distillery|Cork, Ireland|-||||Yellow Spot 12 Year is a single pot still Irish whiskey made for Mitchell & Son of Dublin. It is aged at least 12 years in three cask types and bottled at 46%.|US shops 99.99 to 109.99
+method-and-madness-irish-whiskey|Method and Madness Single Pot Still|46|74.99|-|Single Pot Still Irish Whiskey|Midleton Distillery|Cork, Ireland|Orchard Fruit,Vanilla,Baking Spice||||Method and Madness Single Pot Still is an Irish whiskey finished in French chestnut casks, an unusual choice of wood. It comes from the experimental range at Midleton and is bottled at 46%.|US shops 74.99 to 79.99
+slane-irish-whiskey|Slane Triple Casked|-|29.99|-|Blended Irish Whiskey|Slane Distillery|County Meath, Ireland|-||||Slane Triple Casked is a blended Irish whiskey from the grounds of Slane Castle in County Meath. It is matured in virgin oak, seasoned whiskey casks and Oloroso sherry casks and bottled at 40%.|US shops 23.50 to 35.99
+kilbeggan-irish-whiskey|-|-|19.99|-|Blended Irish Whiskey|Kilbeggan Distillery|County Westmeath, Ireland|-||||Kilbeggan is a blended Irish whiskey from a distillery that dates back to 1757. It is bottled at 40% and is a gentle, good-value pour for mixing or sipping.|US 16.99 to 19.95
+waterford-irish-whisky|Waterford The Cuvée|50|94.99|-|-|Waterford Distillery|Waterford, Ireland|-||||Waterford The Cuvée is an Irish single malt that brings together whisky made from barley grown on many separate Irish farms. It is bottled at 50% without chill filtration.|US shops 89.99 to 100.99
+
+# ---- Price, strength or age only ----
+aberfeldy-16-year|-|-|119.99|-|-|-|-|-|||||US shops
+aberlour-12-year-double-cask|-|43|59.99|-|-|-|-|-|||||US shops 59.99 to 66.99
+aberlour-16-year-double-cask|-|43|119.99|-|-|-|-|-|||||US 109.99 to 129.95
+aberlour-18-year|-|-|199.99|-|-|-|-|-|||||US shops 179.95 to 219.99
+aberlour-abunadh-cask-strength|-|0|99.99|-|-|-|-|-|||||US shops
+balvenie-21-year-portwood|-|43|-|-|-|-|-|-|||||US shops 299 to 329.95
+benromach-15-year|-|-|99.99|-|-|-|-|-|||||Total Wine 99.99, D&M 104.99
+chivas-regal-25-year|-|-|399.99|-|-|-|-|-|||||US shops
+chivas-regal-extra-13-year-sherry-cask|-|-|34.99|-|-|-|-|-|||||US shops
+chivas-regal-ultis|-|-|164.99|-|-|-|-|-|||||US shops
+chivas-regal-xv-15-year|-|-|54.99|-|-|-|-|-|||||US shops 54.99 to 58.99
+compass-box-the-peat-monster|-|-|64.99|-|-|-|-|-|||||US shops 64.99 to 69.99
+dalmore-25-year|-|-|2099.99|-|-|-|-|-|||||US shops 1,799.99 to 2,399.99
+dewars-12-year|-|-|23.99|-|-|-|-|-|||||US shops
+dewars-25-year|-|-|199.99|-|-|-|-|-|||||US shops
+famous-grouse-smoky-black|-|-|30.99|-|-|-|-|-|||||US shops
+glendronach-12-year-original|-|-|69.99|-|-|-|-|-|||||US shops 66.95 to 69.99
+glendronach-15-year-revival|-|-|109.99|-|-|-|-|-|||||US shops 109.99 to 114.99
+glendronach-18-year-allardice|-|-|289.99|-|-|-|-|-|||||US shops
+glendronach-21-year-parliament|-|-|379.99|-|-|-|-|-|||||US shops
+glenfarclas-10-year|-|-|54.99|-|-|-|-|-|||||US shops 54.99 to 60.99
+glenfiddich-12-year|-|-|49.99|-|-|-|-|-|||||US shops 44.99 to 54.99
+glenfiddich-18-year|-|-|129.99|-|-|-|-|-|||||US shops 124.99 to 139.99
+glenfiddich-30-year|-|-|1499.99|-|-|-|-|-|||||US shops
+glenmorangie-18-year-extremely-rare|-|-|159.99|-|-|-|-|-|||||US shops 149.95 to 189.99
+glenmorangie-signet|-|-|299.99|-|-|-|-|-|||||US shops
+johnnie-walker-green-label-15-year|-|-|69.99|-|-|-|-|-|||||US shops 64.95 to 74.99
+johnnie-walker-king-george-v|-|-|649.99|-|-|-|-|-|||||Sip Whiskey
+lagavulin-16-year|-|-|104.99|-|-|-|-|-|||||US shops 89.95 to 119.99
+laphroaig-10-year|-|43|-|-|-|-|-|-|||||US listings
+macallan-12-double-cask|-|43|-|-|-|-|-|-|||||US listings
+macallan-12-sherry-oak|-|-|94.99|-|-|-|-|-|||||US shops 89.99 to 99.95
+macallan-18-double-cask|-|-|349.99|-|-|-|-|-|||||US shops 339.97 to 369.99
+macallan-30-year-double-cask|-|-|4999.99|-|-|-|-|-|||||US shops
+monkey-shoulder-blended-malt|-|43|-|-|-|-|-|-|||||US listings
+oban-14-year|-|-|109.99|-|-|-|-|-|||||US shops
+oban-18-year|-|-|159.99|-|-|-|-|-|||||Total Wine 159.99
+oban-little-bay|-|-|71.99|-|-|-|-|-|||||US 71.95
+royal-salute-21-year|-|-|224.99|-|-|-|-|-|||||US shops
+singleton-12-year|-|-|42.99|-|-|-|-|-|||||US shops
+singleton-15-year|-|-|64.99|-|-|-|-|-|||||US 64.95
+singleton-18-year|-|-|119.99|-|-|-|-|-|||||US 119.95
+springbank-21-year|-|-|799.99|-|-|-|-|-|||||US shops
+talisker-10-year|-|-|74.99|-|-|-|-|-|||||US shops
+talisker-storm|-|-|64.99|-|-|-|-|-|||||US shops
+tomatin-12-year|-|-|54.99|-|-|-|-|-|||||US shops
+tomatin-18-year|-|-|169.99|-|-|-|-|-|||||US shops 169.99 to 179.99
+glenallachie-12-year|-|46|-|-|-|-|-|-|||||listings
+craigellachie-13-year|-|46|-|-|-|-|-|-|||||listings
+balblair-12-year|-|46|-|-|-|-|-|-|||||listings
+clynelish-14-year|-|46|-|-|-|-|-|-|||||listings
+dalwhinnie-15-year|-|43|-|-|-|-|-|-|||||listings
+edradour-10-year|-|-|69.99|-|-|-|-|-|||||US shops 59.99 to 71.50
+glen-scotia-double-cask|-|46|-|-|-|-|-|-|||||listings
+glenkinchie-12-year|-|43|-|-|-|-|-|-|||||listings
+mortlach-12-year-wee-witchie|-|43.4|-|-|-|-|-|-|||||listings
+royal-brackla-12-year|-|46|91.99|-|-|-|-|-|||||US shops
+naked-malt|-|43|-|-|-|-|-|-|||||listings
+wemyss-spice-king-8-year|-|46|-|-|-|-|-|-|||||listings
+the-sassenach-blended-scotch|-|46|-|-|-|-|-|-|||||listings
+benriach-10-year|-|43|-|-|-|-|-|-|||||listings
+glendronach-grandeur-25-year-old-batch-8|-|50.3|-|-|-|-|-|-|||||listings
+rosebank-special-release-21-year-old|-|55.3|-|-|-|-|-|-|||||listings
+angels-envy-cask-strength-port-finish|-|0|-|-|-|-|-|-|||||strength changes each year
+basil-haydens-10-year|-|-|84.99|-|-|-|-|-|||||US 84.95
+blantons-gold-edition|-|-|189.99|-|-|-|-|-|||||US shops
+blantons-original-single-barrel|-|-|89.99|-|-|-|-|-|||||US shops
+blantons-straight-from-the-barrel|-|0|-|-|-|-|-|-|||||strength changes by barrel
+eagle-rare-10-year|-|-|49.99|-|-|-|-|-|||||US shops 49.50 to 54.99
+elijah-craig-small-batch-bourbon|-|-|25.99|-|-|-|-|-|||||US shops
+elijah-craig-barrel-proof-bourbon|-|0|-|-|-|-|-|-|||||strength changes by batch
+four-roses-limited-edition-small-batch|-|0|-|-|-|-|-|-|||||strength changes each year
+george-t-stagg-barrel-proof|-|0|899.99|-|-|-|-|-|||||US shops
+jack-daniels-10-year|-|-|179.99|-|-|-|-|-|||||US shops
+jack-daniels-tennessee-apple|-|-|21.99|-|-|-|-|-|||||US shops
+jack-daniels-tennessee-fire|-|-|21.99|-|-|-|-|-|||||US shops
+jack-daniels-tennessee-honey|-|-|21.99|-|-|-|-|-|||||US shops
+jim-beam-black-extra-aged|-|45|-|7yr|-|-|-|-|||||US listings, now a 7 Year at 90 proof
+kentucky-owl-the-wiseman|-|45.4|34.99|-|-|-|-|-|||||US shops 29.99 to 34.99
+larceny-barrel-proof-bourbon|-|0|64.99|-|-|-|-|-|||||Oregon OLCC 64.95
+larceny-small-batch-bourbon|-|-|24.99|-|-|-|-|-|||||US shops
+makers-mark-cask-strength|-|0|49.99|-|-|-|-|-|||||US shops 39.99 to 54.95
+makers-mark-cellar-aged|-|0|299.99|-|-|-|-|-|||||US shops, 2026 release
+michters-10-year-bourbon|-|-|399.99|-|-|-|-|-|||||US shops 399.99 to 449.99
+michters-20-year-bourbon|-|-|4999.99|-|-|-|-|-|||||US shops
+michters-25-year-bourbon|-|-|7499.99|-|-|-|-|-|||||US shops
+old-forester-birthday-bourbon-2024|-|-|849.99|-|-|-|-|-|||||US shops
+pappy-van-winkle-15-year|-|-|1799.99|-|-|-|-|-|||||US shops
+pappy-van-winkle-20-year-family-reserve|-|-|2599.99|-|-|-|-|-|||||US shops
+pappy-van-winkle-23-year-family-reserve|-|-|3799.99|-|-|-|-|-|||||US shops
+weller-full-proof-bourbon|-|-|119.99|-|-|-|-|-|||||US shops 99.99 to 129.99
+wild-turkey-rare-breed|-|-|54.99|-|-|-|-|-|||||US shops
+william-larue-weller-barrel-proof|-|0|1549.99|-|-|-|-|-|||||US shops
+woodford-reserve-double-oaked|-|45.2|-|-|-|-|-|-|||||US listings
+bookers-bourbon|-|0|-|-|-|-|-|-|||||strength changes by batch
+bookers-annual-batch-2026-01|-|0|-|-|-|-|-|-|||||strength printed on label
+wilderness-trail-bourbon|-|50|-|-|-|-|-|-|||||US listings
+ancient-age-bourbon|-|40|11.99|-|-|-|-|-|||||US 11.95
+very-old-barton-bourbon|-|40|12.99|-|-|-|-|-|||||US 12.99, label 80 proof
+rabbit-hole-dareringer|-|46.5|-|-|-|-|-|-|||||US listings
+wyoming-whiskey-small-batch|-|44|-|-|-|-|-|-|||||US listings
+barrell-bourbon|-|0|84.99|-|-|-|-|-|||||US shops
+stellum-bourbon|-|57.49|-|-|-|-|-|-|||||US listings
+bardstown-bourbon-co-origin-series|-|48|-|-|-|-|-|-|||||US listings
+nulu-bourbon|-|0|-|-|-|-|-|-|||||strength changes by barrel
+blade-and-bow-bourbon|-|45.5|49.99|-|-|-|-|-|||||US shops 49.95 to 54
+frey-ranch-bourbon|-|-|49.99|-|-|-|-|-|||||US shops 44.95 to 51.50
+penelope-bourbon-toasted-series|-|50|-|-|-|-|-|-|||||US listings
+bib-and-tucker-6-year|-|46|-|-|-|-|-|-|||||US listings
+wathens-single-barrel|-|47|-|-|-|-|-|-|||||US listings
+horse-soldier-bourbon|-|43.5|-|-|-|-|-|-|||||US listings
+george-remus-bourbon|-|47|39.99|-|-|-|-|-|||||US shops 39.99 to 41.99
+kentucky-owl-batch-8|-|60.5|-|-|-|-|-|-|||||reviews
+rabbit-hole-founders-collection-nevallier-16-year|-|-|4199.99|-|-|-|-|-|||||US shop
+jeffersons-presidential-select-17-year|-|47|-|-|-|-|-|-|||||Wooden Cork
+rock-hill-farms-bourbon|-|50|249.99|-|-|-|-|-|||||Wooden Cork
+old-carter-whiskey|-|0|-|-|-|-|-|-|||||strength changes by batch
+very-olde-st-nick-15-year-ancient-cask|-|0|-|-|-|-|-|-|||||strength changes by barrel
+old-rip-van-winkle-10-year|-|53.5|799.99|-|-|-|-|-|||||US shops 749.99 to 799.99
+michters-bombergers-declaration|-|54|-|-|-|-|-|-|||||US listings
+boone-county-1833-12-year-single-barrel-bourbon|-|0|-|-|-|-|-|-|||||strength changes by barrel
+high-west-double-rye|-|46|-|-|-|-|-|-|||||US listings
+james-e-pepper-rye-whiskey|-|50|-|-|-|-|-|-|||||US listings
+pikesville-rye-whiskey|-|55|-|-|-|-|-|-|||||US listings
+sagamore-spirit-straight-rye|-|41.5|-|-|-|-|-|-|||||US listings
+rabbit-hole-boxergrail|-|47.5|-|-|-|-|-|-|||||US listings
+catoctin-creek-roundstone-rye|-|40|-|-|-|-|-|-|||||US listings
+old-forester-rye|-|50|-|-|-|-|-|-|||||US listings
+old-carter-straight-rye|-|0|-|-|-|-|-|-|||||strength changes by batch
+thomas-h-handy-sazerac-rye|-|0|-|-|-|-|-|-|||||strength changes each year
+chicken-cock-cotton-club-20-year-rye|-|50|-|-|-|-|-|-|||||US listings
+chicken-cock-cotton-club-20-year-old-canadian-rye-whiskey|-|50|-|-|-|-|-|-|||||US listings
+sazerac-18-year-rye|-|45|1599.99|-|-|-|-|-|||||US shops
+whistlepig-15-year-vermont-estate-oak|-|-|189.99|-|-|-|-|-|||||US shops 179.99 to 199.95
+whistlepig-18-year-double-malt-rye|-|-|349.99|-|-|-|-|-|||||US shops
+whistlepig-the-boss-hog-ix|-|-|1099.99|-|-|-|-|-|||||US shops
+whistlepig-the-boss-hog-magellans-atlantic|-|-|1249.99|-|-|-|-|-|||||US shops
+camus-xo-borderies|-|-|299.99|-|-|-|-|-|||||US shops
+courvoisier-xo|-|-|289.99|-|-|-|-|-|||||US shops
+courvoisier-l-essence|-|-|2999.99|-|-|-|-|-|||||US shops
+croizet-vsop|-|-|79.99|-|-|-|-|-|||||US shops
+bache-gabrielsen-vsop-pure-and-rustic|-|-|43.99|-|-|-|-|-|||||US shops
+d-usse-vsop-cognac|-|-|39.99|-|-|-|-|-|||||US shops
+d-usse-xo-cognac|-|-|199.99|-|-|-|-|-|||||CW Spirits 199.99
+delamain-pale-dry-xo|-|-|230.99|-|-|-|-|-|||||Wooden Cork
+frapin-chateau-fontpinot-xo|-|-|169.99|-|-|-|-|-|||||Sip Whiskey
+hennessy-paradis|-|-|1499.99|-|-|-|-|-|||||US shops 1,499.99 to 1,799.99
+martell-cordon-bleu|-|-|199.99|-|-|-|-|-|||||US 199.95
+martell-l-or-de-jean-martell|-|-|4499.99|-|-|-|-|-|||||US shops
+pierre-ferrand-10-generations|-|-|65.99|-|-|-|-|-|||||Wooden Cork 65.99
+remy-martin-1738-accord-royal|-|-|54.99|-|-|-|-|-|||||US shops
+remy-martin-tercet|-|-|109.99|-|-|-|-|-|||||US shops
+busnel-vsop-calvados|-|-|54.99|-|-|-|-|-|||||US shops
+chateau-de-laubade-vsop-armagnac|-|-|64.99|-|-|-|-|-|||||US shops
+clear-creek-apple-brandy|-|-|34.99|-|-|-|-|-|||||US 34.95
+cardenal-mendoza-brandy|-|-|69.99|-|-|-|-|-|||||US shops
+delord-25-year-armagnac|-|-|99.99|-|-|-|-|-|||||US shops 95.99 to 99.99
+darroze-bas-armagnac|-|43|-|30yr|-|-|-|-|||||label, listing
+ej-vsop-brandy|-|-|14.99|-|-|-|-|-|||||US 14.95
+nonino-grappa-monovitigno|-|-|83.99|-|-|-|-|-|||||US shops
+torres-10-year-brandy|-|40|-|-|-|-|-|-|||||US listings
+torres-20-year-brandy|-|-|69.99|-|-|-|-|-|||||US shops 69.99 to 74.99
+korbel-brandy|-|-|14.99|-|-|-|-|-|||||US shops 13.99 to 15.95
+st-george-spirits-pear-brandy|-|-|52.99|-|-|-|-|-|||||US shops 48.50 to 55.99
+alberta-premium-cask-strength-rye|-|0|74.99|-|-|-|-|-|||||US shops 69.99 to 79.99
+canadian-club-100-rye-aged-8-year|-|-|22.99|-|-|-|-|-|||||US shops 19.99 to 26.99
+canadian-club-classic-12-year-limited-edition|-|-|24.99|-|-|-|-|-|||||US shops 21.99 to 26.95
+canadian-club-40-year|-|45|-|-|-|-|-|-|||||listings
+canadian-club-chronicles-issue-no5|-|50|359.99|45yr|-|-|-|-|||||US shops 348.99 to 369.99
+collingwood-21-year-rare-limited|-|-|149.99|21yr|-|-|-|-|||||US listings 70 to 200
+crown-royal-18-year-extra-rare|-|-|199.99|-|-|-|-|-|||||US shops 189.99 to 219.99
+crown-royal-noble-collection-winter-wheat|-|45|89.99|-|-|-|-|-|||||US shops 65 to 103
+crown-royal-noble-collection-cornerstone-blend|-|40.3|-|-|-|-|-|-|||||listings
+crown-royal-xo|-|-|54.99|-|-|-|-|-|||||US shops
+gimli-distillery-crown-royal-cask-series-no16|-|-|1299.99|-|-|-|-|-|||||US listings 999.99 to 1,699.97
+forty-creek-confederation-oak-reserve|-|-|68.99|-|-|-|-|-|||||US shops
+forty-creek-double-barrel-reserve|-|-|58.99|-|-|-|-|-|||||US shops
+forty-creek-rye-whisky-masters-cut|-|48.5|59.99|-|-|-|-|-|||||converted from CAD
+forty-creek-heart-of-gold|-|43|-|-|-|-|-|-|||||listings
+glenora-glen-breton-rare-25-year|-|-|3999.99|-|-|-|-|-|||||CaskCartel
+jp-wisers-35-year|-|50|2999.99|-|-|-|-|-|||||CaskCartel
+pike-creek-21-year-double-barrel|-|45|89.99|-|-|-|-|-|||||US shops 79.99 to 99.99
+whistlepig-farmstock-rye-crop-no003|-|43|74.99|-|-|-|-|-|||||US shops 71.99 to 76.99
+shelter-point-single-malt-10-year-cask-strength|-|57.8|109.99|-|-|-|-|-|||||converted from CAD 150
+lot-no-40-canadian-whisky|-|43|39.99|-|-|-|-|-|||||US shops 34.99 to 40.99
+pendleton-canadian-whisky|-|-|27.99|-|-|-|-|-|||||US shops 24.95 to 29.99
+seagrams-vo-canadian-whisky|-|-|19.99|-|-|-|-|-|||||US shops
+mastersons-10-year-straight-rye|-|45|-|-|-|-|-|-|||||listings
+rare-hare-lucky-bastard-30-year-canadian-whiskey|-|44.5|-|-|-|-|-|-|||||listings
+barrell-craft-spirits-seagrass-gold-label-20-year-old-canadian-rye|-|64.05|-|-|-|-|-|-|||||listings
+orphan-barrel-entrapment-25-year-old-canadian-whisky|-|41|-|-|-|-|-|-|||||listings
+hakushu-12-year|-|-|189.99|-|-|-|-|-|||||US shops 155.99 to 199.99
+hakushu-18-year|-|-|799.99|-|-|-|-|-|||||US shops 799.99
+hibiki-21-year|-|-|899.99|-|-|-|-|-|||||US shops
+hibiki-30-year|-|-|6499.99|-|-|-|-|-|||||US shops 5,999.99 to 6,499.99
+hibiki-harmony|-|-|99.99|-|-|-|-|-|||||US shops
+yamazaki-12-year|-|-|199.99|-|-|-|-|-|||||US shops
+yamazaki-18-year|-|-|749.99|-|-|-|-|-|||||US shops
+yamazaki-25-year|-|-|5999.99|-|-|-|-|-|||||US shops
+kurayoshi-whisky|-|43|-|-|-|-|-|-|||||label
+iwai-tradition-whisky|-|-|54.99|-|-|-|-|-|||||US shops
+kaiyo-mizunara-oak|-|43|-|-|-|-|-|-|||||US listings
+nikka-taketsuru-pure-malt|-|43|-|-|-|-|-|-|||||US listings
+tenjaku-pure-malt|-|43|-|-|-|-|-|-|||||US listings
+kamiki-original|-|48|-|-|-|-|-|-|||||US listings
+hatozaki-small-batch|-|46|-|-|-|-|-|-|||||US listings
+sekk-sato-shiki-single-grain|-|43|-|-|-|-|-|-|||||label
+tullamore-dew-irish-whiskey|-|-|26.99|-|-|-|-|-|||||US 26.95
+roe-and-co-irish-whiskey|-|45|34.99|-|-|-|-|-|||||US shops 32.99 to 37.99
+egans-vintage-grain|-|46|29.99|-|-|-|-|-|||||Sip Whiskey
+dingle-single-malt|-|46.3|64.99|-|-|-|-|-|||||US shops 59.99 to 69.99
+glendalough-double-barrel|-|42|40.99|-|-|-|-|-|||||US shops
+kinahans-10-year|-|46|-|-|-|-|-|-|||||listings
+the-busker-single-malt|-|44.3|35.99|-|-|-|-|-|||||Wooden Cork 35.97
+redbreast-27-year-cask-strength|-|-|699.99|-|-|-|-|-|||||US 669.95 to 750.99

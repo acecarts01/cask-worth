@@ -1,0 +1,64 @@
+# id|name|abv (0 = varies)|price|age|sub|distillery|region|tags|nose|palate|finish|about|source
+# Second pass, 25 Dec 2026: luxury bottles, weak price evidence, and gift sets that cost less than the bottles inside them.
+# Rates used for "converted": GBP 1.33, EUR 1.17, CAD 0.72, HKD 0.128.
+courvoisier-xo|-|-|179.99|-|-|-|-|-|||||Wooden Cork 179.99, Sip Whiskey 199.99 (289.99 was the XO Royal)
+collingwood-21-year-rare-limited|-|40|475.99|21yr|-|-|-|-|||||Caskers 475.99, CaskCartel 719.99
+jp-wisers-18-year-dissertation|-|46.1|199.99|-|-|-|-|-|||||CaskCartel 199.99, launch price 64.95 CAD
+lheraud-cognac|-|46|606.99|-|-|-|-|-|||||Cognac Expert 607
+normandin-mercier-cognac|-|-|179.99|-|-|-|-|-|||||The Barrel Tap 179.99, Wooden Cork 185.99
+darroze-bas-armagnac|-|43|129.99|30yr|-|-|-|-|||||Wine Library 129.99
+roger-groult-calvados|Roger Groult Vénérable Calvados|41|92.99|18yr|Calvados Pays d'Auge|Roger Groult|Normandy, France|-||||Roger Groult Vénérable is a Calvados Pays d'Auge from a family farm distillery in Normandy. It blends apple brandies aged for at least 18 years and is bottled at 41% ABV.|converted, SAQ 128.75 CAD
+marquis-de-montesquiou-armagnac|Marquis de Montesquiou Extra Armagnac|40|95.99|NAS|Armagnac Extra|Marquis de Montesquiou|Gascony, France|-||||Marquis de Montesquiou Extra is an armagnac from Gascony, the oldest brandy region in France. Extra is one of the older age grades the house bottles.|Wooden Cork 95.99, The Barrel Tap 99.99
+old-fitzgerald-19-year-bottled-in-bond|-|50|949.99|19yr|-|-|-|-|||||Wooden Cork 949.99
+okanagan-spirits-laird-of-fintry|-|42|-|-|-|-|-|-|||||distillery, 42%
+nagahama-tokyo-2020-whisky|Nagahama Tokyo 2020 Whisky|0|529.99|NAS|Japanese Blended Whisky|Nagahama Distillery|Japan|-||||Nagahama Tokyo 2020 is a limited Japanese whisky released to mark the Tokyo Olympics. It blends malt and grain whiskies and comes from a small distillery in Shiga Prefecture.|dekanta listing, about 530
+balvenie-30-year|-|-|3999.99|30yr|-|-|-|-|||||CaskCartel 3,999.99
+forty-creek-heart-of-gold|-|43|69.99|-|-|-|-|-|||||launch price 69.95 CAD, no current shop price found
+courvoisier-succession-js|-|42|3599.99|-|-|-|-|-|||||Luxify 3,635; Cognatheque 3,500 EUR
+karuizawa-1984-single-cask|-|0|13299.99|-|-|-|-|-|||||CaskCartel 13,299.99 and up
+ae-dor-vsop-fine-champagne|-|40|42.99|-|-|-|-|-|||||Caskers 42.99
+larsen-vsop|-|40|57.99|-|-|-|-|-|||||Cognac Expert 58
+prunier-vsop-grande-champagne|-|40|102.99|-|-|-|-|-|||||Caskers 102.99, Bassins 56.99
+renault-vsop-carte-noire|-|40|63.99|-|-|-|-|-|||||Nordic Expat Shop 63.80
+knappogue-castle-1951-vintage|Knappogue Castle 1951 36 Year|40|2099.99|36yr|Irish Pure Pot Still|B. Daly Distillery|Tullamore, Ireland|-||||Knappogue Castle 1951 is a pure pot still Irish whiskey distilled at the B. Daly distillery in Tullamore, which closed a few years later. It aged for 36 years in sherry casks and was bottled in 1987.|converted, Celtic Whiskey Shop 1,800 EUR
+glenlivet-50-year|-|0|24999.99|50yr|-|-|-|-|||||launch price 25,000 for the Winchester Collection vintages
+benriach-50-year|-|44.5|30999.99|50yr|-|-|-|-|||||launch price 25,000 GBP, about 31,000
+highland-park-50-year|-|44.8|-|50yr|-|-|-|-|||||just-drinks, 44.8% for the first release
+glenfiddich-1937-rare-collection|-|44|105000|64yr|-|-|-|-|||||auction, hammer 102,496 in 2019
+glenfiddich-40-year|-|44.6|4999.99|40yr|-|-|-|-|||||Wooden Cork 4,999.99
+macallan-1926-fine-rare-60-year|-|42.6|2800000|60yr|-|-|-|-|||||auction, 2,807,975 on 9 October 2026
+macallan-the-reach-81-year|-|41.6|125000|81yr|-|-|-|-|||||launch price 125,000
+yamazaki-55-year-2021-release|-|46|300000|55yr|-|-|-|-|||||Christie's estimate 240,000 to 350,000 in June 2026
+yamazaki-50-year|-|0|225000|50yr|-|-|-|-|||||converted, Sotheby's estimate 150,000 to 200,000 GBP in November 2025
+yamazaki-35-year|-|43|53000|35yr|-|-|-|-|||||auction, 53,289 in June 2024
+hibiki-35-year|-|47|21999.99|35yr|-|-|-|-|||||Sotheby's estimate 18,000 to 26,000
+karuizawa-1960-single-cask|-|51.8|435000|52yr|-|-|-|-|||||auction, 435,273 in March 2020; 638,007 since
+karuizawa-1967-single-cask|-|58.4|27299.99|42yr|-|-|-|-|||||converted, auction 23,364 EUR in July 2022
+midleton-very-rare-silent-distillery-chapter-four|-|53.9|50000|48yr|-|-|-|-|||||US launch price 50,000
+midleton-silent-distillery-chapter-one|-|51.2|35000|45yr|-|-|-|-|||||launch price 35,000
+camus-cuvee-5150-grande-champagne|-|40|13500|-|-|-|-|-|||||launch price 13,500
+hennessy-ellipse|-|43.5|14499.99|-|-|-|-|-|||||Wine-Searcher average 14,512
+remy-martin-louis-xiii-black-pearl|-|40|19999.99|-|-|-|-|-|||||converted, auction high 15,000 GBP in 2019
+remy-martin-louis-xiii-rare-cask|-|43.8|13999.99|-|-|-|-|-|||||converted, auction 11,918 EUR
+springbank-50-year|-|40.5|15999.99|50yr|-|-|-|-|||||converted, Mark Littler 12,000 GBP for the Millennium bottling
+brora-40-year-annual-release|Brora 1982 40 Year Old & Rare|47.4|7299.99|40yr|Highland Single Malt|Brora Distillery|Highland, Scotland|-||||This Brora was distilled in 1982, the year before the distillery first closed, and aged for 40 years. Hunter Laing bottled it for its Old & Rare range at 47.4% ABV.|converted, The Whisky Exchange 5,500 GBP
+chivas-regal-icon|-|43|3299.99|-|-|-|-|-|||||Tipxy 3,336.99, ForWhiskeyLovers 2,976.99
+remy-martin-300-years-anniversary|-|40|2499.99|-|-|-|-|-|||||Total Wine 2,499.99
+nikka-single-malt-yoichi-20-year|-|52|5999.99|20yr|-|-|-|-|||||CaskCartel 5,999.99
+george-t-stagg-2007-vintage-release|-|-|2999.99|-|-|-|-|-|||||Sip Whiskey 2,999.99 for the 2006 release
+ah-hirsch-reserve-bourbon|A.H. Hirsch Reserve 16 Year|45.8|7078|16yr|Allocated Bourbon|Michter's Distillery|Pennsylvania, USA|-||||A.H. Hirsch Reserve is a 16-year-old bourbon distilled in 1974 at the old Michter's distillery in Schaefferstown, Pennsylvania. The distillery later closed, so no more can be made.|shop research; Sotheby's estimates 2,400 to 7,000
+balvenie-50-year|-|0|-|50yr|-|-|-|-|||||strength differs by release
+the-buffalo-trace-antique-collection|-|-|7749.99|-|-|-|-|-|||||sum of the five bottles
+the-pappy-van-winkle-experience|-|-|8999.99|-|-|-|-|-|||||sum of the four bottles
+the-rare-japanese-masters-set|-|-|8449.99|-|-|-|-|-|||||sum of the four bottles
+the-japanese-century-collection|-|-|32799.99|-|-|-|-|-|||||sum of the bottles; Hakushu 25 at Wooden Cork 6,999
+the-macallan-sherry-cask-journey|-|-|3019.99|-|-|-|-|-|||||sum of the four bottles
+the-macallan-pinnacle-collection|-|-|28999.99|-|-|-|-|-|||||sum of the three bottles
+the-legendary-islay-vault|-|-|14089.99|-|-|-|-|-|||||sum of the bottles
+macallan-discovery-set|-|-|369.99|-|-|-|-|-|||||sum of the three bottles
+the-collectors-ultimate-cellar|The Collector's Ultimate Cellar|0|370999.99|-|-|-|-|-||||Four bottles aged 35 years or more in one vault: Macallan 50 Year Red Collection, Yamazaki 50 Year, Glenfiddich 50 Year and Hibiki 35 Year.|sum of the four bottles
+the-worlds-finest-whisky-box|The World's Finest Whisky Box|0|83299.99|-|-|-|-|-||||Macallan 40 Year Red Collection, Yamazaki 35 Year, Pappy Van Winkle 23 Year and Glenfiddich 40 Year in one presentation case.|sum of the four bottles
+glenfiddich-50-year|-|0|68999.99|50yr|-|-|-|-|||||CaskCartel 68,999.99 for the 2009 release shown; newer releases 42,999 to 55,419
+hine-triomphe-grande-champagne|-|-|1499.99|-|-|-|-|-|||||CaskCartel 1,499.99
+martell-cordon-bleu-extra|-|-|799.99|-|-|-|-|-|||||CaskCartel 799.99
+camus-extra-elegance|-|-|1019.99|-|-|-|-|-|||||CaskCartel 1,019.99

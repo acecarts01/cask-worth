@@ -19,14 +19,14 @@
 <link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/playfair-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/style.css?v=20261118a">
-<link rel="stylesheet" href="/assets/css/promo.css?v=20261118a">
+<link rel="stylesheet" href="/assets/css/style.css?v=20261225a">
+<link rel="stylesheet" href="/assets/css/promo.css?v=20261225a">
 <style id="logo-critical">
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0}
 .logo-icon{width:44px;height:44px;background:linear-gradient(150deg,#2a1a06,#0d0a04);border:1.5px solid #c9941a;border-radius:11px;display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 0 14px rgba(201,148,26,.3)}
 .logo-icon svg{width:22px;height:22px}
 .logo-text b{display:block;font-size:19px;font-weight:700;color:#1c1c1e;line-height:1}
-.logo-text small{display:block;font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:#c9941a;font-weight:600}
+.logo-text small{display:block;font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:#855c00;font-weight:600}
 </style>
 <style id="checkout-css">
 /* === RESET === */
@@ -37,10 +37,10 @@
 /* === BREADCRUMB === */
 .co-steps{max-width:1140px;margin:0 auto;padding:16px 20px 0;display:flex;align-items:center;gap:8px;font-size:12px;color:#6b6b6b}
 .co-step{display:flex;align-items:center;gap:5px}
-.co-step.done{color:#16a34a}.co-step.active{color:#c9941a;font-weight:600}
+.co-step.done{color:#15803d}.co-step.active{color:#855c00;font-weight:600}
 .co-snum{width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700}
-.co-step.done .co-snum{background:#16a34a;color:#fff}
-.co-step.active .co-snum{background:#c9941a;color:#fff}
+.co-step.done .co-snum{background:#15803d;color:#fff}
+.co-step.active .co-snum{background:#855c00;color:#fff}
 .co-step.pending .co-snum{background:#f0ebe3;color:#6b6b6b}
 .co-sep{color:#ccc;font-size:12px}
 /* === CARDS === */
@@ -57,7 +57,7 @@
 .fg input:focus,.fg select:focus,.fg textarea:focus{border-color:#c9941a;box-shadow:0 0 0 3px rgba(201,148,26,.1)}
 .fg input.err,.fg select.err{border-color:#ef4444;box-shadow:0 0 0 3px rgba(239,68,68,.08)}
 .fg textarea{resize:vertical;min-height:78px;line-height:1.5}
-.fg .hint{font-size:11px;color:#9b9b9b;margin-top:2px}
+.fg .hint{font-size:11px;color:#6b6b6b;margin-top:2px}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .row3{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px}
 @media(max-width:500px){.row2,.row3{grid-template-columns:1fr}}
@@ -70,7 +70,7 @@
 .pay-ico{width:36px;height:36px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:16px;background:#f5f0e8;flex-shrink:0}
 .pay-name{font-size:13px;font-weight:600;color:#1c1c1e}
 .pay-desc{font-size:11px;color:#6b6b6b;margin-top:1px}
-.pay-off{position:absolute;top:6px;right:6px;background:#c9941a;color:#fff;font-size:9px;font-weight:700;padding:2px 6px;border-radius:12px;letter-spacing:.05em}
+.pay-off{position:absolute;top:6px;right:6px;background:#8f6400;color:#fff;font-size:9px;font-weight:700;padding:2px 6px;border-radius:12px;letter-spacing:.05em}
 .pay-radio{width:16px;height:16px;border-radius:50%;border:2px solid #ddd;display:flex;align-items:center;justify-content:center;margin-left:auto;flex-shrink:0;transition:all .18s;font-size:9px;color:transparent}
 .pay-opt.active .pay-radio{background:#c9941a;border-color:#c9941a;color:#fff}
 /* === CRYPTO PANEL === */
@@ -79,7 +79,7 @@
 .crypto-discount{display:inline-flex;align-items:center;gap:5px;background:rgba(34,197,94,.15);border:1px solid rgba(34,197,94,.3);color:#4ade80;padding:4px 10px;border-radius:20px;font-size:11px;font-weight:600;margin-bottom:12px}
 .coin-tabs{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:12px}
 .coin-tab{padding:4px 10px;border-radius:16px;border:1px solid rgba(201,148,26,.4);background:rgba(201,148,26,.08);color:#f0c020;font-size:10px;font-weight:600;cursor:pointer;transition:all .15s}
-.coin-tab.on,.coin-tab:hover{background:#c9941a;color:#fff;border-color:#c9941a}
+.coin-tab.on,.coin-tab:hover{background:#8f6400;color:#fff;border-color:#c9941a}
 .wallet-wrap{background:rgba(255,255,255,.07);border-radius:9px;padding:12px;margin-bottom:10px}
 .wallet-tag{font-size:9px;color:#c9941a;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}
 .wallet-val{font-size:11px;font-family:'Courier New',monospace;color:#fff;word-break:break-all;line-height:1.5}
@@ -89,12 +89,12 @@
 /* === CHECKBOXES === */
 .chk-row{display:flex;align-items:flex-start;gap:9px;padding:7px 0;font-size:12px;color:#6b6b6b;line-height:1.5}
 .chk-row input{width:16px;height:16px;flex-shrink:0;accent-color:#c9941a;cursor:pointer;margin-top:1px}
-.chk-row a{color:#c9941a;text-decoration:none}
+.chk-row a{color:#855c00;text-decoration:none}
 /* === ORDER SUMMARY (right col) === */
 .co-right{display:flex;flex-direction:column;gap:14px}
 .sum-card{background:#fff;border:1px solid #e8e0d4;border-radius:14px;box-shadow:0 4px 20px rgba(0,0,0,.06)}
 .sum-head{background:linear-gradient(135deg,#2a1a06,#1a0d03);padding:15px 20px;display:flex;align-items:center;gap:10px}
-.sum-head h3{font-family:Georgia,serif;font-size:15px;color:#f0c020;font-weight:600;margin:0}
+.sum-head h2{font-family:Georgia,serif;font-size:15px;color:#f0c020;font-weight:600;margin:0}
 .sum-count{margin-left:auto;background:rgba(201,148,26,.22);color:#f0c020;font-size:10px;font-weight:700;padding:2px 8px;border-radius:12px}
 /* === ITEMS === */
 .sum-items{padding:0}
@@ -117,7 +117,7 @@
 .sum-empty{padding:28px 16px;text-align:center}
 .sum-empty-ico{font-size:32px;opacity:.4;margin-bottom:8px}
 .sum-empty-txt{font-size:13px;color:#6b6b6b;margin-bottom:10px}
-.shop-link{display:inline-block;padding:8px 16px;background:#c9941a;color:#fff;border-radius:8px;text-decoration:none;font-size:12px;font-weight:600}
+.shop-link{display:inline-block;padding:8px 16px;background:#8f6400;color:#fff;border-radius:8px;text-decoration:none;font-size:12px;font-weight:600}
 /* === PROGRESS BAR === */
 .min-bar{padding:10px 18px 8px;background:#faf8f5;border-top:1px solid #ede6da}
 .min-labels{display:flex;justify-content:space-between;font-size:10px;margin-bottom:4px}
@@ -133,7 +133,7 @@
 .sum-coupon{display:flex;gap:6px;padding:9px 18px;border-top:1px solid #ede6da}
 .sum-coupon input{flex:1;padding:8px 10px;border:1.5px solid #e0d8cc;border-radius:7px;font-size:12px;font-family:inherit;outline:none;transition:border-color .2s}
 .sum-coupon input:focus{border-color:#c9941a}
-.sum-coupon button{padding:8px 12px;border-radius:7px;background:#c9941a;color:#fff;border:none;font-size:11px;font-weight:600;cursor:pointer;white-space:nowrap}
+.sum-coupon button{padding:8px 12px;border-radius:7px;background:#8f6400;color:#fff;border:none;font-size:11px;font-weight:600;cursor:pointer;white-space:nowrap}
 /* === TRUST === */
 .sum-trust{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;padding:8px 18px;border-top:1px solid #ede6da}
 .sum-trust span{font-size:10px;color:#6b6b6b}
@@ -170,9 +170,10 @@
 /* === SEO HIDE === */
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 </style>
-<link rel="prefetch" href="/assets/js/catalog.js?v=20261119a" as="script">
+<link rel="prefetch" href="/assets/js/catalog.js?v=20261224a" as="script">
 </head>
 <body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
 <div id="announce-bar">
   <div class="announce-track">
     <span class="announce-item"><span class="ann-dot"></span>Same-Day Delivery to 33 US States</span>
@@ -187,10 +188,10 @@
     <span class="announce-item"><span class="ann-dot"></span>Same-Day to 7 Canadian Provinces</span>
   </div>
 </div>
-<a id="promo-strip" href="/whiskey-sale/" aria-label="Christmas and New Year sale: 15% off every bottle until 20 February"><span class="ps-in"><span class="ps-flake" aria-hidden="true">❄</span><b>Christmas &amp; New Year Sale</b><span class="ps-pct">15% OFF</span><span>every bottle · ends 20 Feb</span><span class="ps-count" aria-hidden="true">Limited time</span><span class="ps-cta">Shop the sale →</span></span></a>
+<a id="promo-strip" href="/whiskey-sale/"><span class="ps-in"><span class="ps-flake" aria-hidden="true">❄</span><b>Christmas &amp; New Year Sale</b><span class="ps-pct">15% OFF</span><span>every bottle · ends 20 Feb</span><span class="ps-count" aria-hidden="true">Limited time</span><span class="ps-cta">Shop the sale →</span></span></a>
 <header id="site-header" role="banner">
   <div class="header-inner">
-    <a href="/" class="logo">
+    <a href="/" class="logo" aria-label="Caskworth Premium Whisky, home">
       <div class="logo-icon">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 48" width="26" height="26" aria-hidden="true">
           <defs>
@@ -210,7 +211,7 @@
           <path d="M20 27 C15 33 13 38 13 42 C13 46 16 48 20 48 C24 48 27 46 27 42 C27 38 25 33 20 27Z" fill="url(#cg)"/>
         </svg>
       </div>
-      <div class="logo-text"><b>Caskworth</b><small>Premium Whisky</small></div>
+      <div class="logo-text"><b>Caskworth</b> <small>Premium Whisky</small></div>
     </a>
     <nav class="site-nav" aria-label="Main navigation">
       <a href="/" class="nav-link">Home</a>
@@ -225,6 +226,7 @@
             <a href="/shop/irish/">Irish</a>
             <a href="/shop/rye/">Rye</a>
             <a href="/shop/canadian/">Canadian</a>
+            <a href="/shop/world/">World</a>
             <a href="/shop/allocated/">Rare &amp; Allocated</a>
           </div>
           <div class="ndm-col">
@@ -235,7 +237,7 @@
             <a href="/shop/brands/">Shop by Brand</a>
             <div class="ndm-divider"></div>
             <div class="ndm-head" style="margin-top:4px;">Ultra Rare</div>
-            <a href="/shop/allocated/" style="color:var(--gold-a11y);font-weight:600;">$65K – $980K</a>
+            <a href="/shop/allocated/" style="color:var(--gold-a11y);font-weight:600;">$65K – $2.8M</a>
             <a href="/shop/" style="color:var(--gold-a11y);font-weight:700;margin-top:6px;display:block;">Browse All &rarr;</a>
           </div>
         </div>
@@ -293,6 +295,7 @@
 </nav>
 
 <main role="main" id="main-content">
+<h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;">Checkout</h1>
 <div class="co-wrap">
 
 <!-- LEFT COL: BILLING FORM -->
@@ -302,30 +305,30 @@
   <div class="co-card">
     <div class="co-card-hd"><span class="cico">&#128100;</span> Contact &amp; Delivery Details</div>
     <div class="row2">
-      <div class="fg"><label>First Name <span class="req">*</span></label><input type="text" id="f-fn" placeholder="First name" autocomplete="given-name"></div>
-      <div class="fg"><label>Last Name <span class="req">*</span></label><input type="text" id="f-ln" placeholder="Last name" autocomplete="family-name"></div>
+      <div class="fg"><label for="f-fn">First Name <span class="req">*</span></label><input type="text" id="f-fn" placeholder="First name" autocomplete="given-name"></div>
+      <div class="fg"><label for="f-ln">Last Name <span class="req">*</span></label><input type="text" id="f-ln" placeholder="Last name" autocomplete="family-name"></div>
     </div>
     <div class="fg">
-      <label>Email Address <span class="req">*</span></label>
+      <label for="f-email">Email Address <span class="req">*</span></label>
       <input type="email" id="f-email" placeholder="your@email.com" autocomplete="email">
       <span class="hint">&#128231; Order confirmation sent here automatically</span>
     </div>
     <div class="fg">
-      <label>Phone / WhatsApp <span class="req">*</span></label>
+      <label for="f-phone">Phone / WhatsApp <span class="req">*</span></label>
       <input type="tel" id="f-phone" placeholder="+1 (555) 000-0000" autocomplete="tel">
       <span class="hint">&#128241; Used for delivery coordination</span>
     </div>
     <div class="fg">
-      <label>Delivery Address <span class="req">*</span></label>
+      <label for="f-addr">Delivery Address <span class="req">*</span></label>
       <input type="text" id="f-addr" placeholder="Street address, Apt / Suite" autocomplete="street-address">
     </div>
     <div class="row3">
-      <div class="fg"><label>City <span class="req">*</span></label><input type="text" id="f-city" placeholder="City" autocomplete="address-level2"></div>
-      <div class="fg"><label>State / Province</label><input type="text" id="f-state" placeholder="State" autocomplete="address-level1"></div>
-      <div class="fg"><label>ZIP / Postal</label><input type="text" id="f-zip" placeholder="ZIP" autocomplete="postal-code"></div>
+      <div class="fg"><label for="f-city">City <span class="req">*</span></label><input type="text" id="f-city" placeholder="City" autocomplete="address-level2"></div>
+      <div class="fg"><label for="f-state">State / Province</label><input type="text" id="f-state" placeholder="State" autocomplete="address-level1"></div>
+      <div class="fg"><label for="f-zip">ZIP / Postal</label><input type="text" id="f-zip" placeholder="ZIP" autocomplete="postal-code"></div>
     </div>
     <div class="fg">
-      <label>Country</label>
+      <label for="f-country">Country</label>
       <select id="f-country" autocomplete="country-name">
         <option value="US" selected>United States</option>
         <option value="CA">Canada</option>
@@ -339,7 +342,7 @@
       </select>
     </div>
     <div class="fg">
-      <label>Order Notes <span style="font-weight:400;color:#6b6b6b">(optional)</span></label>
+      <label for="f-notes">Order Notes <span style="font-weight:400;color:#6b6b6b">(optional)</span></label>
       <textarea id="f-notes" placeholder="Delivery instructions, gift message, or any special requests..." rows="3"></textarea>
     </div>
   </div>
@@ -421,7 +424,7 @@
 
     <div class="sum-head">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c9941a" stroke-width="2.5" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 001.99 1.61h9.72a2 2 0 001.99-1.74L23 6H6"/></svg>
-      <h3>Your Order</h3>
+      <h2 class="sum-title">Your Order</h2>
       <span class="sum-count" id="sum-count">0 items</span>
     </div>
 
@@ -498,7 +501,7 @@
 
         <!-- Brand -->
         <div class="footer-col footer-brand">
-          <a href="/" class="logo" aria-label="Caskworth Premium Whisky — Home">
+          <a href="/" class="logo" aria-label="Caskworth Premium Whisky, home">
             <div class="logo-icon">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 48" width="22" height="22" aria-hidden="true">
                 <defs><linearGradient id="fcg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fff6c0"/><stop offset="40%" stop-color="#f0c020"/><stop offset="100%" stop-color="#8a5000"/></linearGradient></defs>
@@ -510,12 +513,12 @@
                 <path d="M20 27 C15 33 13 38 13 42 C13 46 16 48 20 48 C24 48 27 46 27 42 C27 38 25 33 20 27Z" fill="url(#fcg)"/>
               </svg>
             </div>
-            <div class="logo-text"><b>Caskworth</b><small>Premium Whisky</small></div>
+            <div class="logo-text"><b>Caskworth</b> <small>Premium Whisky</small></div>
           </a>
           <p class="footer-tagline">Buy premium whisky online with same-day delivery to 33 US states and 7 Canadian provinces.</p>
           <div class="footer-contact">
-            <a href="https://wa.me/14482348667" rel="noopener" aria-label="WhatsApp us">&#x1F4F1; WhatsApp: +1 (448) 234-8667</a>
-            <a href="mailto:&#105;&#110;&#102;&#111;&#64;&#99;&#97;&#115;&#107;&#119;&#111;&#114;&#116;&#104;&#46;&#99;&#111;&#109;" aria-label="Email us">&#x2709; &#105;&#110;&#102;&#111;&#64;&#99;&#97;&#115;&#107;&#119;&#111;&#114;&#116;&#104;&#46;&#99;&#111;&#109;</a>
+            <a href="https://wa.me/14482348667" rel="noopener">&#x1F4F1; WhatsApp: +1 (448) 234-8667</a>
+            <a href="mailto:&#105;&#110;&#102;&#111;&#64;&#99;&#97;&#115;&#107;&#119;&#111;&#114;&#116;&#104;&#46;&#99;&#111;&#109;">&#x2709; &#105;&#110;&#102;&#111;&#64;&#99;&#97;&#115;&#107;&#119;&#111;&#114;&#116;&#104;&#46;&#99;&#111;&#109;</a>
           </div>
         </div>
 
@@ -601,7 +604,7 @@
       <div class="footer-bottom-inner">
         <p class="footer-copy">&copy; 2026 Caskworth Premium Whisky, a trade name of 49er Liquors Inc. All rights reserved.</p>
         <p class="footer-legal">Must be 21+ to purchase. Drink responsibly. <a href="https://www.responsibility.org/" rel="noopener nofollow" target="_blank">Responsibility.org</a> &bull; <a href="https://www.drinkaware.co.uk/" rel="noopener nofollow" target="_blank">DrinkAware</a></p>
-        <p class="footer-delivery">Same-day delivery available in: AL, AK, AZ, CA, CO, CT, DC, DE, FL, GA, HI, ID, IL, IN, IA, KY, LA, ME, MD, MA, MI, MN, MO, MT, NE, NV, NJ, NM, NY, NC, OH, OR, PA, RI, SC, TN, TX, UT, VA, WA, WI, WY &amp; 7 Canadian provinces.</p>
+        <p class="footer-delivery">Same-day delivery available in: AL, AZ, AR, CA, CO, CT, FL, GA, IL, IN, IA, KY, LA, MD, MA, MI, MN, MO, NV, NJ, NY, NC, OH, OK, OR, PA, SC, TN, TX, UT, VA, WA, WI &amp; 7 Canadian provinces.</p>
       </div>
     </div>
   </div>
@@ -631,12 +634,12 @@
 
 <!-- QRCode.js loaded AFTER content — never blocks rendering -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" async></script>
-<script src="/assets/js/app.js?v=20261119a" defer></script>
+<script src="/assets/js/app.js?v=20261225a" defer></script>
 <script src="/assets/js/new_products.js?v=20260915b" defer></script>
 <script src="/assets/js/ultra_products.js?v=20260915b" defer></script>
 <script src="/assets/js/more_products.js?v=20260915b" defer></script>
 <script src="/assets/js/webmcp.js" defer></script>
-<script src="/assets/js/promo.js?v=20261118a" defer></script>
+<script src="/assets/js/promo.js?v=20261225a" defer></script>
 
 <script>
 
