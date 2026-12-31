@@ -66,7 +66,7 @@ for (const slug of slugs) {
   h = h.replace(anchor, () => block + eol + anchor);
   // --- FAQ ---
   const faqQ = /^buy .* online$/.test(P) ? `Can I ${P} at Caskworth?` : /^buy /.test(P) ? `Can I ${P} from Caskworth?` : /(price|cost)$/.test(P) ? `What is the ${P}?` : /for sale$/.test(P) ? `Where can I find ${P}?` : `Where can I find ${P} online?`;
-  const faqA = `Caskworth stocks ${name} for ${money(price)}, and you can order it in a few clicks. Add it to your cart, pay by card or cryptocurrency, and receive it by same-day delivery in eligible areas or within 1–3 business days elsewhere. Every buyer must be 21 or over.`;
+  const faqA = `Caskworth stocks ${name} for ${money(price)}, and you can order it in a few clicks. Add it to your cart, pay by cryptocurrency, Apple Pay or Chime, and receive it by same-day delivery in eligible areas or within 1–3 business days elsewhere. Every buyer must be 21 or over.`;
   h = h.replace(/<div class="faq-item" data-p5[\s\S]*?<\/div><\/div>\s*<\/div>/, '');
   const li = h.lastIndexOf('<div class="faq-item">'); const endMark = '</div></div>\n</div>'; let ei = h.indexOf(endMark, li);
   if (li < 0 || ei < 0) { const endMark2 = '</div></div>\r\n</div>'; ei = h.indexOf(endMark2, li); if (ei < 0) { console.log('no faq end', slug); continue; } h = h.slice(0, ei + 12) + `<div class="faq-item" data-p5>${eol}  <button class="faq-q" onclick="toggleFaq(this)"><span>${esc(faqQ)}</span><span class="faq-icon">+</span></button>${eol}  <div class="faq-a"><div class="faq-a-inner">${esc(faqA)}</div></div>${eol}</div>` + h.slice(ei + 12); }
