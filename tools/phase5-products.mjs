@@ -59,7 +59,7 @@ for (const slug of slugs) {
   const s3 = serve(type, cat) + ' Serve it at room temperature in a clean glass and take your time over the first sip.';
   const s4 = `Ordering ${it} from Caskworth is simple: add it to the cart and check out, with orders of $249.99 or more eligible for same-day delivery to 33 U.S. states and 7 Canadian provinces when placed by 2PM. Other states and provinces receive delivery in 1–3 business days, and every buyer must be 21 or over.`;
   const facts = [dist && `produced by ${dist}`, region && `in ${region}`, abv && `bottled at ${abv} ABV`, ageTxt && `with an age statement of ${ageTxt}`].filter(Boolean);
-  const intro = `${P.split(' ').length >= 5 ? '' : PT + ': '}${name} is ${facts.length ? facts.join(', ') : 'available now'}, and Caskworth lists it at ${money(price)} with delivery across the U.S. and Canada. This guide covers its flavour, price, serving and how ordering works.`;
+  const intro = `${(' ' + name.toLowerCase().replace(/['’.]/g, '') + ' ').includes(' ' + P.replace(/['’.]/g, '') + ' ') || P.split(' ').length >= 5 ? '' : PT + ': '}${name} is ${facts.length ? facts.join(', ') : 'available now'}, and Caskworth lists it at ${money(price)} with delivery across the U.S. and Canada. This guide covers its flavour, price, serving and how ordering works.`;
   const guideLinks = [...h.matchAll(/<a href="(\/blog\/[^"]+)">([^<]+)<\/a>/g)].slice(0, 2);
   const catHref = (h.match(/<a href="(\/shop\/[a-z-]+\/)">([^<]+)<\/a>\s*&rsaquo;\s*<span/) || []);
   const links = !catHref[1] ? '' : `<p>${catHref[1] ? `Browse more in our <a href="${catHref[1]}">${catHref[2]} collection</a>. ` : ''}</p>`;
@@ -67,7 +67,7 @@ for (const slug of slugs) {
   const q = [[`What does ${name} taste like?`, fit(trim(s1))], [`How much does this bottle cost at Caskworth?`, s2], [`How should you drink this bottle?`, s3], [`How do I order this bottle from Caskworth?`, fit(s4)]];
   if (!inName) q[0][0] = `${PT}: what does it taste like?`;
   q[0][1] = fit(q[0][1].replace(name, 'This bottle')); // the heading and intro already name it
-  const block = `<!--p5-start-->${eol}<section class="pdp-guide-p5" style="margin-top:32px;padding-top:24px;border-top:1px solid var(--border);font-size:14px;line-height:1.7;">${eol}<div class="pdp-section-label">${esc(name)} Buying Guide</div>${eol}<p>${esc(intro)}</p>${eol}${q.map(([h2, a]) => `<h2 style="font-size:17px;margin:20px 0 6px;">${esc(h2)}</h2>${eol}<p>${esc(a)}</p>`).join(eol)}${eol}${links}${eol}</section>${eol}<!--p5-end-->`;
+  const block = `<!--p5-start-->${eol}<section class="pdp-guide-p5" style="margin-top:32px;padding-top:24px;border-top:1px solid var(--border);font-size:14px;line-height:1.7;">${eol}<div class="pdp-section-label">Buying Guide</div>${eol}<p>${esc(intro)}</p>${eol}${q.map(([h2, a]) => `<h2 style="font-size:17px;margin:20px 0 6px;">${esc(h2)}</h2>${eol}<p>${esc(a)}</p>`).join(eol)}${eol}${links}${eol}</section>${eol}<!--p5-end-->`;
   for (const [h2, a] of q) { const w = wc(a); if (w < 40 || w > 60) { console.log(`  opener ${w}w: ${slug} | ${h2}`); problems++; } }
   h = h.replace(/<!--p5-start-->[\s\S]*?<!--p5-end-->\r?\n?/, '');
   const anchor = ['<p class="pdp-guide"', '<div class="pdp-tags">', '<div class="pdp-faq"'].find(a => h.includes(a));
@@ -87,6 +87,7 @@ for (const slug of slugs) {
   const thin = (s) => forms.reduce((x, f) => x.split(f).join('this bottle'), s).replace(/(^|[>.?!]\s*)this bottle/g, '$1This bottle');
   h = h.replace(/<div class="faq-item">[\s\S]*?<div class="faq-a-inner">[\s\S]*?<\/div>/g, thin);
   const qa = [...h.matchAll(/<button class="faq-q"[^>]*><span>([\s\S]*?)<\/span>[\s\S]*?<div class="faq-a-inner">([\s\S]*?)<\/div>/g)].map((m) => ({ '@type': 'Question', name: dec(m[1].replace(/<[^>]+>/g, '')), acceptedAnswer: { '@type': 'Answer', text: dec(m[2].replace(/<[^>]+>/g, '')) } }));
+  h = h.replace(/(<p class="pdp-description">)([\s\S]*?)(<\/p>)/, (m, a, b, c) => a + thin(b) + c);
   // --- JSON-LD ---
   h = h.replace(/<script type="application\/ld\+json">(\{"@context":"https:\/\/schema\.org","@type":"FAQPage"[\s\S]*?)<\/script>/, (m, j) => {
     const o = JSON.parse(j); o.mainEntity = o.mainEntity.filter(x => x.name !== faqQ && !/^Caskworth stocks /.test(x.acceptedAnswer.text));
@@ -121,7 +122,7 @@ for (const slug of slugs) {
   h = h.replace(/<meta property="og:description" content="[^"]*">/, () => `<meta property="og:description" content="${esc(metaD)}">`);
   const kws = [P, ...(d.secondary || [])].filter((x, i, a) => a.indexOf(x) === i);
   const oldKw = (h.match(/<meta name="keywords" content="([^"]*)"/) || [])[1];
-  if (oldKw) { const merged = [...kws, ...dec(oldKw).split(',').map(x => x.trim()).filter(x => x && !kws.includes(x))].slice(0, 10); h = h.replace(/<meta name="keywords" content="[^"]*">/, () => `<meta name="keywords" content="${esc(merged.join(', '))}">`); h = h.replace(/(<p class="pdp-tags-text">)[^<]*(<\/p>)/, (m, a, b) => `${a}${esc(merged.slice(0, 6).join(', '))}${b}`); }
+  if (oldKw) { const merged = [...kws, ...dec(oldKw).split(',').map(x => x.trim()).filter(x => x && !kws.includes(x))].slice(0, 10); h = h.replace(/<meta name="keywords" content="[^"]*">/, () => `<meta name="keywords" content="${esc(merged.join(', '))}">`); h = h.replace(/(<p class="pdp-tags-text">)[^<]*(<\/p>)/, (m, a, b) => `${a}${esc([P, ...merged.filter((k) => k !== P && !k.replace(/['’.]/g, '').includes(name.toLowerCase().replace(/['’.]/g, '')))].slice(0, 5).join(', '))}${b}`); }
   h = h.replace(/"dateModified": "[\d-]+"/g, `"dateModified": "${DATE}"`).replace(/(Last updated: <time datetime=")[\d-]+(">)[^<]*(<\/time>)/, (m, a, b, c) => a + DATE + b + DATE_L + c);
   fs.writeFileSync(f, h);
   const text = h.slice(h.indexOf('<main')); const words = wc(text.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[\s\S]*?<\/style>/g, ''));
